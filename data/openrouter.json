@@ -378,10 +378,10 @@
   },
   "deepseek-v4-1-flash-1017": {
     "name": "DeepSeek V4.1 Flash 1017",
-    "input_per_1m": 0.15,
-    "output_per_1m": 0.6,
+    "input_per_1m": 0.3,
+    "output_per_1m": 1.2,
     "context_window": 1048576,
-    "cache_read_per_1m": 0.003
+    "cache_read_per_1m": 0.006
   },
   "deepseek-v4-1-flash-1017-batch": {
     "name": "DeepSeek V4.1 Flash 1017 (batch)",
@@ -427,7 +427,7 @@
   },
   "deepseek-v4-pro": {
     "name": "DeepSeek V4 Pro 0423",
-    "input_per_1m": 0.89,
+    "input_per_1m": 0.888188,
     "output_per_1m": 1.5069,
     "context_window": 1048576,
     "cache_read_per_1m": 0.2
@@ -772,10 +772,10 @@
   },
   "gemma-4-26b-a4b-it": {
     "name": "Gemma 4 26B A4B",
-    "input_per_1m": 0.0675,
-    "output_per_1m": 0.225,
+    "input_per_1m": 0.09,
+    "output_per_1m": 0.3,
     "context_window": 262144,
-    "cache_read_per_1m": 0.0375
+    "cache_read_per_1m": 0.05
   },
   "gemma-4-31b-it": {
     "name": "Gemma 4 31B",
@@ -827,10 +827,10 @@
   },
   "glm-4-7": {
     "name": "GLM 4.7",
-    "input_per_1m": 0.6,
-    "output_per_1m": 2.2,
+    "input_per_1m": 0.4,
+    "output_per_1m": 1.75,
     "context_window": 204800,
-    "cache_read_per_1m": 0.11
+    "cache_read_per_1m": 0.08
   },
   "glm-4-7-flash": {
     "name": "GLM 4.7 Flash",
@@ -882,10 +882,10 @@
   },
   "glm-5-3-flash": {
     "name": "GLM 5.3 Flash",
-    "input_per_1m": 0.15,
-    "output_per_1m": 0.5,
+    "input_per_1m": 0.105,
+    "output_per_1m": 0.34,
     "context_window": 1048576,
-    "cache_read_per_1m": 0.03
+    "cache_read_per_1m": 0.02
   },
   "glm-5-3-flash-batch": {
     "name": "GLM 5.3 Flash (batch)",
@@ -2240,18 +2240,12 @@
     "context_window": 8192,
     "cache_read_per_1m": 0.2
   },
-  "nemotron-3-5-content-safety": {
-    "name": "Nemotron 3.5 Content Safety",
-    "input_per_1m": 0.2,
-    "output_per_1m": 0.2,
-    "context_window": 131072
-  },
   "nemotron-3-5-lightning": {
     "name": "Nemotron 3.5 Lightning",
-    "input_per_1m": 0.05,
+    "input_per_1m": 0.07,
     "output_per_1m": 0.2,
     "context_window": 1048576,
-    "cache_read_per_1m": 0.01
+    "cache_read_per_1m": 0.04
   },
   "nemotron-3-5-super-vl": {
     "name": "Nemotron 3.5 Super VL",
@@ -2489,10 +2483,10 @@
   },
   "qwen3-5-9b": {
     "name": "Qwen3.5-9B",
-    "input_per_1m": 0.075,
-    "output_per_1m": 0.11,
+    "input_per_1m": 0.084,
+    "output_per_1m": 0.123,
     "context_window": 262144,
-    "cache_read_per_1m": 0.067
+    "cache_read_per_1m": 0.076
   },
   "qwen3-5-flash": {
     "name": "Qwen3.5-Flash",
