@@ -42,10 +42,10 @@
   },
   "beam-1-0-501b-a23b": {
     "name": "Beam 1.0 501B A23B",
-    "input_per_1m": 0.25,
+    "input_per_1m": 0.3,
     "output_per_1m": 1.0,
     "context_window": 1048576,
-    "cache_read_per_1m": 0.05
+    "cache_read_per_1m": 0.04
   },
   "claude-fable-5": {
     "name": "Claude Fable 5",
@@ -344,13 +344,6 @@
     "context_window": 163840,
     "cache_read_per_1m": 0.35
   },
-  "deepseek-r1t2-chimera": {
-    "name": "DeepSeek R1T2 Chimera",
-    "input_per_1m": 1.0,
-    "output_per_1m": 2.625,
-    "context_window": 131072,
-    "cache_read_per_1m": 0.02
-  },
   "deepseek-v3-1-terminus": {
     "name": "DeepSeek V3.1 Terminus",
     "input_per_1m": 0.27,
@@ -365,7 +358,7 @@
   },
   "deepseek-v4-1-flash": {
     "name": "DeepSeek V4.1 Flash",
-    "input_per_1m": 0.051,
+    "input_per_1m": 0.0505,
     "output_per_1m": 0.48,
     "context_window": 1048576,
     "cache_read_per_1m": 0.018
@@ -407,10 +400,10 @@
   },
   "deepseek-v4-flash-0731": {
     "name": "DeepSeek V4 Flash 0731",
-    "input_per_1m": 0.13,
-    "output_per_1m": 0.23,
+    "input_per_1m": 0.0458,
+    "output_per_1m": 0.27,
     "context_window": 1048576,
-    "cache_read_per_1m": 0.125
+    "cache_read_per_1m": 0.035
   },
   "deepseek-v4-flash-0731-batch": {
     "name": "DeepSeek V4 Flash 0731 (batch)",
@@ -428,17 +421,17 @@
   },
   "deepseek-v4-pro": {
     "name": "DeepSeek V4 Pro 0423",
-    "input_per_1m": 0.888188,
-    "output_per_1m": 1.5082,
+    "input_per_1m": 0.89,
+    "output_per_1m": 1.5069,
     "context_window": 1048576,
     "cache_read_per_1m": 0.2
   },
   "deepseek-v4-pro-0813": {
     "name": "DeepSeek V4 Pro 0813",
-    "input_per_1m": 0.2475,
+    "input_per_1m": 0.2948,
     "output_per_1m": 4.4,
     "context_window": 1048576,
-    "cache_read_per_1m": 0.25
+    "cache_read_per_1m": 0.29
   },
   "devstral-2512": {
     "name": "Devstral 2 2512",
@@ -1816,10 +1809,10 @@
   },
   "ling-3-1-flash": {
     "name": "Ling 3.1 Flash",
-    "input_per_1m": 0.075,
-    "output_per_1m": 0.225,
+    "input_per_1m": 0.3,
+    "output_per_1m": 0.9,
     "context_window": 1048576,
-    "cache_read_per_1m": 0.015
+    "cache_read_per_1m": 0.06
   },
   "ling-3-2-air": {
     "name": "Ling 3.2 Air",
@@ -1955,6 +1948,13 @@
     "output_per_1m": 0.88,
     "context_window": 524288,
     "cache_read_per_1m": 0.0448
+  },
+  "minimax-m4": {
+    "name": "MiniMax M4",
+    "input_per_1m": 0.8,
+    "output_per_1m": 3.1,
+    "context_window": 1000000,
+    "cache_read_per_1m": 0.05
   },
   "ministral-14b-2512": {
     "name": "Ministral 3 14B 2512",
@@ -2123,10 +2123,10 @@
   },
   "muse-glimmer-30b": {
     "name": "Muse Glimmer 30B",
-    "input_per_1m": 0.25,
-    "output_per_1m": 1.1,
+    "input_per_1m": 0.3,
+    "output_per_1m": 1.2,
     "context_window": 131072,
-    "cache_read_per_1m": 0.03
+    "cache_read_per_1m": 0.04
   },
   "muse-glimmer-30b-batch": {
     "name": "Muse Glimmer 30B (batch)",
@@ -2193,10 +2193,10 @@
   },
   "nemotron-3-5-lightning": {
     "name": "Nemotron 3.5 Lightning",
-    "input_per_1m": 0.05,
+    "input_per_1m": 0.06,
     "output_per_1m": 0.16,
-    "context_window": 1048576,
-    "cache_read_per_1m": 0.01
+    "context_window": 262144,
+    "cache_read_per_1m": 0.03
   },
   "nemotron-3-5-super-vl": {
     "name": "Nemotron 3.5 Super VL",
@@ -2618,17 +2618,17 @@
   },
   "ripple-65b-preview": {
     "name": "Ripple 65B Preview",
-    "input_per_1m": 0.1,
-    "output_per_1m": 0.3,
-    "context_window": 1048576,
-    "cache_read_per_1m": 0.025
+    "input_per_1m": 0.2,
+    "output_per_1m": 0.6,
+    "context_window": 131072,
+    "cache_read_per_1m": 0.02
   },
   "sakana-namazu": {
     "name": "Sakana Namazu",
-    "input_per_1m": 0.95,
-    "output_per_1m": 4.0,
+    "input_per_1m": 1.9,
+    "output_per_1m": 6.0,
     "context_window": 262144,
-    "cache_read_per_1m": 0.15
+    "cache_read_per_1m": 0.3
   },
   "schematron-v2-small": {
     "name": "Schematron V2 Small",
@@ -2731,7 +2731,7 @@
     "name": "Step 5",
     "input_per_1m": 1.0,
     "output_per_1m": 2.7,
-    "context_window": 1000000,
+    "context_window": 1048576,
     "cache_read_per_1m": 0.1
   },
   "ternary-bonsai-2-27b": {
