@@ -428,10 +428,10 @@
   },
   "deepseek-v4-flash-0731": {
     "name": "DeepSeek V4 Flash 0731",
-    "input_per_1m": 0.0458,
-    "output_per_1m": 0.27,
+    "input_per_1m": 0.06,
+    "output_per_1m": 0.18,
     "context_window": 1048576,
-    "cache_read_per_1m": 0.035
+    "cache_read_per_1m": 0.015
   },
   "deepseek-v4-flash-0731-batch": {
     "name": "DeepSeek V4 Flash 0731 (batch)",
@@ -449,10 +449,10 @@
   },
   "deepseek-v4-pro": {
     "name": "DeepSeek V4 Pro 0423",
-    "input_per_1m": 0.44292,
-    "output_per_1m": 1.5356,
+    "input_per_1m": 0.89,
+    "output_per_1m": 1.5069,
     "context_window": 1048576,
-    "cache_read_per_1m": 0.23
+    "cache_read_per_1m": 0.2
   },
   "deepseek-v4-pro-0813": {
     "name": "DeepSeek V4 Pro 0813",
@@ -460,13 +460,6 @@
     "output_per_1m": 4.4,
     "context_window": 1048576,
     "cache_read_per_1m": 0.13
-  },
-  "devstral-2512": {
-    "name": "Devstral 2 2512",
-    "input_per_1m": 0.4,
-    "output_per_1m": 2.0,
-    "context_window": 262144,
-    "cache_read_per_1m": 0.04
   },
   "dolphin-mistral-24b-venice-edition": {
     "name": "Uncensored",
@@ -950,24 +943,6 @@
     "output_per_1m": 4.0,
     "context_window": 202752,
     "cache_read_per_1m": 0.24
-  },
-  "gpt-3-5-turbo-0613": {
-    "name": "GPT-3.5 Turbo (older v0613)",
-    "input_per_1m": 1.0,
-    "output_per_1m": 2.0,
-    "context_window": 4095
-  },
-  "gpt-3-5-turbo-16k": {
-    "name": "GPT-3.5 Turbo 16k",
-    "input_per_1m": 3.0,
-    "output_per_1m": 4.0,
-    "context_window": 16385
-  },
-  "gpt-4": {
-    "name": "GPT-4",
-    "input_per_1m": 30.0,
-    "output_per_1m": 60.0,
-    "context_window": 8191
   },
   "gpt-4-1": {
     "name": "GPT-4.1",
@@ -1582,10 +1557,10 @@
   },
   "gpt-oss-20b": {
     "name": "gpt-oss-20b",
-    "input_per_1m": 0.17,
-    "output_per_1m": 0.36,
+    "input_per_1m": 0.03,
+    "output_per_1m": 0.13,
     "context_window": 131072,
-    "cache_read_per_1m": 0.09
+    "cache_read_per_1m": 0.03
   },
   "gpt-oss-20b-batch": {
     "name": "gpt-oss-20b (batch)",
@@ -1789,7 +1764,7 @@
   "kimi-k3-1-pro": {
     "name": "Kimi K3.1 Pro",
     "input_per_1m": 0.253,
-    "output_per_1m": 8.8,
+    "output_per_1m": 8.1,
     "context_window": 1048576,
     "cache_read_per_1m": 0.18
   },
@@ -2011,20 +1986,6 @@
     "context_window": 262144,
     "cache_read_per_1m": 0.0075
   },
-  "mistral-large": {
-    "name": "Mistral Large",
-    "input_per_1m": 2.0,
-    "output_per_1m": 6.0,
-    "context_window": 128000,
-    "cache_read_per_1m": 0.2
-  },
-  "mistral-large-2407": {
-    "name": "Mistral Large 2407",
-    "input_per_1m": 2.0,
-    "output_per_1m": 6.0,
-    "context_window": 131072,
-    "cache_read_per_1m": 0.2
-  },
   "mistral-large-2512": {
     "name": "Mistral Large 3 2512",
     "input_per_1m": 0.5,
@@ -2064,13 +2025,6 @@
     "output_per_1m": 0.03,
     "context_window": 131072
   },
-  "mistral-saba": {
-    "name": "Saba",
-    "input_per_1m": 0.2,
-    "output_per_1m": 0.6,
-    "context_window": 32768,
-    "cache_read_per_1m": 0.02
-  },
   "mistral-small-24b-instruct-2501": {
     "name": "Mistral Small 3",
     "input_per_1m": 0.05,
@@ -2102,13 +2056,6 @@
     "input_per_1m": 0.075,
     "output_per_1m": 0.2,
     "context_window": 256000
-  },
-  "mixtral-8x22b-instruct": {
-    "name": "Mixtral 8x22B Instruct",
-    "input_per_1m": 2.0,
-    "output_per_1m": 6.0,
-    "context_window": 65536,
-    "cache_read_per_1m": 0.2
   },
   "morph-v3-fast": {
     "name": "Morph V3 Fast",
@@ -2425,10 +2372,10 @@
   },
   "qwen3-5-9b": {
     "name": "Qwen3.5-9B",
-    "input_per_1m": 0.079,
-    "output_per_1m": 0.116,
+    "input_per_1m": 0.083,
+    "output_per_1m": 0.122,
     "context_window": 262144,
-    "cache_read_per_1m": 0.071
+    "cache_read_per_1m": 0.075
   },
   "qwen3-5-flash": {
     "name": "Qwen3.5-Flash",
@@ -2451,10 +2398,10 @@
   },
   "qwen3-6-35b-a3b": {
     "name": "Qwen3.6 35B A3B",
-    "input_per_1m": 0.109,
-    "output_per_1m": 0.815,
+    "input_per_1m": 0.113,
+    "output_per_1m": 0.85,
     "context_window": 262144,
-    "cache_read_per_1m": 0.098
+    "cache_read_per_1m": 0.102
   },
   "qwen3-6-flash": {
     "name": "Qwen3.6 Flash",
