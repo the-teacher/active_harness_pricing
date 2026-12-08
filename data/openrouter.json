@@ -562,6 +562,13 @@
     "output_per_1m": 1.5,
     "context_window": 65536
   },
+  "gemini-3-1-flash-lite-image-batch": {
+    "name": "Nano Banana 2 Lite (Gemini 3.1 Flash Lite Image) (batch)",
+    "input_per_1m": 0.125,
+    "output_per_1m": 0.75,
+    "context_window": 65536,
+    "cache_read_per_1m": 0.0125
+  },
   "gemini-3-1-flash-lite-preview": {
     "name": "Gemini 3.1 Flash Lite Preview",
     "input_per_1m": 0.25,
@@ -748,6 +755,13 @@
     "output_per_1m": 7.5,
     "context_window": 65536
   },
+  "gemini-nano-banana-2-1-batch": {
+    "name": "Nano Banana 2.1 (batch)",
+    "input_per_1m": 0.75,
+    "output_per_1m": 3.75,
+    "context_window": 65536,
+    "cache_read_per_1m": 0.075
+  },
   "gemini-omni-1-1-flash": {
     "name": "Gemini Omni 1.1 Flash",
     "input_per_1m": 1.5,
@@ -780,16 +794,24 @@
   },
   "gemma-3-4b-it": {
     "name": "Gemma 3 4B",
-    "input_per_1m": 0.05,
-    "output_per_1m": 0.1,
-    "context_window": 131072
+    "input_per_1m": 0.04,
+    "output_per_1m": 0.05,
+    "context_window": 131072,
+    "cache_read_per_1m": 0.02
   },
   "gemma-4-26b-a4b-it": {
     "name": "Gemma 4 26B A4B",
-    "input_per_1m": 0.09,
-    "output_per_1m": 0.3,
+    "input_per_1m": 0.04455,
+    "output_per_1m": 0.16335,
     "context_window": 262144,
-    "cache_read_per_1m": 0.05
+    "cache_read_per_1m": 0.0125
+  },
+  "gemma-4-26b-a4b-it-tee": {
+    "name": "Gemma 4 26B A4B  (TEE)",
+    "input_per_1m": 0.045,
+    "output_per_1m": 0.165,
+    "context_window": 262144,
+    "cache_read_per_1m": 0.0045
   },
   "gemma-4-31b-it": {
     "name": "Gemma 4 31B",
@@ -866,12 +888,26 @@
     "context_window": 204800,
     "cache_read_per_1m": 0.26
   },
+  "glm-5-1-tee": {
+    "name": "GLM 5.1 (TEE)",
+    "input_per_1m": 0.85,
+    "output_per_1m": 2.75,
+    "context_window": 202752,
+    "cache_read_per_1m": 0.085
+  },
   "glm-5-2": {
     "name": "GLM 5.2",
     "input_per_1m": 0.007,
     "output_per_1m": 5.8,
     "context_window": 1048576,
     "cache_read_per_1m": 0.006
+  },
+  "glm-5-2-tee": {
+    "name": "GLM 5.2 (TEE)",
+    "input_per_1m": 0.55,
+    "output_per_1m": 1.75,
+    "context_window": 1048576,
+    "cache_read_per_1m": 0.055
   },
   "glm-5-3": {
     "name": "GLM 5.3",
@@ -889,8 +925,8 @@
   },
   "glm-5-3-flash": {
     "name": "GLM 5.3 Flash",
-    "input_per_1m": 0.0356,
-    "output_per_1m": 0.0815,
+    "input_per_1m": 0.0399,
+    "output_per_1m": 0.0784,
     "context_window": 1048576,
     "cache_read_per_1m": 0.03
   },
@@ -1713,10 +1749,17 @@
   },
   "inkling-2-mini": {
     "name": "Inkling 2 Mini",
-    "input_per_1m": 0.06,
-    "output_per_1m": 0.24,
+    "input_per_1m": 0.02475,
+    "output_per_1m": 0.099,
     "context_window": 1048576,
-    "cache_read_per_1m": 0.012
+    "cache_read_per_1m": 0.01176
+  },
+  "inkling-2-mini-tee": {
+    "name": "Inkling 2 Mini (TEE)",
+    "input_per_1m": 0.025,
+    "output_per_1m": 0.1,
+    "context_window": 262144,
+    "cache_read_per_1m": 0.0025
   },
   "inkling-2-small": {
     "name": "Inkling 2 Small",
@@ -1836,12 +1879,19 @@
     "context_window": 262144,
     "cache_read_per_1m": 0.05
   },
+  "ling-3-2-flash": {
+    "name": "Ling 3.2 Flash",
+    "input_per_1m": 0.3,
+    "output_per_1m": 0.9,
+    "context_window": 262144,
+    "cache_read_per_1m": 0.06
+  },
   "lingsante-3-1-air-vl": {
     "name": "LingSante 3.1 Air VL",
-    "input_per_1m": 0.06,
-    "output_per_1m": 0.18,
+    "input_per_1m": 0.12,
+    "output_per_1m": 0.36,
     "context_window": 131072,
-    "cache_read_per_1m": 0.012
+    "cache_read_per_1m": 0.024
   },
   "llama-3-1-70b-instruct": {
     "name": "Llama 3.1 70B Instruct",
@@ -1904,10 +1954,10 @@
   },
   "mimo-v2-6-flash-mopd": {
     "name": "MiMo-V2.6-Flash-MOPD",
-    "input_per_1m": 0.25,
-    "output_per_1m": 0.5,
+    "input_per_1m": 0.5,
+    "output_per_1m": 1.0,
     "context_window": 1048576,
-    "cache_read_per_1m": 0.025
+    "cache_read_per_1m": 0.05
   },
   "mimo-v2-6-pro": {
     "name": "MiMo-V2.6-Pro",
@@ -2061,7 +2111,7 @@
     "name": "Mistral Small 3.2 24B",
     "input_per_1m": 0.075,
     "output_per_1m": 0.2,
-    "context_window": 256000
+    "context_window": 131072
   },
   "morph-v3-fast": {
     "name": "Morph V3 Fast",
@@ -2174,7 +2224,7 @@
     "name": "Nemotron 3.5 Lightning",
     "input_per_1m": 0.06,
     "output_per_1m": 0.16,
-    "context_window": 262144,
+    "context_window": 1048576,
     "cache_read_per_1m": 0.03
   },
   "nemotron-3-5-super-vl": {
@@ -2199,8 +2249,8 @@
   },
   "nemotron-3-ultra-550b-a55b": {
     "name": "Nemotron 3 Ultra",
-    "input_per_1m": 0.5,
-    "output_per_1m": 2.15,
+    "input_per_1m": 0.25,
+    "output_per_1m": 2.0,
     "context_window": 262144,
     "cache_read_per_1m": 0.1
   },
@@ -2221,13 +2271,6 @@
     "input_per_1m": 0.035,
     "output_per_1m": 0.14,
     "context_window": 128000
-  },
-  "nova-premier": {
-    "name": "Nova Premier 1.0",
-    "input_per_1m": 2.5,
-    "output_per_1m": 12.5,
-    "context_window": 1000000,
-    "cache_read_per_1m": 0.625
   },
   "nova-pro": {
     "name": "Nova Pro 1.0",
@@ -2378,10 +2421,10 @@
   },
   "qwen3-5-9b": {
     "name": "Qwen3.5-9B",
-    "input_per_1m": 0.085,
-    "output_per_1m": 0.125,
+    "input_per_1m": 0.083,
+    "output_per_1m": 0.122,
     "context_window": 262144,
-    "cache_read_per_1m": 0.0765
+    "cache_read_per_1m": 0.075
   },
   "qwen3-5-flash": {
     "name": "Qwen3.5-Flash",
@@ -2398,16 +2441,16 @@
   "qwen3-6-27b": {
     "name": "Qwen3.6 27B",
     "input_per_1m": 0.25,
-    "output_per_1m": 2.0,
+    "output_per_1m": 2.43,
     "context_window": 262144,
     "cache_read_per_1m": 0.025
   },
   "qwen3-6-35b-a3b": {
     "name": "Qwen3.6 35B A3B",
-    "input_per_1m": 0.12,
-    "output_per_1m": 0.9,
+    "input_per_1m": 0.117,
+    "output_per_1m": 0.878,
     "context_window": 262144,
-    "cache_read_per_1m": 0.108
+    "cache_read_per_1m": 0.105
   },
   "qwen3-6-flash": {
     "name": "Qwen3.6 Flash",
@@ -2563,6 +2606,13 @@
     "output_per_1m": 0.36,
     "context_window": 1048576,
     "cache_read_per_1m": 0.003
+  },
+  "qwen4-35b-a3b-tee": {
+    "name": "Qwen4 35B A3B (TEE)",
+    "input_per_1m": 0.039,
+    "output_per_1m": 0.29,
+    "context_window": 1048576,
+    "cache_read_per_1m": 0.002925
   },
   "qwen4-max": {
     "name": "Qwen4 Max",
