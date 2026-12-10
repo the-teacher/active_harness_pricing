@@ -393,10 +393,10 @@
   },
   "deepseek-v4-1-flash-1017": {
     "name": "DeepSeek V4.1 Flash 1017",
-    "input_per_1m": 0.02,
-    "output_per_1m": 0.2,
+    "input_per_1m": 0.045,
+    "output_per_1m": 0.25,
     "context_window": 1048576,
-    "cache_read_per_1m": 0.001
+    "cache_read_per_1m": 0.0025
   },
   "deepseek-v4-1-flash-1017-batch": {
     "name": "DeepSeek V4.1 Flash 1017 (batch)",
@@ -428,10 +428,10 @@
   },
   "deepseek-v4-flash-0731": {
     "name": "DeepSeek V4 Flash 0731",
-    "input_per_1m": 0.0458,
-    "output_per_1m": 0.27,
+    "input_per_1m": 0.06,
+    "output_per_1m": 0.18,
     "context_window": 1048576,
-    "cache_read_per_1m": 0.035
+    "cache_read_per_1m": 0.015
   },
   "deepseek-v4-flash-0731-batch": {
     "name": "DeepSeek V4 Flash 0731 (batch)",
@@ -449,17 +449,17 @@
   },
   "deepseek-v4-pro": {
     "name": "DeepSeek V4 Pro 0423",
-    "input_per_1m": 0.89,
-    "output_per_1m": 1.5069,
+    "input_per_1m": 0.44292,
+    "output_per_1m": 1.5356,
     "context_window": 1048576,
-    "cache_read_per_1m": 0.2
+    "cache_read_per_1m": 0.23
   },
   "deepseek-v4-pro-0813": {
     "name": "DeepSeek V4 Pro 0813",
-    "input_per_1m": 0.2956,
+    "input_per_1m": 0.1294,
     "output_per_1m": 4.4,
     "context_window": 1048576,
-    "cache_read_per_1m": 0.3
+    "cache_read_per_1m": 0.13
   },
   "dolphin-mistral-24b-venice-edition": {
     "name": "Uncensored",
@@ -486,7 +486,7 @@
     "input_per_1m": 0.765,
     "output_per_1m": 2.385,
     "context_window": 1048576,
-    "cache_read_per_1m": 0.025627
+    "cache_read_per_1m": 0.029453
   },
   "ernie-5-5-flash-preview": {
     "name": "ERNIE-5.5-Flash-Preview",
@@ -902,10 +902,10 @@
   },
   "glm-5-1": {
     "name": "GLM 5.1",
-    "input_per_1m": 1.4,
-    "output_per_1m": 4.4,
+    "input_per_1m": 0.9394,
+    "output_per_1m": 2.9524,
     "context_window": 204800,
-    "cache_read_per_1m": 0.26
+    "cache_read_per_1m": 0.17446
   },
   "glm-5-1-tee": {
     "name": "GLM 5.1 (TEE)",
@@ -937,10 +937,10 @@
   },
   "glm-5-3-flash": {
     "name": "GLM 5.3 Flash",
-    "input_per_1m": 0.042,
-    "output_per_1m": 0.184,
+    "input_per_1m": 0.105,
+    "output_per_1m": 0.34,
     "context_window": 1048576,
-    "cache_read_per_1m": 0.041
+    "cache_read_per_1m": 0.02
   },
   "glm-5-3-flash-batch": {
     "name": "GLM 5.3 Flash (batch)",
@@ -1745,19 +1745,12 @@
     "context_window": 1048576,
     "cache_read_per_1m": 0.003
   },
-  "hy4-preview": {
-    "name": "Hy4 preview",
-    "input_per_1m": 0.834,
-    "output_per_1m": 2.501,
-    "context_window": 1048576,
-    "cache_read_per_1m": 0.042
-  },
   "inkling": {
     "name": "Inkling",
-    "input_per_1m": 1.0,
-    "output_per_1m": 4.05,
+    "input_per_1m": 1.25,
+    "output_per_1m": 5.0625,
     "context_window": 1048576,
-    "cache_read_per_1m": 0.17
+    "cache_read_per_1m": 0.2125
   },
   "inkling-2-mini": {
     "name": "Inkling 2 Mini",
@@ -1895,7 +1888,7 @@
     "name": "Ling 3.2 Flash",
     "input_per_1m": 0.3,
     "output_per_1m": 0.9,
-    "context_window": 262144,
+    "context_window": 1048576,
     "cache_read_per_1m": 0.06
   },
   "lingsante-3-1-air-vl": {
@@ -2234,10 +2227,10 @@
   },
   "nemotron-3-5-lightning": {
     "name": "Nemotron 3.5 Lightning",
-    "input_per_1m": 0.06,
-    "output_per_1m": 0.16,
+    "input_per_1m": 0.025,
+    "output_per_1m": 0.1,
     "context_window": 1048576,
-    "cache_read_per_1m": 0.03
+    "cache_read_per_1m": 0.005
   },
   "nemotron-3-5-super-vl": {
     "name": "Nemotron 3.5 Super VL",
@@ -2261,10 +2254,10 @@
   },
   "nemotron-3-ultra-550b-a55b": {
     "name": "Nemotron 3 Ultra",
-    "input_per_1m": 0.6,
-    "output_per_1m": 2.4,
+    "input_per_1m": 0.3,
+    "output_per_1m": 1.2,
     "context_window": 262144,
-    "cache_read_per_1m": 0.12
+    "cache_read_per_1m": 0.06
   },
   "nova-2-lite": {
     "name": "Nova 2 Lite",
@@ -2419,7 +2412,7 @@
   "qwen3-5-27b-tee": {
     "name": "Qwen3.5-27B (TEE)",
     "input_per_1m": 0.18,
-    "output_per_1m": 1.5,
+    "output_per_1m": 1.725,
     "context_window": 262144,
     "cache_read_per_1m": 0.018
   },
@@ -2439,10 +2432,10 @@
   },
   "qwen3-5-9b": {
     "name": "Qwen3.5-9B",
-    "input_per_1m": 0.085,
-    "output_per_1m": 0.125,
+    "input_per_1m": 0.083,
+    "output_per_1m": 0.122,
     "context_window": 262144,
-    "cache_read_per_1m": 0.0765
+    "cache_read_per_1m": 0.075
   },
   "qwen3-5-flash": {
     "name": "Qwen3.5-Flash",
@@ -2472,10 +2465,10 @@
   },
   "qwen3-6-35b-a3b": {
     "name": "Qwen3.6 35B A3B",
-    "input_per_1m": 0.1,
+    "input_per_1m": 0.12,
     "output_per_1m": 0.9,
     "context_window": 262144,
-    "cache_read_per_1m": 0.05
+    "cache_read_per_1m": 0.108
   },
   "qwen3-6-flash": {
     "name": "Qwen3.6 Flash",
@@ -2540,7 +2533,7 @@
   "qwen3-8-27b-tee": {
     "name": "Qwen3.8 27B (TEE)",
     "input_per_1m": 0.034,
-    "output_per_1m": 1.25,
+    "output_per_1m": 1.44,
     "context_window": 262144,
     "cache_read_per_1m": 0.01632
   },
