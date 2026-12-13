@@ -449,10 +449,10 @@
   },
   "deepseek-v4-pro": {
     "name": "DeepSeek V4 Pro 0423",
-    "input_per_1m": 0.25871,
-    "output_per_1m": 1.5579,
+    "input_per_1m": 0.89,
+    "output_per_1m": 1.5069,
     "context_window": 1048576,
-    "cache_read_per_1m": 0.24
+    "cache_read_per_1m": 0.2
   },
   "deepseek-v4-pro-0813": {
     "name": "DeepSeek V4 Pro 0813",
@@ -483,10 +483,10 @@
   },
   "ergo-1-0-tee": {
     "name": "Amazon Ergo (TEE)",
-    "input_per_1m": 0.765,
-    "output_per_1m": 2.385,
+    "input_per_1m": 0.6375,
+    "output_per_1m": 1.9875,
     "context_window": 1048576,
-    "cache_read_per_1m": 0.025627
+    "cache_read_per_1m": 0.021356
   },
   "ernie-5-5-flash-preview": {
     "name": "ERNIE-5.5-Flash-Preview",
@@ -882,10 +882,10 @@
   },
   "glm-4-7": {
     "name": "GLM 4.7",
-    "input_per_1m": 0.4,
-    "output_per_1m": 1.75,
+    "input_per_1m": 0.6,
+    "output_per_1m": 2.2,
     "context_window": 202752,
-    "cache_read_per_1m": 0.08
+    "cache_read_per_1m": 0.11
   },
   "glm-4-7-flash": {
     "name": "GLM 4.7 Flash",
@@ -916,10 +916,10 @@
   },
   "glm-5-2": {
     "name": "GLM 5.2",
-    "input_per_1m": 0.007,
-    "output_per_1m": 5.8,
+    "input_per_1m": 0.62,
+    "output_per_1m": 2.42,
     "context_window": 1048576,
-    "cache_read_per_1m": 0.006
+    "cache_read_per_1m": 0.14
   },
   "glm-5-3": {
     "name": "GLM 5.3",
@@ -1773,10 +1773,10 @@
   },
   "kimi-k3": {
     "name": "Kimi K3",
-    "input_per_1m": 0.192,
-    "output_per_1m": 15.9,
+    "input_per_1m": 1.5,
+    "output_per_1m": 7.5,
     "context_window": 1048576,
-    "cache_read_per_1m": 0.182
+    "cache_read_per_1m": 0.15
   },
   "kimi-k3-1-pro": {
     "name": "Kimi K3.1 Pro",
@@ -2408,10 +2408,10 @@
   },
   "qwen3-6-35b-a3b": {
     "name": "Qwen3.6 35B A3B",
-    "input_per_1m": 0.116,
-    "output_per_1m": 0.872,
+    "input_per_1m": 0.12,
+    "output_per_1m": 0.9,
     "context_window": 262144,
-    "cache_read_per_1m": 0.105
+    "cache_read_per_1m": 0.108
   },
   "qwen3-6-flash": {
     "name": "Qwen3.6 Flash",
@@ -2461,10 +2461,10 @@
   },
   "qwen3-8-27b": {
     "name": "Qwen3.8 27B",
-    "input_per_1m": 0.04,
-    "output_per_1m": 1.35,
+    "input_per_1m": 0.06,
+    "output_per_1m": 1.96,
     "context_window": 1024000,
-    "cache_read_per_1m": 0.018
+    "cache_read_per_1m": 0.059
   },
   "qwen3-8-27b-batch": {
     "name": "Qwen3.8 27B (batch)",
@@ -2549,10 +2549,10 @@
   },
   "qwen3-vl-235b-a22b-instruct": {
     "name": "Qwen3 VL 235B A22B Instruct",
-    "input_per_1m": 0.21,
-    "output_per_1m": 1.9,
+    "input_per_1m": 0.2,
+    "output_per_1m": 0.88,
     "context_window": 262144,
-    "cache_read_per_1m": 0.1
+    "cache_read_per_1m": 0.11
   },
   "qwen3-vl-30b-a3b-instruct": {
     "name": "Qwen3 VL 30B A3B Instruct",
@@ -2576,10 +2576,10 @@
   },
   "qwen4-35b-a3b-tee": {
     "name": "Qwen4 35B A3B (TEE)",
-    "input_per_1m": 0.039,
-    "output_per_1m": 0.29,
+    "input_per_1m": 0.029,
+    "output_per_1m": 0.175,
     "context_window": 1048576,
-    "cache_read_per_1m": 0.002925
+    "cache_read_per_1m": 0.00145
   },
   "qwen4-max": {
     "name": "Qwen4 Max",
