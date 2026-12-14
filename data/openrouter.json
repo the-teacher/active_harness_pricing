@@ -42,10 +42,10 @@
   },
   "beam-1-0-501b-a23b": {
     "name": "Beam 1.0 501B A23B",
-    "input_per_1m": 0.3,
+    "input_per_1m": 0.25,
     "output_per_1m": 1.0,
     "context_window": 1048576,
-    "cache_read_per_1m": 0.04
+    "cache_read_per_1m": 0.05
   },
   "claude-fable-5": {
     "name": "Claude Fable 5",
@@ -393,10 +393,10 @@
   },
   "deepseek-v4-1-flash-1017": {
     "name": "DeepSeek V4.1 Flash 1017",
-    "input_per_1m": 0.15,
-    "output_per_1m": 0.6,
+    "input_per_1m": 0.3,
+    "output_per_1m": 1.2,
     "context_window": 1048576,
-    "cache_read_per_1m": 0.003
+    "cache_read_per_1m": 0.006
   },
   "deepseek-v4-1-flash-1017-batch": {
     "name": "DeepSeek V4.1 Flash 1017 (batch)",
@@ -449,7 +449,7 @@
   },
   "deepseek-v4-pro": {
     "name": "DeepSeek V4 Pro 0423",
-    "input_per_1m": 0.89,
+    "input_per_1m": 0.888188,
     "output_per_1m": 1.5069,
     "context_window": 1048576,
     "cache_read_per_1m": 0.2
@@ -813,10 +813,10 @@
   },
   "gemma-4-26b-a4b-it": {
     "name": "Gemma 4 26B A4B",
-    "input_per_1m": 0.0675,
-    "output_per_1m": 0.2025,
+    "input_per_1m": 0.09,
+    "output_per_1m": 0.27,
     "context_window": 262144,
-    "cache_read_per_1m": 0.03375
+    "cache_read_per_1m": 0.045
   },
   "gemma-4-26b-a4b-it-tee": {
     "name": "Gemma 4 26B A4B  (TEE)",
@@ -902,10 +902,10 @@
   },
   "glm-5-1": {
     "name": "GLM 5.1",
-    "input_per_1m": 0.9394,
-    "output_per_1m": 2.9524,
+    "input_per_1m": 1.4,
+    "output_per_1m": 4.4,
     "context_window": 204800,
-    "cache_read_per_1m": 0.17446
+    "cache_read_per_1m": 0.26
   },
   "glm-5-1-tee": {
     "name": "GLM 5.1 (TEE)",
@@ -1717,10 +1717,10 @@
   },
   "inkling-2-mini": {
     "name": "Inkling 2 Mini",
-    "input_per_1m": 0.06,
-    "output_per_1m": 0.24,
+    "input_per_1m": 0.075,
+    "output_per_1m": 0.3,
     "context_window": 1048576,
-    "cache_read_per_1m": 0.012
+    "cache_read_per_1m": 0.015
   },
   "inkling-2-mini-tee": {
     "name": "Inkling 2 Mini (TEE)",
@@ -1780,7 +1780,7 @@
   },
   "kimi-k3-1-pro": {
     "name": "Kimi K3.1 Pro",
-    "input_per_1m": 0.253,
+    "input_per_1m": 0.23,
     "output_per_1m": 8.1,
     "context_window": 1048576,
     "cache_read_per_1m": 0.18
@@ -2121,10 +2121,10 @@
   },
   "muse-glimmer-30b": {
     "name": "Muse Glimmer 30B",
-    "input_per_1m": 0.3,
-    "output_per_1m": 1.2,
+    "input_per_1m": 0.13,
+    "output_per_1m": 0.9,
     "context_window": 131072,
-    "cache_read_per_1m": 0.04
+    "cache_read_per_1m": 0.02
   },
   "muse-glimmer-30b-batch": {
     "name": "Muse Glimmer 30B (batch)",
@@ -2190,10 +2190,10 @@
   },
   "nemotron-3-5-lightning": {
     "name": "Nemotron 3.5 Lightning",
-    "input_per_1m": 0.05,
-    "output_per_1m": 0.16,
+    "input_per_1m": 0.02,
+    "output_per_1m": 0.09,
     "context_window": 1048576,
-    "cache_read_per_1m": 0.01
+    "cache_read_per_1m": 0.005
   },
   "nemotron-3-5-super-vl": {
     "name": "Nemotron 3.5 Super VL",
@@ -2368,10 +2368,10 @@
   },
   "qwen3-5-397b-a17b": {
     "name": "Qwen3.5 397B A17B",
-    "input_per_1m": 0.45,
-    "output_per_1m": 3.0,
+    "input_per_1m": 0.6,
+    "output_per_1m": 3.6,
     "context_window": 262144,
-    "cache_read_per_1m": 0.22
+    "cache_read_per_1m": 0.12
   },
   "qwen3-5-9b": {
     "name": "Qwen3.5-9B",
@@ -2394,10 +2394,9 @@
   },
   "qwen3-6-27b": {
     "name": "Qwen3.6 27B",
-    "input_per_1m": 0.249,
-    "output_per_1m": 2.43,
-    "context_window": 262144,
-    "cache_read_per_1m": 0.09462
+    "input_per_1m": 0.32,
+    "output_per_1m": 3.2,
+    "context_window": 262144
   },
   "qwen3-6-27b-tee": {
     "name": "Qwen3.6 27B (TEE)",
@@ -2408,10 +2407,10 @@
   },
   "qwen3-6-35b-a3b": {
     "name": "Qwen3.6 35B A3B",
-    "input_per_1m": 0.12,
-    "output_per_1m": 0.9,
+    "input_per_1m": 0.117,
+    "output_per_1m": 0.878,
     "context_window": 262144,
-    "cache_read_per_1m": 0.108
+    "cache_read_per_1m": 0.105
   },
   "qwen3-6-flash": {
     "name": "Qwen3.6 Flash",
@@ -2461,10 +2460,10 @@
   },
   "qwen3-8-27b": {
     "name": "Qwen3.8 27B",
-    "input_per_1m": 0.06,
-    "output_per_1m": 1.96,
+    "input_per_1m": 0.45,
+    "output_per_1m": 3.0,
     "context_window": 1024000,
-    "cache_read_per_1m": 0.059
+    "cache_read_per_1m": 0.1
   },
   "qwen3-8-27b-batch": {
     "name": "Qwen3.8 27B (batch)",
