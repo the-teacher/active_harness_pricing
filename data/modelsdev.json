@@ -27,25 +27,25 @@
     "cache_read_per_1m": 0.3
   },
   "abliterated-large-flash": {
-    "name": "Abliterated Large Flash",
+    "name": "Abliterated Large Flash v2",
     "input_per_1m": 1,
     "output_per_1m": 2,
     "context_window": 1048576,
-    "cache_read_per_1m": 0.1
+    "cache_read_per_1m": 0.125
   },
   "abliterated-model": {
     "name": "Abliterated Model",
     "input_per_1m": 1,
     "output_per_1m": 3,
     "context_window": 262144,
-    "cache_read_per_1m": 0.1
+    "cache_read_per_1m": 0.3
   },
   "abliterated-model-large": {
     "name": "Abliterated Model Large",
     "input_per_1m": 3,
     "output_per_1m": 5,
     "context_window": 1000000,
-    "cache_read_per_1m": 0.3
+    "cache_read_per_1m": 0.5
   },
   "abliterated-model-large-flash": {
     "name": "Abliterated Model Large Flash",
@@ -260,11 +260,11 @@
     "cache_read_per_1m": 0.03
   },
   "amazon-ergo-1-0": {
-    "name": "Amazon Ergo 1.0",
+    "name": "Amazon Ergo-1.0",
     "input_per_1m": 1,
     "output_per_1m": 3,
-    "context_window": 1000000,
-    "cache_read_per_1m": 0.03
+    "context_window": 1048568,
+    "cache_read_per_1m": 0.033
   },
   "amazon-ergo-1-0-tee": {
     "name": "Amazon Ergo 1.0 TEE",
@@ -299,13 +299,14 @@
     "input_per_1m": 0.3,
     "output_per_1m": 2.5,
     "context_window": 1000000,
-    "cache_read_per_1m": 0.255
+    "cache_read_per_1m": 0.03
   },
   "amazon-nova-lite": {
-    "name": "amazon--nova-lite",
+    "name": "Amazon Nova Lite",
     "input_per_1m": 0.06,
     "output_per_1m": 0.24,
-    "context_window": 300000
+    "context_window": 300000,
+    "cache_read_per_1m": 0.006
   },
   "amazon-nova-lite-1-0": {
     "name": "Amazon Nova Lite 1.0",
@@ -315,10 +316,11 @@
     "cache_read_per_1m": 0.02975
   },
   "amazon-nova-micro": {
-    "name": "amazon--nova-micro",
+    "name": "Amazon Nova Micro",
     "input_per_1m": 0.035,
     "output_per_1m": 0.14,
-    "context_window": 128000
+    "context_window": 128000,
+    "cache_read_per_1m": 0.0035
   },
   "amazon-nova-micro-1-0": {
     "name": "Amazon: Nova Micro 1.0",
@@ -327,10 +329,11 @@
     "context_window": 128000
   },
   "amazon-nova-pro": {
-    "name": "amazon--nova-pro",
+    "name": "Amazon Nova Pro",
     "input_per_1m": 0.8,
     "output_per_1m": 3.2,
-    "context_window": 300000
+    "context_window": 300000,
+    "cache_read_per_1m": 0.08
   },
   "amazon-nova-pro-1-0": {
     "name": "Amazon Nova Pro 1.0",
@@ -388,14 +391,14 @@
     "cache_read_per_1m": 0.3
   },
   "anthropic-claude-3-haiku": {
-    "name": "anthropic--claude-3-haiku",
+    "name": "Anthropic: Claude 3 Haiku",
     "input_per_1m": 0.25,
     "output_per_1m": 1.25,
     "context_window": 200000,
     "cache_read_per_1m": 0.03
   },
   "anthropic-claude-4-5-haiku": {
-    "name": "anthropic--claude-4.5-haiku",
+    "name": "Anthropic: Claude 4.5 Haiku (20251001)",
     "input_per_1m": 1,
     "output_per_1m": 5,
     "context_window": 200000,
@@ -409,7 +412,7 @@
     "cache_read_per_1m": 0.5
   },
   "anthropic-claude-4-5-sonnet": {
-    "name": "anthropic--claude-4.5-sonnet",
+    "name": "Anthropic Claude 4.5 Sonnet",
     "input_per_1m": 3,
     "output_per_1m": 15,
     "context_window": 200000,
@@ -472,7 +475,7 @@
     "cache_read_per_1m": 0.25
   },
   "anthropic-claude-fable-5-2": {
-    "name": "Anthropic: Claude Fable 5.2 ($$$$)",
+    "name": "Anthropic Claude Fable 5.2",
     "input_per_1m": 8,
     "output_per_1m": 40,
     "context_window": 1000000,
@@ -542,7 +545,7 @@
     "cache_read_per_1m": 1.5
   },
   "anthropic-claude-opus-4-5": {
-    "name": "Anthropic Claude Opus 4.5",
+    "name": "Anthropic: Claude Opus 4.5",
     "input_per_1m": 5,
     "output_per_1m": 25,
     "context_window": 200000,
@@ -598,7 +601,7 @@
     "cache_read_per_1m": 0.3
   },
   "anthropic-claude-sonnet-4-5": {
-    "name": "Anthropic: Claude Sonnet 4.5 (20250929)",
+    "name": "Anthropic: Claude Sonnet 4.5",
     "input_per_1m": 3,
     "output_per_1m": 15,
     "context_window": 200000,
@@ -862,10 +865,10 @@
   },
   "beam-1-0-501b-a23b": {
     "name": "Beam 1.0 501B A23B",
-    "input_per_1m": 0.25,
-    "output_per_1m": 1,
+    "input_per_1m": 0.125,
+    "output_per_1m": 0.4,
     "context_window": 1048576,
-    "cache_read_per_1m": 0.06
+    "cache_read_per_1m": 0.04
   },
   "beam-1-0-501b-a23b-beam": {
     "name": "Beam 1.0 501B A23B (beam)",
@@ -1020,7 +1023,7 @@
     "input_per_1m": 5,
     "output_per_1m": 25,
     "context_window": 200000,
-    "cache_read_per_1m": 0.5
+    "cache_read_per_1m": 0.529
   },
   "claude-4-5-opus-thinking": {
     "name": "Claude 4.5 Opus Thinking",
@@ -1083,7 +1086,7 @@
     "input_per_1m": 5,
     "output_per_1m": 25,
     "context_window": 1000000,
-    "cache_read_per_1m": 0.5
+    "cache_read_per_1m": 0.529
   },
   "claude-4-7-opus-thinking": {
     "name": "Claude 4.7 Opus Thinking",
@@ -1111,14 +1114,14 @@
     "input_per_1m": 3,
     "output_per_1m": 18.5,
     "context_window": 1000000,
-    "cache_read_per_1m": 1
+    "cache_read_per_1m": 1.06
   },
   "claude-fable-5-1": {
     "name": "Claude Fable 5.1",
     "input_per_1m": 3.846,
     "output_per_1m": 19.23,
     "context_window": 1000000,
-    "cache_read_per_1m": 0.25
+    "cache_read_per_1m": 0.265
   },
   "claude-fable-5-1-anthropic": {
     "name": "Claude Fable 5.1 (Anthropic)",
@@ -1180,8 +1183,7 @@
     "name": "Claude Fable 5.2",
     "input_per_1m": 3.2,
     "output_per_1m": 16,
-    "context_window": 1000000,
-    "cache_read_per_1m": 0.2
+    "context_window": 1000000
   },
   "claude-fable-5-2-anthropic": {
     "name": "Claude Fable 5.2 (Anthropic)",
@@ -1356,7 +1358,7 @@
     "input_per_1m": 0.35,
     "output_per_1m": 1.75,
     "context_window": 200000,
-    "cache_read_per_1m": 0.1
+    "cache_read_per_1m": 0.106
   },
   "claude-haiku-4-5-latest-eu": {
     "name": "Claude Haiku 4.5 (latest) (EU)",
@@ -1398,7 +1400,7 @@
     "input_per_1m": 0.04,
     "output_per_1m": 0.2,
     "context_window": 1000000,
-    "cache_read_per_1m": 0.01
+    "cache_read_per_1m": 0.0106
   },
   "claude-haiku-5-5-anthropic": {
     "name": "Claude Haiku 5.5 (Anthropic)",
@@ -1485,18 +1487,17 @@
     "cache_read_per_1m": 0.2
   },
   "claude-opus-4": {
-    "name": "Claude-Opus-4",
+    "name": "Claude Opus 4",
     "input_per_1m": 13,
     "output_per_1m": 64,
     "context_window": 192512,
-    "cache_read_per_1m": 1.3
+    "cache_read_per_1m": 1.5
   },
   "claude-opus-4-1": {
-    "name": "Claude-Opus-4.1",
+    "name": "claude-opus-4-1-20250805-thinking",
     "input_per_1m": 13,
     "output_per_1m": 64,
-    "context_window": 196608,
-    "cache_read_per_1m": 1.3
+    "context_window": 196608
   },
   "claude-opus-4-1-latest": {
     "name": "Claude Opus 4.1 (latest)",
@@ -1594,7 +1595,7 @@
     "input_per_1m": 3.25,
     "output_per_1m": 16.25,
     "context_window": 1000000,
-    "cache_read_per_1m": 0.5
+    "cache_read_per_1m": 0.53
   },
   "claude-opus-4-6-anthropic": {
     "name": "Claude Opus 4.6 (Anthropic)",
@@ -1709,11 +1710,10 @@
     "cache_read_per_1m": 0.55
   },
   "claude-opus-4-7-thinking": {
-    "name": "Claude Opus 4.7 Thinking",
+    "name": "claude-opus-4-7-thinking",
     "input_per_1m": 5,
     "output_per_1m": 25,
-    "context_window": 1000000,
-    "cache_read_per_1m": 0.5
+    "context_window": 1000000
   },
   "claude-opus-4-7-us": {
     "name": "Claude Opus 4.7 (US)",
@@ -1734,7 +1734,7 @@
     "input_per_1m": 1.17,
     "output_per_1m": 5.84,
     "context_window": 1000000,
-    "cache_read_per_1m": 0.5
+    "cache_read_per_1m": 0.53
   },
   "claude-opus-4-8-anthropic": {
     "name": "Claude Opus 4.8 (Anthropic)",
@@ -1825,7 +1825,7 @@
     "input_per_1m": 0.8999,
     "output_per_1m": 4.5,
     "context_window": 1000000,
-    "cache_read_per_1m": 0.2
+    "cache_read_per_1m": 0.212
   },
   "claude-opus-5-5-anthropic": {
     "name": "Claude Opus 5.5 (Anthropic)",
@@ -2024,14 +2024,14 @@
     "cache_read_per_1m": 0.26
   },
   "claude-sonnet-4": {
-    "name": "Claude-Sonnet-4",
+    "name": "Claude Sonnet 4",
     "input_per_1m": 2.6,
     "output_per_1m": 13,
     "context_window": 983040,
-    "cache_read_per_1m": 0.26
+    "cache_read_per_1m": 0.3
   },
   "claude-sonnet-4-5": {
-    "name": "claude-sonnet-4-5-20250929",
+    "name": "Claude Sonnet 4.5",
     "input_per_1m": 2.576,
     "output_per_1m": 12.88,
     "context_window": 983040,
@@ -2098,7 +2098,7 @@
     "input_per_1m": 3,
     "output_per_1m": 15,
     "context_window": 200000,
-    "cache_read_per_1m": 0.3
+    "cache_read_per_1m": 0.33
   },
   "claude-sonnet-4-5-us": {
     "name": "Claude Sonnet 4.5 (US)",
@@ -2112,7 +2112,7 @@
     "input_per_1m": 0.9,
     "output_per_1m": 5.55,
     "context_window": 200000,
-    "cache_read_per_1m": 0.3
+    "cache_read_per_1m": 0.318
   },
   "claude-sonnet-4-6-anthropic": {
     "name": "Claude Sonnet 4.6 (Anthropic)",
@@ -2150,7 +2150,7 @@
     "cache_read_per_1m": 0.33
   },
   "claude-sonnet-4-6-thinking": {
-    "name": "Claude Sonnet 4.6 Thinking",
+    "name": "claude-sonnet-4-6-thinking",
     "input_per_1m": 3,
     "output_per_1m": 15,
     "context_window": 1000000,
@@ -2175,14 +2175,14 @@
     "input_per_1m": 0.7,
     "output_per_1m": 3.5,
     "context_window": 1000000,
-    "cache_read_per_1m": 0.2
+    "cache_read_per_1m": 0.212
   },
   "claude-sonnet-5-5": {
     "name": "Claude Sonnet 5.5",
     "input_per_1m": 0.7,
     "output_per_1m": 3.5,
     "context_window": 1000000,
-    "cache_read_per_1m": 0.1
+    "cache_read_per_1m": 0.106
   },
   "claude-sonnet-5-5-anthropic": {
     "name": "Claude Sonnet 5.5 (Anthropic)",
@@ -2402,7 +2402,7 @@
     "cache_read_per_1m": 0.07
   },
   "codestral": {
-    "name": "Codestral 25.01",
+    "name": "Codestral",
     "input_per_1m": 0.3,
     "output_per_1m": 0.9,
     "context_window": 256000
@@ -2418,14 +2418,13 @@
     "input_per_1m": 0.3,
     "output_per_1m": 0.9,
     "context_window": 256000,
-    "cache_read_per_1m": 0.15
+    "cache_read_per_1m": 0.03174
   },
   "codestral-latest": {
     "name": "Codestral (latest)",
     "input_per_1m": 0.3,
     "output_per_1m": 0.9,
-    "context_window": 128000,
-    "cache_read_per_1m": 0.03
+    "context_window": 256000
   },
   "codestral-mistral-ai": {
     "name": "Codestral (Mistral AI)",
@@ -2539,13 +2538,13 @@
     "context_window": 128000
   },
   "command-r": {
-    "name": "Command R",
+    "name": "Command R+",
     "input_per_1m": 0.15,
     "output_per_1m": 0.6,
     "context_window": 128000
   },
   "command-r-08-2024": {
-    "name": "Command R 08-2024",
+    "name": "Command R+ (08-2024)",
     "input_per_1m": 0.15,
     "output_per_1m": 0.6,
     "context_window": 128000
@@ -2557,7 +2556,7 @@
     "context_window": 128000
   },
   "command-r7b-12-2024": {
-    "name": "Command R7B 12-2024",
+    "name": "Command R7B (12-2024)",
     "input_per_1m": 0.0375,
     "output_per_1m": 0.15,
     "context_window": 128000
@@ -2652,7 +2651,7 @@
     "cache_read_per_1m": 0.2
   },
   "deepseek": {
-    "name": "DeepSeek-V3",
+    "name": "DeepSeek V3 0324",
     "input_per_1m": 0.19,
     "output_per_1m": 0.79,
     "context_window": 164000
@@ -2665,11 +2664,10 @@
     "cache_read_per_1m": 0.15
   },
   "deepseek-chat": {
-    "name": "DeepSeek V3/Deepseek Chat",
+    "name": "DeepSeek Chat",
     "input_per_1m": 0.15,
     "output_per_1m": 0.6,
-    "context_window": 131072,
-    "cache_read_per_1m": 0.29
+    "context_window": 131072
   },
   "deepseek-chat-0324": {
     "name": "DeepSeek Chat 0324",
@@ -2680,10 +2678,10 @@
   },
   "deepseek-deepseek-flash": {
     "name": "DeepSeek: DeepSeek Flash Latest",
-    "input_per_1m": 0.15,
-    "output_per_1m": 0.6,
+    "input_per_1m": 0.034,
+    "output_per_1m": 0.46,
     "context_window": 1048576,
-    "cache_read_per_1m": 0.003
+    "cache_read_per_1m": 0.009
   },
   "deepseek-deepseek-flash-latest-tee": {
     "name": "DeepSeek: DeepSeek Flash Latest (TEE)",
@@ -2694,10 +2692,10 @@
   },
   "deepseek-deepseek-pro": {
     "name": "DeepSeek: DeepSeek Pro Latest",
-    "input_per_1m": 0.55,
-    "output_per_1m": 2,
+    "input_per_1m": 0.66,
+    "output_per_1m": 1.98,
     "context_window": 1048576,
-    "cache_read_per_1m": 0.3
+    "cache_read_per_1m": 0.022
   },
   "deepseek-deepseek-r1": {
     "name": "DeepSeek: DeepSeek-R1",
@@ -2746,10 +2744,10 @@
   },
   "deepseek-deepseek-v4-1-flash-1214-new": {
     "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (new)",
-    "input_per_1m": 0.15,
-    "output_per_1m": 0.6,
+    "input_per_1m": 0.034,
+    "output_per_1m": 0.46,
     "context_window": 1048576,
-    "cache_read_per_1m": 0.003
+    "cache_read_per_1m": 0.009
   },
   "deepseek-deepseek-v4-1-flash-fast": {
     "name": "DeepSeek: DeepSeek V4.1 Flash Fast",
@@ -2767,10 +2765,10 @@
   },
   "deepseek-flash": {
     "name": "DeepSeek Flash Latest",
-    "input_per_1m": 0.15,
-    "output_per_1m": 0.6,
+    "input_per_1m": 0.034,
+    "output_per_1m": 0.46,
     "context_window": 1048576,
-    "cache_read_per_1m": 0.003
+    "cache_read_per_1m": 0.006
   },
   "deepseek-flash-latest-deepseek-v4-1-flash-1214": {
     "name": "DeepSeek Flash Latest (DeepSeek V4.1 Flash 1214)",
@@ -2808,18 +2806,18 @@
     "cache_read_per_1m": 0.064
   },
   "deepseek-r1": {
-    "name": "DeepSeek R1",
+    "name": "Pro/deepseek-ai/DeepSeek-R1",
     "input_per_1m": 0.5,
     "output_per_1m": 2.18,
     "context_window": 164000,
-    "cache_read_per_1m": 0.2618
+    "cache_read_per_1m": 0.05978
   },
   "deepseek-r1-0528": {
-    "name": "DeepSeek-R1-0528",
+    "name": "DeepSeek R1 0528",
     "input_per_1m": 0.2,
     "output_per_1m": 0.8,
     "context_window": 75000,
-    "cache_read_per_1m": 0.35
+    "cache_read_per_1m": 0.4
   },
   "deepseek-r1-0528-qwen3-8b": {
     "name": "DeepSeek R1 0528 Qwen3 8B",
@@ -2871,7 +2869,7 @@
     "input_per_1m": 0.242,
     "output_per_1m": 0.726,
     "context_window": 1000000,
-    "cache_read_per_1m": 0.0077
+    "cache_read_per_1m": 0.07
   },
   "deepseek-tng-r1t2-chimera": {
     "name": "DeepSeek TNG R1T2 Chimera",
@@ -2880,11 +2878,10 @@
     "context_window": 130000
   },
   "deepseek-v3-1-terminus": {
-    "name": "DeepSeek V3.1 Terminus",
+    "name": "DeepSeek-V3.1-Terminus",
     "input_per_1m": 0.27,
     "output_per_1m": 1,
-    "context_window": 163840,
-    "cache_read_per_1m": 0.32
+    "context_window": 163840
   },
   "deepseek-v3-1-terminus-thinking": {
     "name": "DeepSeek V3.1 Terminus (Thinking)",
@@ -2905,7 +2902,7 @@
     "input_per_1m": 0.26,
     "output_per_1m": 0.38,
     "context_window": 164000,
-    "cache_read_per_1m": 0.28
+    "cache_read_per_1m": 0.13
   },
   "deepseek-v3-2-deepinfra": {
     "name": "DeepSeek V3.2 (DeepInfra)",
@@ -2915,10 +2912,11 @@
     "cache_read_per_1m": 0.13
   },
   "deepseek-v3-2-exp-thinking": {
-    "name": "DeepSeek/DeepSeek-V3.2-Exp-Thinking",
+    "name": "DeepSeek V3.2 Exp Thinking",
     "input_per_1m": 0.28,
     "output_per_1m": 0.42,
-    "context_window": 163840
+    "context_window": 163840,
+    "cache_read_per_1m": 0.28
   },
   "deepseek-v3-2-speciale": {
     "name": "DeepSeek-V3.2-Speciale",
@@ -2934,18 +2932,17 @@
     "cache_read_per_1m": 0.09785
   },
   "deepseek-v3-2-thinking": {
-    "name": "DeepSeek V3.2 Thinking",
+    "name": "DeepSeek-V3.2-Thinking",
     "input_per_1m": 0.26,
     "output_per_1m": 0.38,
-    "context_window": 163000,
-    "cache_read_per_1m": 0.13
+    "context_window": 163000
   },
   "deepseek-v4-1-flash": {
     "name": "DeepSeek V4.1 Flash",
     "input_per_1m": 0.005,
     "output_per_1m": 0.57,
     "context_window": 1048576,
-    "cache_read_per_1m": 0.01
+    "cache_read_per_1m": 0.003
   },
   "deepseek-v4-1-flash-0910-uncensored": {
     "name": "DeepSeek V4.1 Flash 0910 Uncensored",
@@ -2973,7 +2970,7 @@
     "input_per_1m": 0.12,
     "output_per_1m": 0.45,
     "context_window": 1048576,
-    "cache_read_per_1m": 0.0075
+    "cache_read_per_1m": 0.025
   },
   "deepseek-v4-1-flash-1017-abliterated-csf-jcartu": {
     "name": "DeepSeek V4.1 Flash 1017 Abliterated CSF (jcartu)",
@@ -3005,10 +3002,10 @@
   },
   "deepseek-v4-1-flash-1017-canopywave": {
     "name": "DeepSeek V4.1 Flash 1017 (CanopyWave)",
-    "input_per_1m": 0.15,
-    "output_per_1m": 0.6,
+    "input_per_1m": 0.09,
+    "output_per_1m": 0.35,
     "context_window": 1000000,
-    "cache_read_per_1m": 0.003
+    "cache_read_per_1m": 0.002
   },
   "deepseek-v4-1-flash-1017-cloudflare": {
     "name": "DeepSeek V4.1 Flash 1017 (Cloudflare)",
@@ -3016,13 +3013,6 @@
     "output_per_1m": 1.2,
     "context_window": 1048576,
     "cache_read_per_1m": 0.006
-  },
-  "deepseek-v4-1-flash-1017-consensusprotocol": {
-    "name": "DeepSeek V4.1 Flash 1017 (consensusprotocol)",
-    "input_per_1m": 0.1,
-    "output_per_1m": 0.3,
-    "context_window": 1048576,
-    "cache_read_per_1m": 0.01
   },
   "deepseek-v4-1-flash-1017-corvex-ai": {
     "name": "DeepSeek V4.1 Flash 1017 (corvex-ai)",
@@ -3064,7 +3054,7 @@
     "input_per_1m": 0.035,
     "output_per_1m": 0.37,
     "context_window": 1048576,
-    "cache_read_per_1m": 0.014
+    "cache_read_per_1m": 0.005
   },
   "deepseek-v4-1-flash-1017-fireworks-ai": {
     "name": "DeepSeek V4.1 Flash 1017 (Fireworks AI)",
@@ -3162,7 +3152,7 @@
     "input_per_1m": 0.15,
     "output_per_1m": 0.6,
     "context_window": 1000000,
-    "cache_read_per_1m": 0.004
+    "cache_read_per_1m": 0.003
   },
   "deepseek-v4-1-flash-1017-spot-us": {
     "name": "DeepSeek V4.1 Flash 1017 Spot (US)",
@@ -3210,7 +3200,7 @@
     "name": "DeepSeek V4.1 Flash 1017 Ultra-fast",
     "input_per_1m": 1.2,
     "output_per_1m": 4.8,
-    "context_window": 1048576,
+    "context_window": 1000000,
     "cache_read_per_1m": 0.024
   },
   "deepseek-v4-1-flash-1017-ultra-fast-fireworks-ai": {
@@ -3225,14 +3215,14 @@
     "input_per_1m": 1.08,
     "output_per_1m": 4.32,
     "context_window": 1048576,
-    "cache_read_per_1m": 0.024
+    "cache_read_per_1m": 0.0216
   },
   "deepseek-v4-1-flash-1017-uncensored": {
     "name": "DeepSeek V4.1 Flash 1017 Uncensored",
     "input_per_1m": 0.15,
     "output_per_1m": 0.6,
     "context_window": 1048576,
-    "cache_read_per_1m": 0.011
+    "cache_read_per_1m": 0.05
   },
   "deepseek-v4-1-flash-1017-uncensored-heimdallm": {
     "name": "DeepSeek V4.1 Flash 1017 Uncensored (HeimdaLLM)",
@@ -3249,7 +3239,7 @@
     "cache_read_per_1m": 0.005
   },
   "deepseek-v4-1-flash-1017-uncensored-tee": {
-    "name": "DeepSeek V4.1 Flash 1017 Uncensored TEE",
+    "name": "DeepSeek V4.1 Flash 1017 UNCENSORED TEE",
     "input_per_1m": 0.35,
     "output_per_1m": 1.4,
     "context_window": 1048576,
@@ -3278,17 +3268,17 @@
   },
   "deepseek-v4-1-flash-1214": {
     "name": "DeepSeek V4.1 Flash 1214",
-    "input_per_1m": 0.06,
-    "output_per_1m": 0.24,
+    "input_per_1m": 0.034,
+    "output_per_1m": 0.46,
     "context_window": 1048576,
     "cache_read_per_1m": 0.003
   },
   "deepseek-v4-1-flash-1214-abliterated": {
     "name": "DeepSeek V4.1 Flash 1214 Abliterated",
-    "input_per_1m": 0.3,
-    "output_per_1m": 1.25,
+    "input_per_1m": 0.12,
+    "output_per_1m": 0.48,
     "context_window": 1048576,
-    "cache_read_per_1m": 0.055
+    "cache_read_per_1m": 0.002
   },
   "deepseek-v4-1-flash-1214-abliterated-dealign": {
     "name": "DeepSeek V4.1 Flash 1214 Abliterated (Dealign)",
@@ -3304,6 +3294,20 @@
     "context_window": 1048576,
     "cache_read_per_1m": 0.02
   },
+  "deepseek-v4-1-flash-1214-alibaba-cloud": {
+    "name": "DeepSeek V4.1 Flash 1214 (Alibaba Cloud)",
+    "input_per_1m": 0.3,
+    "output_per_1m": 1.2,
+    "context_window": 1000000,
+    "cache_read_per_1m": 0.006
+  },
+  "deepseek-v4-1-flash-1214-canopywave": {
+    "name": "DeepSeek V4.1 Flash 1214 (CanopyWave)",
+    "input_per_1m": 0.3,
+    "output_per_1m": 1.2,
+    "context_window": 1000000,
+    "cache_read_per_1m": 0.006
+  },
   "deepseek-v4-1-flash-1214-cloudflare": {
     "name": "DeepSeek V4.1 Flash 1214 (Cloudflare)",
     "input_per_1m": 0.3,
@@ -3311,12 +3315,12 @@
     "context_window": 1048576,
     "cache_read_per_1m": 0.006
   },
-  "deepseek-v4-1-flash-1214-consensusprotocol": {
-    "name": "DeepSeek V4.1 Flash 1214 (consensusprotocol)",
-    "input_per_1m": 0.1,
-    "output_per_1m": 0.7,
+  "deepseek-v4-1-flash-1214-deepinfra": {
+    "name": "DeepSeek V4.1 Flash 1214 (DeepInfra)",
+    "input_per_1m": 0.2,
+    "output_per_1m": 0.6,
     "context_window": 1048576,
-    "cache_read_per_1m": 0.01
+    "cache_read_per_1m": 0.006
   },
   "deepseek-v4-1-flash-1214-deepseek": {
     "name": "DeepSeek V4.1 Flash 1214 (DeepSeek)",
@@ -3395,18 +3399,39 @@
     "context_window": 1048576,
     "cache_read_per_1m": 0.003
   },
+  "deepseek-v4-1-flash-1214-together-ai": {
+    "name": "DeepSeek V4.1 Flash 1214 (Together AI)",
+    "input_per_1m": 0.24,
+    "output_per_1m": 0.96,
+    "context_window": 1048576,
+    "cache_read_per_1m": 0.0048
+  },
   "deepseek-v4-1-flash-1214-ultra-fast": {
-    "name": "DeepSeek V4.1 Flash 1214 Ultra Fast",
+    "name": "DeepSeek V4.1 Flash 1214 Ultra-fast",
     "input_per_1m": 0.375,
     "output_per_1m": 1.5,
     "context_window": 1048576,
-    "cache_read_per_1m": 0.024
+    "cache_read_per_1m": 0.0075
   },
   "deepseek-v4-1-flash-1214-uncensored": {
     "name": "DeepSeek V4.1 Flash 1214 Uncensored",
+    "input_per_1m": 0.165,
+    "output_per_1m": 0.66,
+    "context_window": 1048576,
+    "cache_read_per_1m": 0.011
+  },
+  "deepseek-v4-1-flash-1214-uncensored-dealignai": {
+    "name": "DeepSeek V4.1 Flash 1214 Uncensored (DealignAI)",
     "input_per_1m": 0.15,
     "output_per_1m": 0.6,
-    "context_window": 1048576,
+    "context_window": 262144,
+    "cache_read_per_1m": 0.01
+  },
+  "deepseek-v4-1-flash-1214-uncensored-dealignai-thinking": {
+    "name": "DeepSeek V4.1 Flash 1214 Uncensored (DealignAI) Thinking",
+    "input_per_1m": 0.15,
+    "output_per_1m": 0.6,
+    "context_window": 262144,
     "cache_read_per_1m": 0.01
   },
   "deepseek-v4-1-flash-1214-uncensored-openuncensored": {
@@ -3425,10 +3450,10 @@
   },
   "deepseek-v4-1-flash-1214-uncensored-thinking": {
     "name": "DeepSeek V4.1 Flash 1214 Uncensored Thinking",
-    "input_per_1m": 0.15,
-    "output_per_1m": 0.6,
+    "input_per_1m": 0.165,
+    "output_per_1m": 0.66,
     "context_window": 1048576,
-    "cache_read_per_1m": 0.01
+    "cache_read_per_1m": 0.011
   },
   "deepseek-v4-1-flash-1214-us": {
     "name": "DeepSeek V4.1 Flash 1214 (US)",
@@ -3442,7 +3467,7 @@
     "input_per_1m": 0.22,
     "output_per_1m": 0.836,
     "context_window": 262144,
-    "cache_read_per_1m": 0.033
+    "cache_read_per_1m": 0.03
   },
   "deepseek-v4-1-flash-abliterated-coralbricks": {
     "name": "DeepSeek V4.1 Flash Abliterated (CoralBricks)",
@@ -3519,7 +3544,7 @@
     "input_per_1m": 0.16,
     "output_per_1m": 0.58,
     "context_window": 1000000,
-    "cache_read_per_1m": 0.014
+    "cache_read_per_1m": 0.016
   },
   "deepseek-v4-1-flash-fireworks-ai": {
     "name": "DeepSeek V4.1 Flash (Fireworks AI)",
@@ -3549,19 +3574,12 @@
     "context_window": 1000000,
     "cache_read_per_1m": 0.006
   },
-  "deepseek-v4-1-flash-latest-baidu": {
-    "name": "deepseek-v4.1-flash-latest (Baidu)",
-    "input_per_1m": 0.28,
-    "output_per_1m": 1.13,
-    "context_window": 1048576,
-    "cache_read_per_1m": 0.006
-  },
   "deepseek-v4-1-flash-latest-canopywave": {
     "name": "DeepSeek V4.1 Flash Latest (CanopyWave)",
-    "input_per_1m": 0.15,
-    "output_per_1m": 0.6,
+    "input_per_1m": 0.3,
+    "output_per_1m": 1.2,
     "context_window": 1000000,
-    "cache_read_per_1m": 0.003
+    "cache_read_per_1m": 0.006
   },
   "deepseek-v4-1-flash-latest-cloudflare": {
     "name": "deepseek-v4.1-flash-latest (Cloudflare)",
@@ -3570,20 +3588,6 @@
     "context_window": 1048576,
     "cache_read_per_1m": 0.006
   },
-  "deepseek-v4-1-flash-latest-consensusprotocol": {
-    "name": "DeepSeek V4.1 Flash Latest (consensusprotocol)",
-    "input_per_1m": 0.1,
-    "output_per_1m": 0.3,
-    "context_window": 1048576,
-    "cache_read_per_1m": 0.01
-  },
-  "deepseek-v4-1-flash-latest-corvex-ai": {
-    "name": "DeepSeek V4.1 Flash Latest (corvex-ai)",
-    "input_per_1m": 0.076,
-    "output_per_1m": 0.285,
-    "context_window": 1048576,
-    "cache_read_per_1m": 0.001425
-  },
   "deepseek-v4-1-flash-latest-deepinfra": {
     "name": "deepseek-v4.1-flash-latest (DeepInfra)",
     "input_per_1m": 0.2,
@@ -3591,103 +3595,33 @@
     "context_window": 1048576,
     "cache_read_per_1m": 0.006
   },
-  "deepseek-v4-1-flash-latest-entrim": {
-    "name": "deepseek-v4.1-flash-latest (entrim)",
-    "input_per_1m": 0.138,
-    "output_per_1m": 0.552,
-    "context_window": 1048576,
-    "cache_read_per_1m": 0.00345
-  },
-  "deepseek-v4-1-flash-latest-fireworks-ai": {
-    "name": "DeepSeek V4.1 Flash Latest (Fireworks AI)",
-    "input_per_1m": 0.3,
-    "output_per_1m": 1.2,
-    "context_window": 1048576,
-    "cache_read_per_1m": 0.006
-  },
-  "deepseek-v4-1-flash-latest-flexai": {
-    "name": "deepseek-v4.1-flash-latest (flexai)",
-    "input_per_1m": 0.04365,
-    "output_per_1m": 0.2619,
-    "context_window": 1048576,
-    "cache_read_per_1m": 0.00291
-  },
-  "deepseek-v4-1-flash-latest-inference-net": {
-    "name": "deepseek-v4.1-flash-latest (Inference.net)",
-    "input_per_1m": 0.3,
-    "output_per_1m": 1,
-    "context_window": 262144,
-    "cache_read_per_1m": 0.007
-  },
-  "deepseek-v4-1-flash-latest-mistral-ai": {
-    "name": "DeepSeek V4.1 Flash Latest (Mistral AI)",
-    "input_per_1m": 0.3,
-    "output_per_1m": 1.2,
-    "context_window": 1048576,
-    "cache_read_per_1m": 0.007
-  },
-  "deepseek-v4-1-flash-latest-morph": {
-    "name": "DeepSeek V4.1 Flash Latest (morph)",
-    "input_per_1m": 0.12,
-    "output_per_1m": 0.8,
-    "context_window": 1048576,
-    "cache_read_per_1m": 0.008
-  },
-  "deepseek-v4-1-flash-latest-novitaai": {
-    "name": "deepseek-v4.1-flash-latest (NovitaAI)",
-    "input_per_1m": 0.3,
-    "output_per_1m": 1.2,
-    "context_window": 1048576,
-    "cache_read_per_1m": 0.006
-  },
-  "deepseek-v4-1-flash-latest-reka-ai": {
-    "name": "DeepSeek V4.1 Flash Latest (reka-ai)",
+  "deepseek-v4-1-flash-latest-deepseek": {
+    "name": "DeepSeek V4.1 Flash Latest (DeepSeek)",
     "input_per_1m": 0.15,
     "output_per_1m": 0.6,
-    "context_window": 1048576,
-    "cache_read_per_1m": 0.003
-  },
-  "deepseek-v4-1-flash-latest-runware": {
-    "name": "deepseek-v4.1-flash-latest (runware)",
-    "input_per_1m": 0.15,
-    "output_per_1m": 0.6,
-    "context_window": 1048576,
-    "cache_read_per_1m": 0.01
-  },
-  "deepseek-v4-1-flash-latest-sciforium": {
-    "name": "deepseek-v4.1-flash-latest (sciforium)",
-    "input_per_1m": 0.2,
-    "output_per_1m": 0.8,
-    "context_window": 1048576,
-    "cache_read_per_1m": 0.004
-  },
-  "deepseek-v4-1-flash-latest-scx-ai-gp": {
-    "name": "deepseek-v4.1-flash-latest (scx-ai-gp)",
-    "input_per_1m": 0.135,
-    "output_per_1m": 0.54,
     "context_window": 1050000,
     "cache_read_per_1m": 0.003
   },
-  "deepseek-v4-1-flash-latest-tencent-cloud": {
-    "name": "deepseek-v4.1-flash-latest (Tencent Cloud)",
-    "input_per_1m": 0.15,
-    "output_per_1m": 0.6,
-    "context_window": 1000000,
-    "cache_read_per_1m": 0.003
+  "deepseek-v4-1-flash-latest-flexai": {
+    "name": "deepseek-v4.1-flash-latest (flexai)",
+    "input_per_1m": 0.08536,
+    "output_per_1m": 0.6771,
+    "context_window": 1048576,
+    "cache_read_per_1m": 0.00873
+  },
+  "deepseek-v4-1-flash-latest-inference-net": {
+    "name": "deepseek-v4.1-flash-latest (Inference.net)",
+    "input_per_1m": 0.088,
+    "output_per_1m": 0.698,
+    "context_window": 1040000,
+    "cache_read_per_1m": 0.007
   },
   "deepseek-v4-1-flash-latest-together-ai": {
-    "name": "deepseek-v4.1-flash-latest (Together AI)",
-    "input_per_1m": 0.3,
-    "output_per_1m": 1.2,
+    "name": "DeepSeek V4.1 Flash Latest (Together AI)",
+    "input_per_1m": 0.24,
+    "output_per_1m": 0.96,
     "context_window": 1048576,
-    "cache_read_per_1m": 0.006
-  },
-  "deepseek-v4-1-flash-latest-vertex-ai-openai-compatible": {
-    "name": "DeepSeek V4.1 Flash Latest (Vertex AI (OpenAI-compatible))",
-    "input_per_1m": 0.3,
-    "output_per_1m": 1.2,
-    "context_window": 1048576,
-    "cache_read_per_1m": 0.006
+    "cache_read_per_1m": 0.0048
   },
   "deepseek-v4-1-flash-luminal": {
     "name": "DeepSeek V4.1 Flash (luminal)",
@@ -3798,8 +3732,8 @@
     "name": "DeepSeek V4.1 Flash Uncensored",
     "input_per_1m": 0.33,
     "output_per_1m": 1.32,
-    "context_window": 1048576,
-    "cache_read_per_1m": 0.009
+    "context_window": 1000000,
+    "cache_read_per_1m": 0.00825
   },
   "deepseek-v4-1-flash-uncensored-thinking": {
     "name": "DeepSeek V4.1 Flash Uncensored Thinking",
@@ -3820,14 +3754,13 @@
     "input_per_1m": 0.06,
     "output_per_1m": 0.18,
     "context_window": 1048576,
-    "cache_read_per_1m": 0.028
+    "cache_read_per_1m": 0.003
   },
   "deepseek-v4-flash-0423": {
     "name": "DeepSeek V4 Flash 0423",
     "input_per_1m": 0.09,
     "output_per_1m": 0.18,
-    "context_window": 1000000,
-    "cache_read_per_1m": 0.028
+    "context_window": 1000000
   },
   "deepseek-v4-flash-0423-thinking": {
     "name": "DeepSeek V4 Flash 0423 (Thinking)",
@@ -3840,8 +3773,7 @@
     "name": "DeepSeek V4 Flash 0731",
     "input_per_1m": 0.006171,
     "output_per_1m": 0.01851,
-    "context_window": 380000,
-    "cache_read_per_1m": 0.001414
+    "context_window": 380000
   },
   "deepseek-v4-flash-0731-alibaba-cloud": {
     "name": "DeepSeek V4 Flash 0731 (Alibaba Cloud)",
@@ -3866,10 +3798,10 @@
   },
   "deepseek-v4-flash-0731-canopywave": {
     "name": "deepseek-v4-flash-0731 (CanopyWave)",
-    "input_per_1m": 0.374,
-    "output_per_1m": 1.122,
+    "input_per_1m": 0.3,
+    "output_per_1m": 0.9,
     "context_window": 1000000,
-    "cache_read_per_1m": 0.034
+    "cache_read_per_1m": 0.03
   },
   "deepseek-v4-flash-0731-deepinfra": {
     "name": "DeepSeek V4 Flash 0731 (DeepInfra)",
@@ -3890,7 +3822,7 @@
     "input_per_1m": 0.13,
     "output_per_1m": 0.23,
     "context_window": 1048576,
-    "cache_read_per_1m": 0.07
+    "cache_read_per_1m": 0.028
   },
   "deepseek-v4-flash-0731-flexai": {
     "name": "DeepSeek V4 Flash 0731 (flexai)",
@@ -4001,7 +3933,7 @@
     "input_per_1m": 0.14,
     "output_per_1m": 0.28,
     "context_window": 1000000,
-    "cache_read_per_1m": 0.00686
+    "cache_read_per_1m": 0.003
   },
   "deepseek-v4-flash-vision-exp-deepinfra": {
     "name": "DeepSeek V4 Flash Vision Exp (DeepInfra)",
@@ -4026,22 +3958,21 @@
     "name": "DeepSeek V4 Pro 0423",
     "input_per_1m": 1.65,
     "output_per_1m": 3.3,
-    "context_window": 1000000,
-    "cache_read_per_1m": 0.145
+    "context_window": 1000000
   },
   "deepseek-v4-pro-0813": {
     "name": "DeepSeek V4 Pro 0813",
     "input_per_1m": 0.28,
     "output_per_1m": 3.96,
     "context_window": 1048576,
-    "cache_read_per_1m": 0.1
+    "cache_read_per_1m": 0.044
   },
   "deepseek-v4-pro-0813-canopywave": {
     "name": "deepseek-v4-pro-0813 (CanopyWave)",
-    "input_per_1m": 1.32,
-    "output_per_1m": 3.96,
+    "input_per_1m": 0.53,
+    "output_per_1m": 1.59,
     "context_window": 1000000,
-    "cache_read_per_1m": 0.044
+    "cache_read_per_1m": 0.018
   },
   "deepseek-v4-pro-0813-eu": {
     "name": "DeepSeek V4 Pro 0813 (EU)",
@@ -4158,22 +4089,13 @@
     "name": "Devstral 2",
     "input_per_1m": 0.4,
     "output_per_1m": 2,
-    "context_window": 262144,
-    "cache_read_per_1m": 0.04
+    "context_window": 262144
   },
   "devstral-2-123b": {
     "name": "Devstral 2 123B",
     "input_per_1m": 0.4,
-    "output_per_1m": 1.4,
-    "context_window": 262144,
-    "cache_read_per_1m": 0.2
-  },
-  "devstral-2-2512": {
-    "name": "Devstral 2 2512",
-    "input_per_1m": 0.4655,
-    "output_per_1m": 2.328,
-    "context_window": 262144,
-    "cache_read_per_1m": 0.04655
+    "output_per_1m": 2,
+    "context_window": 262144
   },
   "devstral-2-latest": {
     "name": "Devstral 2 (latest)",
@@ -4280,22 +4202,21 @@
     "name": "Doubao Seed 2.0 Code",
     "input_per_1m": 0.45,
     "output_per_1m": 2.24,
-    "context_window": 256000,
-    "cache_read_per_1m": 0.09275
+    "context_window": 256000
   },
   "doubao-seed-2-0-code-preview": {
     "name": "Doubao Seed 2.0 Code Preview",
     "input_per_1m": 0.4822,
     "output_per_1m": 2.411,
     "context_window": 256000,
-    "cache_read_per_1m": 0.391
+    "cache_read_per_1m": 0.09644
   },
   "doubao-seed-2-0-lite": {
-    "name": "Doubao Seed 2.0 Lite",
+    "name": "Doubao-Seed-2.0-lite",
     "input_per_1m": 0.08696,
     "output_per_1m": 0.5217,
     "context_window": 262144,
-    "cache_read_per_1m": 0.01739
+    "cache_read_per_1m": 0.02
   },
   "doubao-seed-2-0-lite-260428": {
     "name": "Doubao Seed 2.0 Lite 260428",
@@ -4305,11 +4226,11 @@
     "cache_read_per_1m": 0.01808
   },
   "doubao-seed-2-0-mini": {
-    "name": "Doubao Seed 2.0 Mini",
+    "name": "Doubao-Seed-2.0-mini",
     "input_per_1m": 0.02899,
     "output_per_1m": 0.2899,
     "context_window": 262144,
-    "cache_read_per_1m": 0.005797
+    "cache_read_per_1m": 0.01
   },
   "doubao-seed-2-0-mini-260428": {
     "name": "Doubao Seed 2.0 Mini 260428",
@@ -4319,11 +4240,11 @@
     "cache_read_per_1m": 0.006027
   },
   "doubao-seed-2-0-pro": {
-    "name": "Doubao Seed 2.0 Pro",
+    "name": "Doubao-Seed-2.0-pro",
     "input_per_1m": 0.45,
     "output_per_1m": 2.24,
     "context_window": 262144,
-    "cache_read_per_1m": 0.09275
+    "cache_read_per_1m": 0.09
   },
   "doubao-seed-character": {
     "name": "Doubao Seed Character",
@@ -4389,7 +4310,7 @@
     "context_window": 512
   },
   "ember-1": {
-    "name": "Ember 1",
+    "name": "Ember-1",
     "input_per_1m": 2.7,
     "output_per_1m": 13.5,
     "context_window": 1048576,
@@ -4407,7 +4328,7 @@
     "input_per_1m": 0.6,
     "output_per_1m": 1.8,
     "context_window": 1048576,
-    "cache_read_per_1m": 0.025
+    "cache_read_per_1m": 0.0291
   },
   "ergo-1-0-aws-bedrock": {
     "name": "Ergo 1.0 (AWS Bedrock)",
@@ -4476,8 +4397,8 @@
     "name": "ERNIE 5.5 Flash Preview",
     "input_per_1m": 0.28,
     "output_per_1m": 1.13,
-    "context_window": 1024000,
-    "cache_read_per_1m": 0.032
+    "context_window": 1048576,
+    "cache_read_per_1m": 0.028
   },
   "ernie-5-5-flash-preview-baidu": {
     "name": "ERNIE 5.5 Flash Preview (Baidu)",
@@ -4569,7 +4490,7 @@
     "cache_read_per_1m": 0.25
   },
   "fugu-ultra": {
-    "name": "Fugu Ultra v1.1",
+    "name": "Fugu Ultra",
     "input_per_1m": 5,
     "output_per_1m": 30,
     "context_window": 1000000,
@@ -4659,7 +4580,7 @@
     "context_window": 990000
   },
   "gemini-2-0-flash-lite": {
-    "name": "Gemini-2.0-Flash-Lite",
+    "name": "gemini-2.0-flash-lite",
     "input_per_1m": 0.052,
     "output_per_1m": 0.21,
     "context_window": 990000
@@ -4691,7 +4612,7 @@
     "context_window": 65536
   },
   "gemini-2-5-flash-lite": {
-    "name": "Gemini 2.5 Flash Lite",
+    "name": "Gemini 2.5 Flash-Lite",
     "input_per_1m": 0.07,
     "output_per_1m": 0.28,
     "context_window": 1024000,
@@ -4781,10 +4702,10 @@
   },
   "gemini-3-1-flash-lite": {
     "name": "Gemini 3.1 Flash Lite",
-    "input_per_1m": 0.1931,
-    "output_per_1m": 1.159,
+    "input_per_1m": 0.206,
+    "output_per_1m": 1.236,
     "context_window": 1048576,
-    "cache_read_per_1m": 0.025
+    "cache_read_per_1m": 0.03
   },
   "gemini-3-1-flash-lite-eu": {
     "name": "Gemini 3.1 Flash Lite (EU)",
@@ -4841,14 +4762,14 @@
     "cache_read_per_1m": 0.202
   },
   "gemini-3-1-pro-preview": {
-    "name": "Gemini 3.1 Pro (Preview)",
+    "name": "Gemini 3.1 Pro Preview",
     "input_per_1m": 1.648,
     "output_per_1m": 9.888,
     "context_window": 1048576,
-    "cache_read_per_1m": 0.2
+    "cache_read_per_1m": 0.212
   },
   "gemini-3-1-pro-preview-custom-tools": {
-    "name": "Gemini 3.1 Pro (Preview Custom Tools)",
+    "name": "Gemini 3.1 Pro Preview Custom Tools",
     "input_per_1m": 2,
     "output_per_1m": 12,
     "context_window": 1048576,
@@ -4922,7 +4843,7 @@
     "input_per_1m": 0.225,
     "output_per_1m": 1.875,
     "context_window": 1048576,
-    "cache_read_per_1m": 0.0385
+    "cache_read_per_1m": 0.03
   },
   "gemini-3-5-flash-lite-eu": {
     "name": "Gemini 3.5 Flash Lite (EU)",
@@ -4946,11 +4867,10 @@
     "cache_read_per_1m": 0.03
   },
   "gemini-3-5-flash-thinking": {
-    "name": "Gemini 3.5 Flash Thinking",
+    "name": "gemini-3.5-flash-thinking",
     "input_per_1m": 1.5,
     "output_per_1m": 9,
-    "context_window": 1048576,
-    "cache_read_per_1m": 0.15
+    "context_window": 1048576
   },
   "gemini-3-5-live-translate-preview": {
     "name": "Gemini 3.5 Live Translate Preview",
@@ -4969,7 +4889,7 @@
     "input_per_1m": 0.375,
     "output_per_1m": 1.875,
     "context_window": 1048576,
-    "cache_read_per_1m": 0.075
+    "cache_read_per_1m": 0.15
   },
   "gemini-3-6-flash-google-ai-studio": {
     "name": "Gemini 3.6 Flash (Google AI Studio)",
@@ -4990,7 +4910,7 @@
     "input_per_1m": 0.75,
     "output_per_1m": 3.75,
     "context_window": 1048576,
-    "cache_read_per_1m": 0.075
+    "cache_read_per_1m": 0.15
   },
   "gemini-3-7-flash-eu": {
     "name": "Gemini 3.7 Flash (EU)",
@@ -5011,7 +4931,7 @@
     "input_per_1m": 0.3333,
     "output_per_1m": 1.67,
     "context_window": 1048576,
-    "cache_read_per_1m": 0.09625
+    "cache_read_per_1m": 0.0795
   },
   "gemini-3-8-flash-eu": {
     "name": "Gemini 3.8 Flash (EU)",
@@ -5061,11 +4981,11 @@
     "cache_read_per_1m": 0.0404
   },
   "gemini-3-flash-preview": {
-    "name": "gemini-3-flash-preview",
+    "name": "Gemini 3 Flash Preview",
     "input_per_1m": 0.07,
     "output_per_1m": 0.43,
     "context_window": 1048576,
-    "cache_read_per_1m": 0.0475
+    "cache_read_per_1m": 0.05
   },
   "gemini-3-flash-preview-google-ai-studio": {
     "name": "Gemini 3 Flash (Preview) (Google AI Studio)",
@@ -5099,8 +5019,7 @@
     "name": "Gemini 3 Pro Image",
     "input_per_1m": 2,
     "output_per_1m": 12,
-    "context_window": 65536,
-    "cache_read_per_1m": 0.2
+    "context_window": 65536
   },
   "gemini-3-pro-image-preview": {
     "name": "gemini-3-pro-image-preview",
@@ -5119,7 +5038,7 @@
     "input_per_1m": 0.6,
     "output_per_1m": 3,
     "context_window": 1048576,
-    "cache_read_per_1m": 0.2
+    "cache_read_per_1m": 0.1
   },
   "gemini-4-argon-contributor": {
     "name": "Gemini 4 Argon Contributor",
@@ -5300,7 +5219,7 @@
     "cache_read_per_1m": 0.075
   },
   "gemini-flash-lite": {
-    "name": "Gemini Flash Lite Latest",
+    "name": "Gemini Flash-Lite Latest",
     "input_per_1m": 0.25,
     "output_per_1m": 1.5,
     "context_window": 1048576,
@@ -5349,7 +5268,7 @@
     "cache_read_per_1m": 0.15
   },
   "gemini-omni-1-1-flash": {
-    "name": "Gemini-Omni-1.1-Flash",
+    "name": "Gemini Omni 1.1 Flash",
     "input_per_1m": 1.5,
     "output_per_1m": 9,
     "context_window": 131072
@@ -5434,12 +5353,13 @@
     "name": "Gemma 3 4B",
     "input_per_1m": 0.04,
     "output_per_1m": 0.08,
-    "context_window": 128000
+    "context_window": 128000,
+    "cache_read_per_1m": 0.04232
   },
   "gemma-3-4b-it": {
     "name": "Gemma 3 4B IT",
     "input_per_1m": 0.04,
-    "output_per_1m": 0.05,
+    "output_per_1m": 0.08,
     "context_window": 131072
   },
   "gemma-4": {
@@ -5485,11 +5405,10 @@
     "cache_read_per_1m": 0.025
   },
   "gemma-4-26b-a4b": {
-    "name": "Gemma 4 26B A4B",
+    "name": "gemma-4-26b-a4b",
     "input_per_1m": 0.0354,
     "output_per_1m": 0.0943,
-    "context_window": 262144,
-    "cache_read_per_1m": 0.0177
+    "context_window": 262144
   },
   "gemma-4-26b-a4b-chimera-x-heretic": {
     "name": "Gemma 4 26B A4B Chimera X Heretic",
@@ -5510,7 +5429,7 @@
     "input_per_1m": 0.032,
     "output_per_1m": 0.117,
     "context_window": 262144,
-    "cache_read_per_1m": 0.0425
+    "cache_read_per_1m": 0.0131
   },
   "gemma-4-26b-a4b-it-deepinfra": {
     "name": "Gemma 4 26B A4B IT (DeepInfra)",
@@ -5579,7 +5498,7 @@
     "input_per_1m": 0.09,
     "output_per_1m": 0.34,
     "context_window": 262144,
-    "cache_read_per_1m": 0.4
+    "cache_read_per_1m": 0.0144
   },
   "gemma-4-31b-agares": {
     "name": "Gemma 4 31B Agares v1",
@@ -5662,7 +5581,8 @@
     "name": "Gemma 4 31B Instruct",
     "input_per_1m": 0.2804,
     "output_per_1m": 0.5608,
-    "context_window": 128000
+    "context_window": 262144,
+    "cache_read_per_1m": 0.2645
   },
   "gemma-4-31b-isometry-rp": {
     "name": "Gemma 4 31B Isometry RP",
@@ -5675,8 +5595,8 @@
     "name": "Gemma 4 31B IT",
     "input_per_1m": 0.09,
     "output_per_1m": 0.34,
-    "context_window": 256000,
-    "cache_read_per_1m": 0.05
+    "context_window": 262144,
+    "cache_read_per_1m": 0.01
   },
   "gemma-4-31b-it-consensus-protocol": {
     "name": "Gemma 4 31B IT (Consensus Protocol)",
@@ -5797,11 +5717,11 @@
     "cache_read_per_1m": 0.4
   },
   "gemma-4-31b-turbo-tee": {
-    "name": "Gemma 4 31B Turbo TEE",
+    "name": "gemma 4 31B turbo TEE",
     "input_per_1m": 0.1174,
     "output_per_1m": 0.362,
     "context_window": 131072,
-    "cache_read_per_1m": 0.01174
+    "cache_read_per_1m": 0.0708
   },
   "gemma-4-31b-web": {
     "name": "Gemma 4 31B (Web)",
@@ -5829,7 +5749,7 @@
     "cache_read_per_1m": 0.12
   },
   "gemma-sea-lion-v4-27b-it": {
-    "name": "Gemma-SEA-LION-v4-27B-IT",
+    "name": "Gemma Sea Lion V4 27B It",
     "input_per_1m": 0.351,
     "output_per_1m": 0.555,
     "context_window": 128000
@@ -5940,13 +5860,13 @@
   },
   "glm": {
     "name": "GLM Latest",
-    "input_per_1m": 0.6,
-    "output_per_1m": 1.1,
-    "context_window": 1048576,
-    "cache_read_per_1m": 0.2
+    "input_per_1m": 1.4,
+    "output_per_1m": 4.4,
+    "context_window": 1048573,
+    "cache_read_per_1m": 0.26
   },
   "glm-4-32b-0414-128k": {
-    "name": "GLM-4 32B 0414 128K",
+    "name": "GLM-4-32B-0414-128K",
     "input_per_1m": 0.1,
     "output_per_1m": 0.1,
     "context_window": 128000
@@ -5961,14 +5881,15 @@
     "name": "GLM-4.5",
     "input_per_1m": 0.286,
     "output_per_1m": 1.143,
-    "context_window": 131072
+    "context_window": 131072,
+    "cache_read_per_1m": 0.11
   },
   "glm-4-5-air": {
-    "name": "GLM 4.5 Air",
+    "name": "GLM-4.5-Air",
     "input_per_1m": 0.1,
     "output_per_1m": 0.5,
     "context_window": 131072,
-    "cache_read_per_1m": 0.025
+    "cache_read_per_1m": 0.0239
   },
   "glm-4-5-air-thinking": {
     "name": "GLM 4.5 Air (Thinking)",
@@ -6033,10 +5954,11 @@
     "cache_read_per_1m": 0.11
   },
   "glm-4-5v": {
-    "name": "GLM 4.5V",
+    "name": "GLM-4.5V",
     "input_per_1m": 0.274,
     "output_per_1m": 1.096,
-    "context_window": 64000
+    "context_window": 64000,
+    "cache_read_per_1m": 0.05976
   },
   "glm-4-5v-thinking": {
     "name": "GLM 4.5V Thinking",
@@ -6053,11 +5975,11 @@
     "cache_read_per_1m": 0.11
   },
   "glm-4-6": {
-    "name": "GLM 4.6",
+    "name": "GLM-4.6",
     "input_per_1m": 0.274,
     "output_per_1m": 1.096,
     "context_window": 200000,
-    "cache_read_per_1m": 0.26
+    "cache_read_per_1m": 0.11
   },
   "glm-4-6-derestricted": {
     "name": "GLM 4.6 Derestricted v5",
@@ -6109,18 +6031,18 @@
     "cache_read_per_1m": 0.11
   },
   "glm-4-6v": {
-    "name": "GLM 4.6V",
+    "name": "GLM-4.6V",
     "input_per_1m": 0.137,
     "output_per_1m": 0.411,
     "context_window": 131072,
-    "cache_read_per_1m": 0.055
+    "cache_read_per_1m": 0.02988
   },
   "glm-4-6v-flashx": {
-    "name": "GLM 4.6V FlashX",
+    "name": "GLM-4.6V FlashX",
     "input_per_1m": 0.0218,
     "output_per_1m": 0.2184,
     "context_window": 200000,
-    "cache_read_per_1m": 0.0044
+    "cache_read_per_1m": 0.004
   },
   "glm-4-6v-flashx-z-ai": {
     "name": "GLM-4.6V FlashX (Z AI)",
@@ -6154,7 +6076,7 @@
     "input_per_1m": 0.06,
     "output_per_1m": 0.4,
     "context_window": 203000,
-    "cache_read_per_1m": 0.01
+    "cache_read_per_1m": 0.02
   },
   "glm-4-7-flash-heretic": {
     "name": "GLM 4.7 Flash Heretic",
@@ -6175,7 +6097,7 @@
     "input_per_1m": 0.06,
     "output_per_1m": 0.4,
     "context_window": 200000,
-    "cache_read_per_1m": 0.01
+    "cache_read_per_1m": 0.01494
   },
   "glm-4-7-flashx-z-ai": {
     "name": "GLM-4.7 FlashX (Z AI)",
@@ -6226,13 +6148,14 @@
     "cache_read_per_1m": 0.11
   },
   "glm-5": {
-    "name": "Z-Ai/GLM 5",
+    "name": "GLM-5",
     "input_per_1m": 0.573,
     "output_per_1m": 2.58,
-    "context_window": 202752
+    "context_window": 202800,
+    "cache_read_per_1m": 0.2
   },
   "glm-5-1": {
-    "name": "GLM 5.1",
+    "name": "GLM-5.1",
     "input_per_1m": 0.825,
     "output_per_1m": 3.301,
     "context_window": 202745,
@@ -6260,11 +6183,11 @@
     "cache_read_per_1m": 0.26
   },
   "glm-5-1-tee": {
-    "name": "GLM 5.1 TEE",
+    "name": "GLM 5.1 (TEE)",
     "input_per_1m": 0.94,
     "output_per_1m": 2.95,
     "context_window": 202752,
-    "cache_read_per_1m": 0.2544
+    "cache_read_per_1m": 0.1701
   },
   "glm-5-1-tencent-cloud": {
     "name": "GLM-5.1 (Tencent Cloud)",
@@ -6317,10 +6240,10 @@
   },
   "glm-5-2-canopywave": {
     "name": "GLM-5.2 (CanopyWave)",
-    "input_per_1m": 0.84,
-    "output_per_1m": 2.64,
+    "input_per_1m": 0.55,
+    "output_per_1m": 1.93,
     "context_window": 200000,
-    "cache_read_per_1m": 0.156
+    "cache_read_per_1m": 0.14
   },
   "glm-5-2-caveman": {
     "name": "GLM-5.2 Caveman",
@@ -6351,18 +6274,18 @@
     "cache_read_per_1m": 0.26
   },
   "glm-5-2-fast": {
-    "name": "GLM 5.2 Fast",
+    "name": "GLM-5.2-Fast",
     "input_per_1m": 2.1,
     "output_per_1m": 6.6,
     "context_window": 1048576,
-    "cache_read_per_1m": 0.21
+    "cache_read_per_1m": 0.5
   },
   "glm-5-2-fast-preview": {
     "name": "GLM-5.2 Fast Preview",
     "input_per_1m": 2.2,
     "output_per_1m": 7.702,
     "context_window": 1000000,
-    "cache_read_per_1m": 0.55
+    "cache_read_per_1m": 0.56
   },
   "glm-5-2-flexai": {
     "name": "GLM-5.2 (flexai)",
@@ -6476,6 +6399,12 @@
     "context_window": 1000000,
     "cache_read_per_1m": 0.429
   },
+  "glm-5-2-web": {
+    "name": "GLM-5.2 (Web)",
+    "input_per_1m": 1.25,
+    "output_per_1m": 4.4,
+    "context_window": 200000
+  },
   "glm-5-2-z-ai": {
     "name": "GLM-5.2 (Z AI)",
     "input_per_1m": 1.4,
@@ -6487,7 +6416,7 @@
     "name": "GLM-5.3",
     "input_per_1m": 0.0697,
     "output_per_1m": 1.4,
-    "context_window": 1048576,
+    "context_window": 1000000,
     "cache_read_per_1m": 0.26
   },
   "glm-5-3-abliterated": {
@@ -6495,7 +6424,7 @@
     "input_per_1m": 0.39,
     "output_per_1m": 1.32,
     "context_window": 1048576,
-    "cache_read_per_1m": 0.165
+    "cache_read_per_1m": 0.15
   },
   "glm-5-3-alibaba-cloud": {
     "name": "GLM-5.3 (Alibaba Cloud)",
@@ -6523,7 +6452,7 @@
     "input_per_1m": 0.84,
     "output_per_1m": 2.64,
     "context_window": 1000000,
-    "cache_read_per_1m": 0.156
+    "cache_read_per_1m": 0.16
   },
   "glm-5-3-cloudflare": {
     "name": "GLM-5.3 (Cloudflare)",
@@ -6558,7 +6487,7 @@
     "input_per_1m": 1.4,
     "output_per_1m": 4.4,
     "context_window": 1048576,
-    "cache_read_per_1m": 0.21
+    "cache_read_per_1m": 0.39
   },
   "glm-5-3-fast-latest": {
     "name": "GLM 5.3 Fast (Latest)",
@@ -6593,7 +6522,7 @@
     "input_per_1m": 0.0977,
     "output_per_1m": 0.3421,
     "context_window": 1048576,
-    "cache_read_per_1m": 0.088
+    "cache_read_per_1m": 0.03
   },
   "glm-5-3-flash-apac": {
     "name": "GLM-5.3-Flash (APAC)",
@@ -6611,8 +6540,8 @@
   },
   "glm-5-3-flash-canopywave": {
     "name": "GLM-5.3 Flash (CanopyWave)",
-    "input_per_1m": 0.15,
-    "output_per_1m": 0.5,
+    "input_per_1m": 0.05,
+    "output_per_1m": 0.2,
     "context_window": 1000000,
     "cache_read_per_1m": 0.03
   },
@@ -6666,11 +6595,11 @@
     "cache_read_per_1m": 0.03
   },
   "glm-5-3-flash-flex": {
-    "name": "GLM-5.3 Flash Flex",
+    "name": "GLM 5.3 Flash Flex",
     "input_per_1m": 0.075,
     "output_per_1m": 0.25,
     "context_window": 1048573,
-    "cache_read_per_1m": 0.0195
+    "cache_read_per_1m": 0.015
   },
   "glm-5-3-flash-flex-spot": {
     "name": "GLM 5.3 Flash Flex Spot",
@@ -6764,11 +6693,11 @@
     "cache_read_per_1m": 0.0225
   },
   "glm-5-3-flash-tee": {
-    "name": "GLM 5.3 Flash TEE",
+    "name": "GLM 5.3 Flash (TEE)",
     "input_per_1m": 0.08,
     "output_per_1m": 0.5,
     "context_window": 1048576,
-    "cache_read_per_1m": 0.03
+    "cache_read_per_1m": 0.012
   },
   "glm-5-3-flash-tencent-cloud": {
     "name": "GLM-5.3 Flash (Tencent Cloud)",
@@ -6792,11 +6721,11 @@
     "cache_read_per_1m": 0.06
   },
   "glm-5-3-flash-uncensored": {
-    "name": "GLM 5.3 Flash Uncensored",
+    "name": "GLM-5.3 Flash Uncensored",
     "input_per_1m": 0.165,
     "output_per_1m": 0.55,
     "context_window": 1048576,
-    "cache_read_per_1m": 0.07
+    "cache_read_per_1m": 0.19
   },
   "glm-5-3-flash-uncensored-roleplay-routerhub": {
     "name": "GLM 5.3 Flash Uncensored Roleplay (RouterHub)",
@@ -6834,11 +6763,11 @@
     "cache_read_per_1m": 0.075
   },
   "glm-5-3-flashx-legal": {
-    "name": "GLM 5.3 FlashX Legal",
+    "name": "GLM-5.3-FlashX-Legal",
     "input_per_1m": 0.2994,
     "output_per_1m": 1.048,
     "context_window": 1000000,
-    "cache_read_per_1m": 0.075
+    "cache_read_per_1m": 0.08534
   },
   "glm-5-3-flashx-tencent-cloud": {
     "name": "GLM-5.3 FlashX (Tencent Cloud)",
@@ -6859,7 +6788,7 @@
     "input_per_1m": 0.7,
     "output_per_1m": 2.2,
     "context_window": 1048573,
-    "cache_read_per_1m": 0.09425
+    "cache_read_per_1m": 0.13
   },
   "glm-5-3-flex-spot": {
     "name": "GLM 5.3 Flex Spot",
@@ -6867,13 +6796,6 @@
     "output_per_1m": 1.1,
     "context_window": 1048573,
     "cache_read_per_1m": 0.065
-  },
-  "glm-5-3-glm-5-3-fast": {
-    "name": "GLM-5.3 (glm-5.3-fast)",
-    "input_per_1m": 2.1,
-    "output_per_1m": 6.6,
-    "context_window": 1048576,
-    "cache_read_per_1m": 0.39
   },
   "glm-5-3-global": {
     "name": "GLM-5.3 (Global)",
@@ -6928,7 +6850,8 @@
     "name": "GLM-5.3 Prime",
     "input_per_1m": 1.68,
     "output_per_1m": 5.28,
-    "context_window": 1000000
+    "context_window": 1000000,
+    "cache_read_per_1m": 0.56
   },
   "glm-5-3-prime-alibaba-cloud": {
     "name": "GLM-5.3 Prime (Alibaba Cloud)",
@@ -7022,11 +6945,11 @@
     "cache_read_per_1m": 0.26
   },
   "glm-5-3-us": {
-    "name": "GLM-5.3 (US)",
+    "name": "GLM 5.3 (US)",
     "input_per_1m": 1.4,
     "output_per_1m": 4.4,
     "context_window": 1048576,
-    "cache_read_per_1m": 0.3432
+    "cache_read_per_1m": 0.39
   },
   "glm-5-3-z-ai": {
     "name": "GLM-5.3 (Z AI)",
@@ -7036,11 +6959,11 @@
     "cache_read_per_1m": 0.26
   },
   "glm-5-4": {
-    "name": "GLM-5.4",
+    "name": "GLM 5.4",
     "input_per_1m": 0.2778,
     "output_per_1m": 3.33,
     "context_window": 1000000,
-    "cache_read_per_1m": 0.26
+    "cache_read_per_1m": 0.22
   },
   "glm-5-4-baidu": {
     "name": "GLM-5.4 (Baidu)",
@@ -7140,7 +7063,7 @@
     "cache_read_per_1m": 0.17
   },
   "glm-5-turbo": {
-    "name": "GLM 5 Turbo",
+    "name": "GLM-5-Turbo",
     "input_per_1m": 0.72,
     "output_per_1m": 3.2,
     "context_window": 202752,
@@ -7168,11 +7091,11 @@
     "cache_read_per_1m": 0.2
   },
   "glm-5v-turbo": {
-    "name": "GLM 5V Turbo",
+    "name": "GLM-5V-Turbo",
     "input_per_1m": 0.72,
     "output_per_1m": 3.2,
     "context_window": 202752,
-    "cache_read_per_1m": 0.24
+    "cache_read_per_1m": 0.1793
   },
   "glm-5v-turbo-tencent-cloud": {
     "name": "GLM-5V Turbo (Tencent Cloud)",
@@ -7203,11 +7126,11 @@
     "cache_read_per_1m": 0.0578
   },
   "glm-flash-latest-glm-5-3-flash": {
-    "name": "GLM Flash Latest (GLM-5.3-Flash)",
+    "name": "GLM Flash Latest (GLM 5.3 Flash)",
     "input_per_1m": 0.025,
     "output_per_1m": 0.07,
     "context_window": 1048576,
-    "cache_read_per_1m": 0.025
+    "cache_read_per_1m": 0.03
   },
   "glm-flash-latest-tee": {
     "name": "GLM Flash Latest (TEE)",
@@ -7421,10 +7344,10 @@
   },
   "gpt": {
     "name": "GPT Latest",
-    "input_per_1m": 10,
-    "output_per_1m": 50,
-    "context_window": 1050000,
-    "cache_read_per_1m": 1
+    "input_per_1m": 8,
+    "output_per_1m": 40,
+    "context_window": 922000,
+    "cache_read_per_1m": 0.4
   },
   "gpt-3-5-turbo": {
     "name": "GPT-3.5-Turbo",
@@ -7445,7 +7368,7 @@
     "context_window": 16384
   },
   "gpt-3-5-turbo-instruct": {
-    "name": "GPT-3.5-Turbo-Instruct",
+    "name": "GPT-3.5 Turbo Instruct",
     "input_per_1m": 1.4,
     "output_per_1m": 1.8,
     "context_window": 3500
@@ -7460,14 +7383,13 @@
     "name": "GPT-4",
     "input_per_1m": 30,
     "output_per_1m": 60,
-    "context_window": 8191
+    "context_window": 8192
   },
   "gpt-4-1": {
-    "name": "GPT 4.1",
+    "name": "GPT-4.1",
     "input_per_1m": 1.818,
     "output_per_1m": 7.273,
-    "context_window": 1047576,
-    "cache_read_per_1m": 0.5
+    "context_window": 1047576
   },
   "gpt-4-1-azure": {
     "name": "GPT-4.1 (Azure)",
@@ -7491,11 +7413,10 @@
     "cache_read_per_1m": 0.875
   },
   "gpt-4-1-mini": {
-    "name": "GPT 4.1 Mini",
+    "name": "GPT-4.1 Mini",
     "input_per_1m": 0.3636,
     "output_per_1m": 1.455,
-    "context_window": 1047576,
-    "cache_read_per_1m": 0.1
+    "context_window": 1047576
   },
   "gpt-4-1-mini-azure": {
     "name": "GPT-4.1 Mini (Azure)",
@@ -7553,7 +7474,7 @@
     "cache_read_per_1m": 0.5
   },
   "gpt-4-turbo": {
-    "name": "GPT-4-Turbo",
+    "name": "GPT-4 Turbo",
     "input_per_1m": 9,
     "output_per_1m": 27,
     "context_window": 128000
@@ -7565,11 +7486,10 @@
     "context_window": 128000
   },
   "gpt-4o": {
-    "name": "GPT-4o (2024-11-20)",
+    "name": "GPT-4o",
     "input_per_1m": 1.25,
     "output_per_1m": 5,
-    "context_window": 128000,
-    "cache_read_per_1m": 1.25
+    "context_window": 128000
   },
   "gpt-4o-aug": {
     "name": "GPT-4o-Aug",
@@ -7593,11 +7513,10 @@
     "cache_read_per_1m": 2.125
   },
   "gpt-4o-mini": {
-    "name": "GPT-4o mini",
+    "name": "GPT-4o-mini",
     "input_per_1m": 0.075,
     "output_per_1m": 0.3,
-    "context_window": 128000,
-    "cache_read_per_1m": 0.075
+    "context_window": 128000
   },
   "gpt-4o-mini-azure": {
     "name": "GPT-4o Mini (Azure)",
@@ -7634,7 +7553,7 @@
     "context_window": 128000
   },
   "gpt-4o-mini-transcribe": {
-    "name": "GPT-4o mini Transcribe",
+    "name": "GPT-4o Mini Transcribe",
     "input_per_1m": 1.25,
     "output_per_1m": 5,
     "context_window": 16000
@@ -7686,15 +7605,14 @@
     "name": "GPT-5",
     "input_per_1m": 1.063,
     "output_per_1m": 8.5,
-    "context_window": 400000,
-    "cache_read_per_1m": 0.1105
+    "context_window": 400000
   },
   "gpt-5-1": {
-    "name": "gpt-5.1",
+    "name": "GPT-5.1",
     "input_per_1m": 1.063,
     "output_per_1m": 8.5,
     "context_window": 400000,
-    "cache_read_per_1m": 0.1187
+    "cache_read_per_1m": 0.125
   },
   "gpt-5-1-azure": {
     "name": "GPT-5.1 (Azure)",
@@ -7710,11 +7628,11 @@
     "context_window": 128000
   },
   "gpt-5-1-codex": {
-    "name": "gpt-5.1-codex",
+    "name": "GPT-5.1 Codex",
     "input_per_1m": 1.07,
     "output_per_1m": 8.5,
     "context_window": 400000,
-    "cache_read_per_1m": 0.1187
+    "cache_read_per_1m": 0.125
   },
   "gpt-5-1-codex-azure": {
     "name": "GPT-5.1 Codex (Azure)",
@@ -7723,18 +7641,18 @@
     "context_window": 400000
   },
   "gpt-5-1-codex-max": {
-    "name": "GPT 5.1 Codex Max",
+    "name": "GPT-5.1 Codex Max",
     "input_per_1m": 1.1,
     "output_per_1m": 9,
     "context_window": 400000,
     "cache_read_per_1m": 0.125
   },
   "gpt-5-1-codex-mini": {
-    "name": "gpt-5.1-codex-mini",
+    "name": "GPT-5.1 Codex mini",
     "input_per_1m": 0.22,
     "output_per_1m": 1.8,
     "context_window": 400000,
-    "cache_read_per_1m": 0.0237
+    "cache_read_per_1m": 0.025
   },
   "gpt-5-1-codex-mini-azure": {
     "name": "GPT-5.1 Codex mini (Azure)",
@@ -7779,11 +7697,11 @@
     "cache_read_per_1m": 0.25
   },
   "gpt-5-2": {
-    "name": "gpt-5.2",
+    "name": "GPT-5.2",
     "input_per_1m": 1.488,
     "output_per_1m": 11.9,
     "context_window": 400000,
-    "cache_read_per_1m": 0.1662
+    "cache_read_per_1m": 0.175
   },
   "gpt-5-2-azure": {
     "name": "GPT-5.2 (Azure)",
@@ -7799,7 +7717,7 @@
     "context_window": 128000
   },
   "gpt-5-2-codex": {
-    "name": "gpt-5.2-codex",
+    "name": "GPT-5.2 Codex",
     "input_per_1m": 1.6,
     "output_per_1m": 13,
     "context_window": 400000,
@@ -7834,7 +7752,7 @@
     "cache_read_per_1m": 0.175
   },
   "gpt-5-2-pro": {
-    "name": "gpt-5.2-pro",
+    "name": "GPT-5.2 Pro",
     "input_per_1m": 19.09,
     "output_per_1m": 152.73,
     "context_window": 400000
@@ -7859,11 +7777,11 @@
     "context_window": 128000
   },
   "gpt-5-3-codex": {
-    "name": "GPT 5.3 Codex",
+    "name": "GPT-5.3 Codex",
     "input_per_1m": 1.488,
     "output_per_1m": 11.9,
     "context_window": 400000,
-    "cache_read_per_1m": 0.175
+    "cache_read_per_1m": 0.1855
   },
   "gpt-5-3-codex-azure": {
     "name": "GPT-5.3 Codex (Azure)",
@@ -7901,7 +7819,7 @@
     "cache_read_per_1m": 0.16
   },
   "gpt-5-4": {
-    "name": "GPT 5.4",
+    "name": "GPT-5.4",
     "input_per_1m": 0.75,
     "output_per_1m": 6,
     "context_window": 1050000,
@@ -7943,7 +7861,7 @@
     "cache_read_per_1m": 2
   },
   "gpt-5-4-mini": {
-    "name": "GPT 5.4 Mini",
+    "name": "GPT-5.4 mini",
     "input_per_1m": 0.375,
     "output_per_1m": 4,
     "context_window": 272000,
@@ -7971,11 +7889,10 @@
     "cache_read_per_1m": 0.075
   },
   "gpt-5-4-nano": {
-    "name": "GPT 5.4 Nano",
+    "name": "GPT-5.4 Nano",
     "input_per_1m": 0.103,
     "output_per_1m": 0.6438,
-    "context_window": 400000,
-    "cache_read_per_1m": 0.02
+    "context_window": 400000
   },
   "gpt-5-4-nano-azure": {
     "name": "GPT-5.4 Nano (Azure)",
@@ -8024,11 +7941,11 @@
     "cache_read_per_1m": 0.275
   },
   "gpt-5-5": {
-    "name": "GPT 5.5",
+    "name": "GPT-5.5",
     "input_per_1m": 0.1875,
     "output_per_1m": 1.125,
     "context_window": 1050000,
-    "cache_read_per_1m": 0.5
+    "cache_read_per_1m": 0.53
   },
   "gpt-5-5-aws-bedrock-openai": {
     "name": "GPT-5.5 (AWS Bedrock (OpenAI))",
@@ -8069,7 +7986,8 @@
     "name": "GPT-5.5 Pro",
     "input_per_1m": 25.96,
     "output_per_1m": 155.74,
-    "context_window": 1050000
+    "context_window": 1050000,
+    "cache_read_per_1m": 3
   },
   "gpt-5-5-pro-openai": {
     "name": "GPT-5.5 Pro (OpenAI)",
@@ -8089,14 +8007,14 @@
     "input_per_1m": 1.5,
     "output_per_1m": 12,
     "context_window": 372000,
-    "cache_read_per_1m": 0.15
+    "cache_read_per_1m": 0.5
   },
   "gpt-5-6-luna": {
     "name": "GPT-5.6 Luna",
     "input_per_1m": 0.01231,
     "output_per_1m": 0.07385,
     "context_window": 1050000,
-    "cache_read_per_1m": 0.02
+    "cache_read_per_1m": 0.0212
   },
   "gpt-5-6-luna-aws-mantle": {
     "name": "GPT-5.6 Luna (AWS Mantle)",
@@ -8148,11 +8066,10 @@
     "cache_read_per_1m": 0.02
   },
   "gpt-5-6-luna-pro": {
-    "name": "GPT 5.6 Luna Pro",
+    "name": "GPT-5.6 Luna Pro",
     "input_per_1m": 0.2,
     "output_per_1m": 1.2,
-    "context_window": 1050000,
-    "cache_read_per_1m": 0.02
+    "context_window": 1050000
   },
   "gpt-5-6-luna-us": {
     "name": "GPT-5.6 Luna (US)",
@@ -8166,7 +8083,7 @@
     "input_per_1m": 0.2462,
     "output_per_1m": 1.231,
     "context_window": 1050000,
-    "cache_read_per_1m": 0.08
+    "cache_read_per_1m": 0.424
   },
   "gpt-5-6-sol-apac": {
     "name": "GPT-5.6 Sol (APAC)",
@@ -8225,11 +8142,10 @@
     "cache_read_per_1m": 0.5
   },
   "gpt-5-6-sol-pro": {
-    "name": "GPT 5.6 Sol Pro",
+    "name": "GPT-5.6 Sol Pro",
     "input_per_1m": 4,
     "output_per_1m": 20,
-    "context_window": 1050000,
-    "cache_read_per_1m": 0.4
+    "context_window": 1050000
   },
   "gpt-5-6-sol-us": {
     "name": "GPT-5.6 Sol (US)",
@@ -8243,7 +8159,7 @@
     "input_per_1m": 0.1231,
     "output_per_1m": 0.7385,
     "context_window": 1050000,
-    "cache_read_per_1m": 0.074
+    "cache_read_per_1m": 0.212
   },
   "gpt-5-6-terra-aws-mantle": {
     "name": "GPT-5.6 Terra (AWS Mantle)",
@@ -8295,11 +8211,10 @@
     "cache_read_per_1m": 0.2
   },
   "gpt-5-6-terra-pro": {
-    "name": "GPT 5.6 Terra Pro",
+    "name": "GPT-5.6 Terra Pro",
     "input_per_1m": 2,
     "output_per_1m": 12,
-    "context_window": 1050000,
-    "cache_read_per_1m": 0.2
+    "context_window": 1050000
   },
   "gpt-5-6-terra-us": {
     "name": "GPT-5.6 Terra (US)",
@@ -8323,7 +8238,7 @@
     "cache_read_per_1m": 0.11
   },
   "gpt-5-codex": {
-    "name": "GPT-5 Codex",
+    "name": "GPT-5-Codex",
     "input_per_1m": 1.07,
     "output_per_1m": 8.5,
     "context_window": 400000,
@@ -8337,11 +8252,11 @@
     "cache_read_per_1m": 0.1375
   },
   "gpt-5-mini": {
-    "name": "gpt-5-mini",
+    "name": "GPT-5 Mini",
     "input_per_1m": 0.04,
     "output_per_1m": 0.29,
     "context_window": 200000,
-    "cache_read_per_1m": 0.0237
+    "cache_read_per_1m": 0.025
   },
   "gpt-5-mini-azure": {
     "name": "GPT-5 Mini (Azure)",
@@ -8358,11 +8273,10 @@
     "cache_read_per_1m": 0.0275
   },
   "gpt-5-nano": {
-    "name": "gpt-5-nano",
+    "name": "GPT-5 Nano",
     "input_per_1m": 0.0425,
     "output_per_1m": 0.34,
-    "context_window": 400000,
-    "cache_read_per_1m": 0.0047
+    "context_window": 400000
   },
   "gpt-5-nano-azure": {
     "name": "GPT-5 Nano (Azure)",
@@ -8379,7 +8293,7 @@
     "cache_read_per_1m": 0.0055
   },
   "gpt-5-pro": {
-    "name": "gpt-5-pro",
+    "name": "GPT-5 Pro",
     "input_per_1m": 13.64,
     "output_per_1m": 109.09,
     "context_window": 400000
@@ -8394,8 +8308,7 @@
     "name": "GPT-5 Search API",
     "input_per_1m": 1.25,
     "output_per_1m": 10,
-    "context_window": 272000,
-    "cache_read_per_1m": 0.125
+    "context_window": 272000
   },
   "gpt-5-thinking": {
     "name": "gpt-5-thinking",
@@ -8408,7 +8321,7 @@
     "input_per_1m": 0.1231,
     "output_per_1m": 0.6154,
     "context_window": 1050000,
-    "cache_read_per_1m": 0.1283
+    "cache_read_per_1m": 0.106
   },
   "gpt-6-1-sol-aws-mantle": {
     "name": "GPT-6.1 Sol (AWS Mantle)",
@@ -8467,11 +8380,10 @@
     "cache_read_per_1m": 0.1
   },
   "gpt-6-1-sol-pro": {
-    "name": "GPT 6.1 Sol Pro",
+    "name": "GPT-6.1 Sol Pro",
     "input_per_1m": 2,
     "output_per_1m": 10,
-    "context_window": 1050000,
-    "cache_read_per_1m": 0.1
+    "context_window": 1050000
   },
   "gpt-6-1-sol-ultrafast": {
     "name": "GPT-6.1 Sol Ultrafast",
@@ -8488,7 +8400,7 @@
     "cache_read_per_1m": 0.11
   },
   "gpt-6-1-terra": {
-    "name": "GPT 6.1 Terra",
+    "name": "GPT-6.1 Terra",
     "input_per_1m": 0.1557,
     "output_per_1m": 0.7784,
     "context_window": 1050000,
@@ -8544,7 +8456,7 @@
     "cache_read_per_1m": 0.05
   },
   "gpt-6-1-terra-pro": {
-    "name": "GPT 6.1 Terra Pro",
+    "name": "GPT-6.1 Terra Pro",
     "input_per_1m": 1,
     "output_per_1m": 5,
     "context_window": 1050000,
@@ -8558,7 +8470,7 @@
     "cache_read_per_1m": 0.055
   },
   "gpt-6-2-astra": {
-    "name": "GPT 6.2 Astra",
+    "name": "GPT-6.2 Astra",
     "input_per_1m": 2,
     "output_per_1m": 10,
     "context_window": 1050000,
@@ -8614,10 +8526,10 @@
     "cache_read_per_1m": 0.4
   },
   "gpt-6-2-astra-pro": {
-    "name": "GPT 6.2 Astra Pro",
+    "name": "GPT-6.2 Astra Pro",
     "input_per_1m": 8,
     "output_per_1m": 40,
-    "context_window": 922000,
+    "context_window": 1050000,
     "cache_read_per_1m": 0.4
   },
   "gpt-6-2-astra-us": {
@@ -8628,7 +8540,7 @@
     "cache_read_per_1m": 0.44
   },
   "gpt-6-2-sol": {
-    "name": "GPT 6.2 Sol",
+    "name": "GPT-6.2 Sol",
     "input_per_1m": 0.5,
     "output_per_1m": 2.5,
     "context_window": 1050000,
@@ -8684,10 +8596,10 @@
     "cache_read_per_1m": 0.1
   },
   "gpt-6-2-sol-pro": {
-    "name": "GPT 6.2 Sol Pro",
+    "name": "GPT-6.2 Sol Pro",
     "input_per_1m": 2,
     "output_per_1m": 10,
-    "context_window": 922000,
+    "context_window": 1050000,
     "cache_read_per_1m": 0.1
   },
   "gpt-6-2-sol-us": {
@@ -8698,11 +8610,18 @@
     "cache_read_per_1m": 0.11
   },
   "gpt-6-3-astra": {
-    "name": "GPT 6.3 Astra",
+    "name": "GPT-6.3 Astra",
     "input_per_1m": 6.592,
     "output_per_1m": 32.96,
     "context_window": 1050000,
     "cache_read_per_1m": 0.4
+  },
+  "gpt-6-3-astra-eu": {
+    "name": "GPT-6.3 Astra (EU)",
+    "input_per_1m": 8.8,
+    "output_per_1m": 44,
+    "context_window": 1050000,
+    "cache_read_per_1m": 0.44
   },
   "gpt-6-3-astra-fast": {
     "name": "GPT-6.3 Astra (Fast)",
@@ -8744,7 +8663,7 @@
     "input_per_1m": 0.6154,
     "output_per_1m": 3.077,
     "context_window": 1050000,
-    "cache_read_per_1m": 1.283
+    "cache_read_per_1m": 1.06
   },
   "gpt-6-astra-aws-mantle": {
     "name": "GPT-6 Astra (AWS Mantle)",
@@ -8803,7 +8722,7 @@
     "cache_read_per_1m": 1
   },
   "gpt-6-astra-pro": {
-    "name": "GPT 6 Astra Pro",
+    "name": "GPT-6 Astra Pro",
     "input_per_1m": 10,
     "output_per_1m": 50,
     "context_window": 1050000,
@@ -8821,7 +8740,7 @@
     "input_per_1m": 0.025,
     "output_per_1m": 0.125,
     "context_window": 1050000,
-    "cache_read_per_1m": 0.01
+    "cache_read_per_1m": 0.0106
   },
   "gpt-6-luna-aws-mantle": {
     "name": "GPT-6 Luna (AWS Mantle)",
@@ -8873,7 +8792,7 @@
     "cache_read_per_1m": 0.01
   },
   "gpt-6-luna-pro": {
-    "name": "GPT 6 Luna Pro",
+    "name": "GPT-6 Luna Pro",
     "input_per_1m": 0.1,
     "output_per_1m": 0.5,
     "context_window": 1050000,
@@ -8891,7 +8810,7 @@
     "input_per_1m": 0.1231,
     "output_per_1m": 0.6154,
     "context_window": 1050000,
-    "cache_read_per_1m": 0.074
+    "cache_read_per_1m": 0.2
   },
   "gpt-6-sol-aws-mantle": {
     "name": "GPT-6 Sol (AWS Mantle)",
@@ -8936,7 +8855,7 @@
     "cache_read_per_1m": 0.2
   },
   "gpt-6-sol-pro": {
-    "name": "GPT 6 Sol Pro",
+    "name": "GPT-6 Sol Pro",
     "input_per_1m": 2,
     "output_per_1m": 10,
     "context_window": 1050000,
@@ -8954,7 +8873,7 @@
     "input_per_1m": 8,
     "output_per_1m": 40,
     "context_window": 1050000,
-    "cache_read_per_1m": 1
+    "cache_read_per_1m": 0.4
   },
   "gpt-astra-latest-gpt-6-3-astra": {
     "name": "GPT Astra Latest (GPT-6.3 Astra)",
@@ -8979,8 +8898,8 @@
     "name": "GPT Chat Latest",
     "input_per_1m": 2,
     "output_per_1m": 10,
-    "context_window": 1050000,
-    "cache_read_per_1m": 0.1
+    "context_window": 922000,
+    "cache_read_per_1m": 0.5
   },
   "gpt-image-1-5": {
     "name": "GPT-Image-1.5",
@@ -9039,7 +8958,7 @@
     "cache_read_per_1m": 0.075
   },
   "gpt-oss-120b": {
-    "name": "GPT OSS 120B",
+    "name": "gpt-oss-120b",
     "input_per_1m": 0.0291,
     "output_per_1m": 0.1649,
     "context_window": 131072
@@ -9102,11 +9021,10 @@
     "cache_read_per_1m": 0.15
   },
   "gpt-oss-20b": {
-    "name": "GPT-OSS 20B",
+    "name": "gpt-oss-20b",
     "input_per_1m": 0.009,
     "output_per_1m": 0.045,
-    "context_window": 131072,
-    "cache_read_per_1m": 0.0275
+    "context_window": 131072
   },
   "gpt-oss-20b-aws-bedrock-openai": {
     "name": "GPT OSS 20B (AWS Bedrock (OpenAI))",
@@ -9144,7 +9062,8 @@
     "name": "GPT OSS Safeguard 20B",
     "input_per_1m": 0.07,
     "output_per_1m": 0.2,
-    "context_window": 131072
+    "context_window": 128000,
+    "cache_read_per_1m": 0.09
   },
   "gpt-realtime-1-5": {
     "name": "GPT-Realtime-1.5",
@@ -9203,7 +9122,7 @@
     "cache_read_per_1m": 0.05
   },
   "granite-4-0-h-micro": {
-    "name": "Granite-4.0-H-Micro",
+    "name": "Granite 4.0 H Micro",
     "input_per_1m": 0.017,
     "output_per_1m": 0.112,
     "context_window": 131000
@@ -9267,7 +9186,7 @@
     "cache_read_per_1m": 0.075
   },
   "grok-4": {
-    "name": "Grok-4",
+    "name": "Grok 4",
     "input_per_1m": 3,
     "output_per_1m": 15,
     "context_window": 256000,
@@ -9293,16 +9212,18 @@
     "cache_read_per_1m": 0.05
   },
   "grok-4-1-fast-non-reasoning": {
-    "name": "grok-4-1-fast-non-reasoning",
+    "name": "Grok 4.1 Fast (Non-Reasoning)",
     "input_per_1m": 0.19,
     "output_per_1m": 0.475,
-    "context_window": 2000000
+    "context_window": 2000000,
+    "cache_read_per_1m": 0.05
   },
   "grok-4-1-fast-reasoning": {
-    "name": "grok-4-1-fast-reasoning",
+    "name": "Grok 4.1 Fast Reasoning",
     "input_per_1m": 0.19,
     "output_per_1m": 0.475,
-    "context_window": 2000000
+    "context_window": 2000000,
+    "cache_read_per_1m": 0.05
   },
   "grok-4-1-fast-reasoning-azure": {
     "name": "Grok 4.1 Fast Reasoning (Azure)",
@@ -9369,7 +9290,7 @@
     "name": "Grok 4.20 Multi-Agent",
     "input_per_1m": 1.25,
     "output_per_1m": 2.5,
-    "context_window": 2000000,
+    "context_window": 1000000,
     "cache_read_per_1m": 0.2
   },
   "grok-4-20-multi-agent-beta": {
@@ -9397,7 +9318,7 @@
     "name": "Grok 4.20 (Reasoning)",
     "input_per_1m": 1.25,
     "output_per_1m": 2.5,
-    "context_window": 2000000,
+    "context_window": 1000000,
     "cache_read_per_1m": 0.2
   },
   "grok-4-20-reasoning-vertex-ai-openai-compatible": {
@@ -9440,7 +9361,7 @@
     "input_per_1m": 2,
     "output_per_1m": 6,
     "context_window": 500000,
-    "cache_read_per_1m": 0.3
+    "cache_read_per_1m": 0.5
   },
   "grok-4-5-atlascloud": {
     "name": "Grok 4.5 (AtlasCloud)",
@@ -9548,18 +9469,16 @@
     "cache_read_per_1m": 0.5
   },
   "grok-4-fast-non-reasoning": {
-    "name": "Grok-4-Fast-Non-Reasoning",
+    "name": "grok-4-fast-non-reasoning",
     "input_per_1m": 0.2,
     "output_per_1m": 0.5,
-    "context_window": 2000000,
-    "cache_read_per_1m": 0.05
+    "context_window": 2000000
   },
   "grok-4-fast-reasoning": {
-    "name": "Grok-4-Fast-Reasoning",
+    "name": "grok-4-fast-reasoning",
     "input_per_1m": 0.2,
     "output_per_1m": 0.5,
-    "context_window": 2000000,
-    "cache_read_per_1m": 0.05
+    "context_window": 2000000
   },
   "grok-4-xai": {
     "name": "Grok 4 (xAI)",
@@ -9576,11 +9495,11 @@
     "cache_read_per_1m": 0.2
   },
   "grok-code-fast-1": {
-    "name": "grok-code-fast-1",
+    "name": "Grok Code Fast 1",
     "input_per_1m": 0.19,
     "output_per_1m": 1.425,
     "context_window": 256000,
-    "cache_read_per_1m": 0.019
+    "cache_read_per_1m": 0.02
   },
   "grok-latest-grok-4-7": {
     "name": "Grok Latest (Grok 4.7)",
@@ -9611,7 +9530,7 @@
     "name": "Hermes 2 Pro Llama 3 8B",
     "input_per_1m": 0.14,
     "output_per_1m": 0.14,
-    "context_window": 8192
+    "context_window": 131072
   },
   "hermes-3-405b-instruct": {
     "name": "Hermes 3 405B Instruct",
@@ -9783,8 +9702,8 @@
   },
   "hy4-flash": {
     "name": "Hy4 flash",
-    "input_per_1m": 0.04,
-    "output_per_1m": 0.16,
+    "input_per_1m": 0.035,
+    "output_per_1m": 0.1405,
     "context_window": 1048576,
     "cache_read_per_1m": 0.003
   },
@@ -9852,7 +9771,7 @@
     "cache_read_per_1m": 0.015
   },
   "inclusionai-ling-3-0-flash": {
-    "name": "inclusionAI: Ling 3.0 Flash",
+    "name": "InclusionAI Ling 3.0 Flash",
     "input_per_1m": 0.06,
     "output_per_1m": 0.18,
     "context_window": 262144,
@@ -10024,7 +9943,7 @@
     "input_per_1m": 0.45,
     "output_per_1m": 1.2,
     "context_window": 524288,
-    "cache_read_per_1m": 0.116
+    "cache_read_per_1m": 0.1
   },
   "inkling-small-thinking": {
     "name": "Inkling Small Thinking",
@@ -10053,12 +9972,18 @@
     "context_window": 262144,
     "cache_read_per_1m": 0.05
   },
+  "juice-1": {
+    "name": "Juice 1",
+    "input_per_1m": 3.2,
+    "output_per_1m": 17.6,
+    "context_window": 32000
+  },
   "kimi": {
     "name": "Kimi Latest",
     "input_per_1m": 0.192,
     "output_per_1m": 15.9,
     "context_window": 1048576,
-    "cache_read_per_1m": 0.14
+    "cache_read_per_1m": 0.182
   },
   "kimi-fast": {
     "name": "Kimi Fast Latest",
@@ -10071,7 +9996,8 @@
     "name": "Kimi K2",
     "input_per_1m": 0.4,
     "output_per_1m": 2.5,
-    "context_window": 262144
+    "context_window": 262144,
+    "cache_read_per_1m": 0.5
   },
   "kimi-k2-0711": {
     "name": "Kimi K2 0711",
@@ -10130,7 +10056,7 @@
     "input_per_1m": 0.1557,
     "output_per_1m": 0.7784,
     "context_window": 262144,
-    "cache_read_per_1m": 0.2053
+    "cache_read_per_1m": 0.16
   },
   "kimi-k2-6-eu": {
     "name": "Kimi K2.6 (EU)",
@@ -10185,7 +10111,7 @@
     "input_per_1m": 0.275,
     "output_per_1m": 1.1,
     "context_window": 200000,
-    "cache_read_per_1m": 0.1609
+    "cache_read_per_1m": 0.19
   },
   "kimi-k2-7-code-alibaba-cloud": {
     "name": "Kimi K2.7 Code (Alibaba Cloud)",
@@ -10196,10 +10122,10 @@
   },
   "kimi-k2-7-code-canopywave": {
     "name": "Kimi K2.7 Code (CanopyWave)",
-    "input_per_1m": 0.8075,
-    "output_per_1m": 3.4,
+    "input_per_1m": 0.63,
+    "output_per_1m": 2.6,
     "context_window": 262144,
-    "cache_read_per_1m": 0.1615
+    "cache_read_per_1m": 0.13
   },
   "kimi-k2-7-code-eu": {
     "name": "Kimi K2.7 Code (EU)",
@@ -10209,7 +10135,7 @@
     "cache_read_per_1m": 0.31
   },
   "kimi-k2-7-code-high-speed": {
-    "name": "Kimi K2.7 Code High-Speed",
+    "name": "Kimi K2.7 Code High Speed",
     "input_per_1m": 1.9,
     "output_per_1m": 8,
     "context_window": 262144,
@@ -10219,7 +10145,7 @@
     "name": "Kimi K2.7 Code Highspeed",
     "input_per_1m": 1.9,
     "output_per_1m": 8,
-    "context_window": 262144,
+    "context_window": 262000,
     "cache_read_per_1m": 0.38
   },
   "kimi-k2-7-code-highspeed-moonshot-ai": {
@@ -10281,8 +10207,7 @@
     "name": "Kimi K2 Instruct",
     "input_per_1m": 0.5,
     "output_per_1m": 2,
-    "context_window": 131072,
-    "cache_read_per_1m": 0.285
+    "context_window": 131072
   },
   "kimi-k2-instruct-0905": {
     "name": "Kimi K2 Instruct 0905",
@@ -10300,8 +10225,7 @@
     "name": "Kimi K2 Thinking",
     "input_per_1m": 0.4,
     "output_per_1m": 2.5,
-    "context_window": 262144,
-    "cache_read_per_1m": 0.3
+    "context_window": 262144
   },
   "kimi-k3": {
     "name": "Kimi K3",
@@ -10319,8 +10243,8 @@
   },
   "kimi-k3-1-pro-abliterated": {
     "name": "Kimi K3.1 Pro Abliterated",
-    "input_per_1m": 5,
-    "output_per_1m": 28,
+    "input_per_1m": 1.67,
+    "output_per_1m": 5.56,
     "context_window": 1048576,
     "cache_read_per_1m": 0.58
   },
@@ -10354,10 +10278,10 @@
   },
   "kimi-k3-1-pro-canopywave": {
     "name": "Kimi K3.1 Pro (CanopyWave)",
-    "input_per_1m": 1.9,
-    "output_per_1m": 9.5,
+    "input_per_1m": 1.8,
+    "output_per_1m": 9,
     "context_window": 1000000,
-    "cache_read_per_1m": 0.19
+    "cache_read_per_1m": 0.18
   },
   "kimi-k3-1-pro-cyber": {
     "name": "Kimi K3.1 Pro Cyber",
@@ -10413,7 +10337,7 @@
     "input_per_1m": 3.6,
     "output_per_1m": 18,
     "context_window": 1048576,
-    "cache_read_per_1m": 0.2
+    "cache_read_per_1m": 0.18
   },
   "kimi-k3-1-pro-highspeed-global": {
     "name": "Kimi K3.1 Pro Highspeed (Global)",
@@ -10483,7 +10407,7 @@
     "input_per_1m": 3.893,
     "output_per_1m": 20.36,
     "context_window": 1048576,
-    "cache_read_per_1m": 0.1946
+    "cache_read_per_1m": 0.2
   },
   "kimi-k3-1-pro-prime-alibaba-cloud": {
     "name": "Kimi K3.1 Pro Prime (Alibaba Cloud)",
@@ -10606,10 +10530,10 @@
   },
   "kimi-k3-canopywave": {
     "name": "Kimi K3 (CanopyWave)",
-    "input_per_1m": 2.7,
-    "output_per_1m": 13.5,
+    "input_per_1m": 2.4,
+    "output_per_1m": 12,
     "context_window": 1048576,
-    "cache_read_per_1m": 0.27
+    "cache_read_per_1m": 0.24
   },
   "kimi-k3-eu": {
     "name": "Kimi K3 (EU)",
@@ -10623,7 +10547,7 @@
     "input_per_1m": 4.05,
     "output_per_1m": 20.25,
     "context_window": 1048576,
-    "cache_read_per_1m": 0.6
+    "cache_read_per_1m": 0.45
   },
   "kimi-k3-fast-fireworks-ai": {
     "name": "Kimi K3 Fast (Fireworks AI)",
@@ -10659,13 +10583,6 @@
     "output_per_1m": 16.5,
     "context_window": 1048576,
     "cache_read_per_1m": 0.33
-  },
-  "kimi-k3-kimi-k3-fast": {
-    "name": "Kimi K3 (kimi-k3-fast)",
-    "input_per_1m": 4.5,
-    "output_per_1m": 22.5,
-    "context_window": 1048576,
-    "cache_read_per_1m": 0.45
   },
   "kimi-k3-moonshot-ai": {
     "name": "Kimi K3 (Moonshot AI)",
@@ -10728,7 +10645,7 @@
     "input_per_1m": 1.85,
     "output_per_1m": 9.5,
     "context_window": 1048576,
-    "cache_read_per_1m": 0.185
+    "cache_read_per_1m": 0.14
   },
   "kimi-k3-tencent-cloud": {
     "name": "Kimi K3 (Tencent Cloud)",
@@ -10749,7 +10666,7 @@
     "input_per_1m": 3.3,
     "output_per_1m": 16.5,
     "context_window": 1048576,
-    "cache_read_per_1m": 0.33
+    "cache_read_per_1m": 0.45
   },
   "kimi-latest-kimi-k3": {
     "name": "Kimi Latest (Kimi K3)",
@@ -10802,7 +10719,7 @@
     "input_per_1m": 0.08,
     "output_per_1m": 0.33,
     "context_window": 262144,
-    "cache_read_per_1m": 0.0987
+    "cache_read_per_1m": 0.021
   },
   "kolibri-1-hetzner": {
     "name": "Kolibri 1 (Hetzner)",
@@ -10824,20 +10741,6 @@
     "output_per_1m": 0.12,
     "context_window": 131072
   },
-  "large": {
-    "name": "Large",
-    "input_per_1m": 2.116,
-    "output_per_1m": 6.348,
-    "context_window": 128000,
-    "cache_read_per_1m": 0.2116
-  },
-  "large-2407": {
-    "name": "Large 2407",
-    "input_per_1m": 2.116,
-    "output_per_1m": 6.348,
-    "context_window": 131072,
-    "cache_read_per_1m": 0.2116
-  },
   "lfm2-5-2-6b": {
     "name": "LFM2.5 2.6B",
     "input_per_1m": 0.1,
@@ -10846,7 +10749,7 @@
     "cache_read_per_1m": 0.05
   },
   "lfm2-5-24b-a2b": {
-    "name": "LFM2.5 24B A2B",
+    "name": "LFM2.5-24B-A2B",
     "input_per_1m": 0.05,
     "output_per_1m": 0.7,
     "context_window": 128000,
@@ -10883,17 +10786,17 @@
     "input_per_1m": 0.021,
     "output_per_1m": 0.063,
     "context_window": 262144,
-    "cache_read_per_1m": 0.012
+    "cache_read_per_1m": 0.015
   },
   "ling-3-0-flash-fin": {
     "name": "Ling 3.0 Flash Fin",
     "input_per_1m": 0.075,
     "output_per_1m": 0.22,
-    "context_window": 256000,
+    "context_window": 262144,
     "cache_read_per_1m": 0.015
   },
   "ling-3-0-flash-sante": {
-    "name": "Ling-3.0-flash-Sante",
+    "name": "Ling 3.0 Flash Sante",
     "input_per_1m": 0.075,
     "output_per_1m": 0.22,
     "context_window": 262144,
@@ -10911,14 +10814,14 @@
     "input_per_1m": 0.06,
     "output_per_1m": 0.18,
     "context_window": 131072,
-    "cache_read_per_1m": 0.012
+    "cache_read_per_1m": 0.015
   },
   "ling-3-1-flash": {
     "name": "Ling 3.1 Flash",
     "input_per_1m": 0.075,
     "output_per_1m": 0.225,
     "context_window": 1048576,
-    "cache_read_per_1m": 0.066
+    "cache_read_per_1m": 0.06
   },
   "ling-3-1-flash-1019": {
     "name": "Ling 3.1 Flash 1019",
@@ -10946,7 +10849,7 @@
     "input_per_1m": 0.2992,
     "output_per_1m": 0.8975,
     "context_window": 1048576,
-    "cache_read_per_1m": 0.05275
+    "cache_read_per_1m": 0.05
   },
   "ling-3-2-flash": {
     "name": "Ling 3.2 Flash",
@@ -11025,7 +10928,8 @@
     "name": "Llama 3.1 8B",
     "input_per_1m": 0.05,
     "output_per_1m": 0.08,
-    "context_window": 131072
+    "context_window": 131072,
+    "cache_read_per_1m": 0.22
   },
   "llama-3-1-8b-cs": {
     "name": "Llama-3.1-8B-CS",
@@ -11041,10 +10945,10 @@
     "cache_read_per_1m": 0.01
   },
   "llama-3-1-8b-instruct": {
-    "name": "Llama-3.1-8B-Instruct",
+    "name": "Llama 3.1 8B Instruct",
     "input_per_1m": 0.02,
-    "output_per_1m": 0.04,
-    "context_window": 131072
+    "output_per_1m": 0.05,
+    "context_window": 16384
   },
   "llama-3-1-8b-instruct-us": {
     "name": "Llama 3.1 8B Instruct (US)",
@@ -11066,7 +10970,7 @@
     "context_window": 131072
   },
   "llama-3-2-11b-vision-instruct": {
-    "name": "Llama-3.2-11B-Vision-Instruct",
+    "name": "Llama 3.2 11B Vision Instruct",
     "input_per_1m": 0.0485,
     "output_per_1m": 0.676,
     "context_window": 128000
@@ -11084,11 +10988,10 @@
     "context_window": 128000
   },
   "llama-3-2-3b-instruct": {
-    "name": "Llama 3.2 3b Instruct",
+    "name": "Llama 3.2 3B Instruct",
     "input_per_1m": 0.02,
     "output_per_1m": 0.02,
-    "context_window": 16000,
-    "cache_read_per_1m": 0.025
+    "context_window": 16000
   },
   "llama-3-2-3b-uncensored": {
     "name": "Llama 3.2 3B Uncensored",
@@ -11100,8 +11003,7 @@
     "name": "Llama 3.3 70B",
     "input_per_1m": 0.53,
     "output_per_1m": 0.76,
-    "context_window": 128000,
-    "cache_read_per_1m": 1.75
+    "context_window": 128000
   },
   "llama-3-3-70b-euryale": {
     "name": "Llama 3.3 70B Euryale",
@@ -11113,9 +11015,8 @@
   "llama-3-3-70b-instruct": {
     "name": "Llama 3.3 70B Instruct",
     "input_per_1m": 0.1,
-    "output_per_1m": 0.32,
-    "context_window": 131072,
-    "cache_read_per_1m": 0.2733
+    "output_per_1m": 0.3,
+    "context_window": 131072
   },
   "llama-3-3-70b-instruct-abliterated": {
     "name": "Llama 3.3 70B Instruct abliterated",
@@ -11179,8 +11080,7 @@
     "name": "Llama 4 Maverick 17B 128E Instruct",
     "input_per_1m": 0.2688,
     "output_per_1m": 0.8263,
-    "context_window": 430000,
-    "cache_read_per_1m": 0.1344
+    "context_window": 430000
   },
   "llama-4-maverick-17b-128e-instruct-fp8": {
     "name": "Llama 4 Maverick 17B 128E Instruct FP8",
@@ -11192,8 +11092,7 @@
     "name": "Llama 4 Maverick 17B Instruct",
     "input_per_1m": 0.24,
     "output_per_1m": 0.97,
-    "context_window": 1000000,
-    "cache_read_per_1m": 0.17
+    "context_window": 1000000
   },
   "llama-4-maverick-17b-instruct-us": {
     "name": "Llama 4 Maverick 17B Instruct (US)",
@@ -11205,8 +11104,7 @@
     "name": "Llama 4 Scout",
     "input_per_1m": 0.085,
     "output_per_1m": 0.46,
-    "context_window": 328000,
-    "cache_read_per_1m": 0.0425
+    "context_window": 328000
   },
   "llama-4-scout-17b": {
     "name": "Llama 4 Scout 17B",
@@ -11239,7 +11137,7 @@
     "context_window": 10000000
   },
   "llama-guard-3-8b": {
-    "name": "Llama-Guard-3-8B",
+    "name": "Llama Guard 3 8B",
     "input_per_1m": 0.055,
     "output_per_1m": 0.055,
     "context_window": 131072
@@ -11254,7 +11152,8 @@
     "name": "Llama Prompt Guard 2 22M",
     "input_per_1m": 0.03,
     "output_per_1m": 0.03,
-    "context_window": 512
+    "context_window": 512,
+    "cache_read_per_1m": 0.015
   },
   "llama-prompt-guard-2-86m": {
     "name": "Llama Prompt Guard 2 86M",
@@ -11355,8 +11254,7 @@
     "name": "Magistral Medium (latest)",
     "input_per_1m": 1.5,
     "output_per_1m": 7.5,
-    "context_window": 262144,
-    "cache_read_per_1m": 0.15
+    "context_window": 262144
   },
   "magistral-small-1-2": {
     "name": "Magistral Small 1.2",
@@ -11493,7 +11391,7 @@
     "context_window": 131072
   },
   "meta-llama-3-3-70b-instruct": {
-    "name": "Meta-Llama-3_3-70B-Instruct",
+    "name": "Meta Llama 3.3 70B Instruct",
     "input_per_1m": 0.13,
     "output_per_1m": 0.39,
     "context_window": 128000
@@ -11530,7 +11428,7 @@
     "context_window": 131072
   },
   "meta-llama-guard-4-12b": {
-    "name": "Meta: Llama Guard 4 12B",
+    "name": "Meta Llama Guard 4 12B",
     "input_per_1m": 0.18,
     "output_per_1m": 0.18,
     "context_window": 163840
@@ -11553,6 +11451,13 @@
     "output_per_1m": 0.5,
     "context_window": 1048576,
     "cache_read_per_1m": 0.004
+  },
+  "meta-muse-ember-1-1": {
+    "name": "Meta: Muse Ember 1.1",
+    "input_per_1m": 0.07,
+    "output_per_1m": 0.35,
+    "context_window": 1048576,
+    "cache_read_per_1m": 0.002
   },
   "meta-muse-spark-1-2-contributor": {
     "name": "Meta: Muse Spark 1.2 Contributor",
@@ -11670,7 +11575,7 @@
     "input_per_1m": 0.387,
     "output_per_1m": 0.783,
     "context_window": 1048576,
-    "cache_read_per_1m": 0.003625
+    "cache_read_per_1m": 0.0036
   },
   "mimo-v2-6-pro-deepinfra": {
     "name": "MiMo V2.6 Pro (DeepInfra)",
@@ -11694,7 +11599,7 @@
     "cache_read_per_1m": 0.0036
   },
   "mimo-v2-6-pro-ultraspeed": {
-    "name": "MiMo V2.6 Pro UltraSpeed",
+    "name": "MiMo-V2.6-Pro-UltraSpeed",
     "input_per_1m": 4.35,
     "output_per_1m": 8.7,
     "context_window": 1048576,
@@ -11736,23 +11641,23 @@
     "cache_read_per_1m": 0.06
   },
   "minimax-m1": {
-    "name": "MiniMax M1",
+    "name": "MiniMax-M1",
     "input_per_1m": 0.132,
     "output_per_1m": 1.254,
     "context_window": 1000000
   },
   "minimax-m2": {
-    "name": "Minimax/Minimax-M2",
+    "name": "MiniMax-M2",
     "input_per_1m": 0.2,
     "output_per_1m": 1,
-    "context_window": 196608
+    "context_window": 196608,
+    "cache_read_per_1m": 0.0314
   },
   "minimax-m2-1": {
-    "name": "Minimax M2.1",
+    "name": "MiniMax M2.1",
     "input_per_1m": 0.27,
     "output_per_1m": 1.1,
-    "context_window": 196608,
-    "cache_read_per_1m": 0.03
+    "context_window": 196608
   },
   "minimax-m2-1-lightning": {
     "name": "MiniMax M2.1 Lightning",
@@ -11773,16 +11678,18 @@
     "context_window": 196608
   },
   "minimax-m2-5": {
-    "name": "Minimax/Minimax-M2.5",
+    "name": "MiniMax-M2.5",
     "input_per_1m": 0.15,
     "output_per_1m": 1.15,
-    "context_window": 1000000
+    "context_window": 1000000,
+    "cache_read_per_1m": 0.03
   },
   "minimax-m2-5-highspeed": {
-    "name": "Minimax/Minimax-M2.5 Highspeed",
+    "name": "MiniMax-M2.5-highspeed",
     "input_per_1m": 0.6,
     "output_per_1m": 2.4,
-    "context_window": 204800
+    "context_window": 204800,
+    "cache_read_per_1m": 0.0314
   },
   "minimax-m2-5-highspeed-minimax": {
     "name": "MiniMax M2.5 Highspeed (MiniMax)",
@@ -11813,11 +11720,11 @@
     "cache_read_per_1m": 0.06
   },
   "minimax-m2-7-highspeed": {
-    "name": "MiniMax M2.7 highspeed",
+    "name": "MiniMax-M2.7-highspeed",
     "input_per_1m": 0.38,
     "output_per_1m": 1.7,
     "context_window": 196608,
-    "cache_read_per_1m": 0.0611
+    "cache_read_per_1m": 0.0627
   },
   "minimax-m2-7-highspeed-minimax": {
     "name": "MiniMax M2.7 Highspeed (MiniMax)",
@@ -11868,7 +11775,7 @@
     "cache_read_per_1m": 0.06
   },
   "minimax-m3-1-flash": {
-    "name": "MiniMax M3.1 Flash",
+    "name": "MiniMax-M3.1-Flash",
     "input_per_1m": 0.02,
     "output_per_1m": 0.08,
     "context_window": 1048576,
@@ -11973,18 +11880,18 @@
     "cache_read_per_1m": 0.06
   },
   "minimax-m4": {
-    "name": "MiniMax M4",
+    "name": "MiniMax-M4",
     "input_per_1m": 0.6,
     "output_per_1m": 2.325,
     "context_window": 1048576,
     "cache_read_per_1m": 0.05
   },
   "minimax-m4-highspeed": {
-    "name": "MiniMax M4 Highspeed",
+    "name": "MiniMax-M4-Highspeed",
     "input_per_1m": 1.492,
     "output_per_1m": 5.969,
     "context_window": 1000000,
-    "cache_read_per_1m": 0.1
+    "cache_read_per_1m": 0.0899
   },
   "minimax-minimax-m2-1": {
     "name": "MiniMax: MiniMax M2.1",
@@ -12011,8 +11918,7 @@
     "name": "Ministral 14B",
     "input_per_1m": 0.15,
     "output_per_1m": 0.15,
-    "context_window": 32768,
-    "cache_read_per_1m": 0.02
+    "context_window": 32768
   },
   "ministral-14b-2512": {
     "name": "ministral-14b-2512",
@@ -12036,8 +11942,7 @@
     "name": "Ministral 3 14B",
     "input_per_1m": 0.2,
     "output_per_1m": 0.2,
-    "context_window": 262144,
-    "cache_read_per_1m": 0.02
+    "context_window": 262144
   },
   "ministral-3-14b-2512": {
     "name": "Ministral 3 14B 2512",
@@ -12063,8 +11968,7 @@
     "name": "Ministral 3 3B",
     "input_per_1m": 0.1,
     "output_per_1m": 0.1,
-    "context_window": 256000,
-    "cache_read_per_1m": 0.01
+    "context_window": 256000
   },
   "ministral-3-3b-2512": {
     "name": "Ministral 3 3B 2512",
@@ -12084,15 +11988,14 @@
     "name": "Ministral 3 8B",
     "input_per_1m": 0.15,
     "output_per_1m": 0.15,
-    "context_window": 256000,
-    "cache_read_per_1m": 0.015
+    "context_window": 128000
   },
   "ministral-3-8b-2512": {
     "name": "Ministral 3 8B 2512",
     "input_per_1m": 0.135,
     "output_per_1m": 0.135,
     "context_window": 8192,
-    "cache_read_per_1m": 0.0675
+    "cache_read_per_1m": 0.015
   },
   "ministral-3-8b-latest": {
     "name": "Ministral 3 8B (latest)",
@@ -12105,8 +12008,7 @@
     "name": "Ministral 3B",
     "input_per_1m": 0.1,
     "output_per_1m": 0.1,
-    "context_window": 131072,
-    "cache_read_per_1m": 0.01
+    "context_window": 131072
   },
   "ministral-3b-latest": {
     "name": "Ministral 3B (latest)",
@@ -12125,8 +12027,7 @@
     "name": "Ministral 8B",
     "input_per_1m": 0.15,
     "output_per_1m": 0.15,
-    "context_window": 262144,
-    "cache_read_per_1m": 0.015
+    "context_window": 262144
   },
   "ministral-8b-latest": {
     "name": "Ministral 8B (latest)",
@@ -12195,7 +12096,7 @@
     "cache_read_per_1m": 0.2
   },
   "mistral-large-2512": {
-    "name": "Mistral Large 2512",
+    "name": "mistral-large-2512",
     "input_per_1m": 0.5,
     "output_per_1m": 1.5,
     "context_window": 262144
@@ -12204,7 +12105,7 @@
     "name": "Mistral Large 3",
     "input_per_1m": 0.5,
     "output_per_1m": 1.5,
-    "context_window": 256000
+    "context_window": 262144
   },
   "mistral-large-3-2512": {
     "name": "Mistral Large 3 2512",
@@ -12234,8 +12135,8 @@
     "name": "Mistral Large 4",
     "input_per_1m": 0.68,
     "output_per_1m": 2.09,
-    "context_window": 524288,
-    "cache_read_per_1m": 0.07
+    "context_window": 1048576,
+    "cache_read_per_1m": 0.14
   },
   "mistral-large-4-eu": {
     "name": "Mistral Large 4 (EU)",
@@ -12262,8 +12163,7 @@
     "name": "Mistral Large (latest)",
     "input_per_1m": 0.5,
     "output_per_1m": 1.5,
-    "context_window": 1048576,
-    "cache_read_per_1m": 0.07
+    "context_window": 1048576
   },
   "mistral-large-latest-mistral-ai": {
     "name": "Mistral Large Latest (Mistral AI)",
@@ -12283,14 +12183,13 @@
     "input_per_1m": 0.4,
     "output_per_1m": 2,
     "context_window": 128000,
-    "cache_read_per_1m": 0.15
+    "cache_read_per_1m": 0.04
   },
   "mistral-medium-3-5": {
     "name": "Mistral Medium 3.5",
     "input_per_1m": 1.5,
     "output_per_1m": 7.5,
-    "context_window": 256000,
-    "cache_read_per_1m": 0.75
+    "context_window": 262144
   },
   "mistral-medium-3-5-128b": {
     "name": "Mistral Medium 3.5 128B",
@@ -12315,8 +12214,7 @@
     "name": "Mistral Medium (latest)",
     "input_per_1m": 0.4,
     "output_per_1m": 2,
-    "context_window": 262144,
-    "cache_read_per_1m": 0.15
+    "context_window": 262144
   },
   "mistral-medium-latest-eu": {
     "name": "Mistral Medium (latest) (EU)",
@@ -12369,7 +12267,7 @@
   },
   "mistral-nemo": {
     "name": "Mistral Nemo",
-    "input_per_1m": 0.023,
+    "input_per_1m": 0.029,
     "output_per_1m": 0.03,
     "context_window": 131072
   },
@@ -12377,8 +12275,7 @@
     "name": "Mistral Nemo Instruct 2407",
     "input_per_1m": 0.02,
     "output_per_1m": 0.04,
-    "context_window": 131072,
-    "cache_read_per_1m": 0.0257
+    "context_window": 131072
   },
   "mistral-pixtral-large-2502": {
     "name": "Mistral: Pixtral Large 2502",
@@ -12455,7 +12352,7 @@
     "context_window": 256000
   },
   "mistral-small-3-2-24b-instruct-2506": {
-    "name": "Mistral Small 3.2 24B Instruct 2506",
+    "name": "Mistral-Small-3.2-24B-Instruct-2506",
     "input_per_1m": 0.1,
     "output_per_1m": 0.31,
     "context_window": 131072
@@ -12476,8 +12373,7 @@
     "name": "Mistral Small 4 119B",
     "input_per_1m": 0.4,
     "output_per_1m": 1.4,
-    "context_window": 262144,
-    "cache_read_per_1m": 0.2
+    "context_window": 262144
   },
   "mistral-small-4-119b-thinking": {
     "name": "Mistral Small 4 119B Thinking",
@@ -12503,8 +12399,7 @@
     "name": "Mistral Small (latest)",
     "input_per_1m": 0.15,
     "output_per_1m": 0.6,
-    "context_window": 262144,
-    "cache_read_per_1m": 0.015
+    "context_window": 256000
   },
   "mixtral-8x7b-instruct": {
     "name": "Mixtral 8x7B Instruct v0.1",
@@ -12652,6 +12547,13 @@
     "context_window": 1048576,
     "cache_read_per_1m": 0.002
   },
+  "muse-ember-1-1-meta": {
+    "name": "Muse Ember 1.1 (Meta)",
+    "input_per_1m": 0.07,
+    "output_per_1m": 0.35,
+    "context_window": 1048576,
+    "cache_read_per_1m": 0.002
+  },
   "muse-glimmer-30b": {
     "name": "Muse Glimmer 30B",
     "input_per_1m": 0.11,
@@ -12684,7 +12586,7 @@
     "name": "Muse Spark 1.1",
     "input_per_1m": 1.25,
     "output_per_1m": 4.25,
-    "context_window": 1000000,
+    "context_window": 1048576,
     "cache_read_per_1m": 0.15
   },
   "muse-spark-1-1-meta": {
@@ -12702,21 +12604,7 @@
     "cache_read_per_1m": 0.15
   },
   "muse-spark-1-2-contributor": {
-    "name": "Muse Spark 1.2 Contributor",
-    "input_per_1m": 0.1,
-    "output_per_1m": 0.2,
-    "context_window": 1048576,
-    "cache_read_per_1m": 0.002
-  },
-  "muse-spark-1-2-contributor-data-used-for-training": {
-    "name": "Muse Spark 1.2 Contributor (Data Used for Training)",
-    "input_per_1m": 0.1,
-    "output_per_1m": 0.2,
-    "context_window": 1000000,
-    "cache_read_per_1m": 0.002
-  },
-  "muse-spark-1-2-contributor-meta-contributor": {
-    "name": "Muse Spark 1.2 Contributor (Meta Contributor)",
+    "name": "Muse Spark 1.2 (Contributor)",
     "input_per_1m": 0.1,
     "output_per_1m": 0.2,
     "context_window": 1048576,
@@ -12737,14 +12625,7 @@
     "cache_read_per_1m": 0.15
   },
   "muse-spark-1-3-contributor": {
-    "name": "Muse Spark 1.3 Contributor",
-    "input_per_1m": 0.1,
-    "output_per_1m": 0.2,
-    "context_window": 1048576,
-    "cache_read_per_1m": 0.002
-  },
-  "muse-spark-1-3-contributor-meta-contributor": {
-    "name": "Muse Spark 1.3 Contributor (Meta Contributor)",
+    "name": "Muse Spark 1.3 (Contributor)",
     "input_per_1m": 0.1,
     "output_per_1m": 0.2,
     "context_window": 1048576,
@@ -12825,7 +12706,7 @@
     "input_per_1m": 0.08,
     "output_per_1m": 0.11,
     "context_window": 4096,
-    "cache_read_per_1m": 0.05015
+    "cache_read_per_1m": 1.984
   },
   "mythomax-l2-13b": {
     "name": "MythoMax L2 13B",
@@ -12834,16 +12715,16 @@
     "context_window": 4096
   },
   "nano-banana": {
-    "name": "Nano-Banana",
+    "name": "Nano Banana",
     "input_per_1m": 0.21,
     "output_per_1m": 1.8,
     "context_window": 65536,
-    "cache_read_per_1m": 0.021
+    "cache_read_per_1m": 0.03
   },
   "nano-banana-2": {
     "name": "Nano Banana 2",
-    "input_per_1m": 0.2575,
-    "output_per_1m": 1.545,
+    "input_per_1m": 0.412,
+    "output_per_1m": 2.472,
     "context_window": 131072
   },
   "nano-banana-2-1": {
@@ -12854,10 +12735,9 @@
   },
   "nano-banana-2-lite": {
     "name": "Nano Banana 2 Lite",
-    "input_per_1m": 0.1288,
-    "output_per_1m": 0.7725,
-    "context_window": 65536,
-    "cache_read_per_1m": 0.025
+    "input_per_1m": 0.206,
+    "output_per_1m": 1.236,
+    "context_window": 65536
   },
   "nano-banana-2-preview": {
     "name": "Nano Banana 2 Preview",
@@ -12869,8 +12749,7 @@
     "name": "Nano Banana 3",
     "input_per_1m": 1.5,
     "output_per_1m": 7.5,
-    "context_window": 65536,
-    "cache_read_per_1m": 0.15
+    "context_window": 131072
   },
   "nano-banana-gemini-2-5-flash-image": {
     "name": "Nano Banana (Gemini 2.5 Flash Image)",
@@ -12880,11 +12759,11 @@
     "cache_read_per_1m": 0.03
   },
   "nano-banana-pro": {
-    "name": "Nano-Banana-Pro",
+    "name": "Nano Banana Pro",
     "input_per_1m": 1.648,
     "output_per_1m": 9.888,
     "context_window": 65536,
-    "cache_read_per_1m": 0.202
+    "cache_read_per_1m": 0.2
   },
   "nano-banana-pro-preview": {
     "name": "Nano Banana Pro Preview",
@@ -12897,8 +12776,7 @@
     "name": "Nemotron 3.5 Content Safety",
     "input_per_1m": 0.05,
     "output_per_1m": 0.15,
-    "context_window": 131072,
-    "cache_read_per_1m": 0.025
+    "context_window": 131072
   },
   "nemotron-3-5-lightning": {
     "name": "Nemotron 3.5 Lightning",
@@ -12919,7 +12797,7 @@
     "input_per_1m": 0.02,
     "output_per_1m": 0.096,
     "context_window": 1048576,
-    "cache_read_per_1m": 0.0368
+    "cache_read_per_1m": 0.01
   },
   "nemotron-3-5-lightning-30b-a3b-spot": {
     "name": "Nemotron 3.5 Lightning 30B A3B Spot",
@@ -12938,16 +12816,16 @@
   "nemotron-3-5-super-vl": {
     "name": "Nemotron 3.5 Super VL",
     "input_per_1m": 0.15,
-    "output_per_1m": 0.47,
-    "context_window": 1048576,
-    "cache_read_per_1m": 0.04
+    "output_per_1m": 0.5,
+    "context_window": 262144,
+    "cache_read_per_1m": 0.02
   },
   "nemotron-3-5-super-vl-120b-a12b": {
     "name": "Nemotron 3.5 Super VL 120B A12B",
     "input_per_1m": 0.08,
     "output_per_1m": 0.45,
     "context_window": 262144,
-    "cache_read_per_1m": 0.114
+    "cache_read_per_1m": 0.04
   },
   "nemotron-3-5-super-vl-deepinfra": {
     "name": "Nemotron 3.5 Super VL (DeepInfra)",
@@ -13006,22 +12884,21 @@
     "name": "Nemotron 3 Super 120B A12B",
     "input_per_1m": 0.06,
     "output_per_1m": 0.32,
-    "context_window": 262144,
-    "cache_read_per_1m": 0.114
+    "context_window": 262144
   },
   "nemotron-3-ultra": {
     "name": "Nemotron 3 Ultra",
     "input_per_1m": 0.1,
     "output_per_1m": 3,
     "context_window": 262144,
-    "cache_read_per_1m": 0.12
+    "cache_read_per_1m": 0.1
   },
   "nemotron-3-ultra-550b-a55b": {
     "name": "Nemotron 3 Ultra 550B A55B",
     "input_per_1m": 0.1,
     "output_per_1m": 0.1,
     "context_window": 131072,
-    "cache_read_per_1m": 0.1
+    "cache_read_per_1m": 0.12
   },
   "nemotron-3-ultra-550b-a55b-spot": {
     "name": "Nemotron 3 Ultra 550B A55B Spot",
@@ -13231,7 +13108,8 @@
     "name": "Nova Lite",
     "input_per_1m": 0.06,
     "output_per_1m": 0.24,
-    "context_window": 300000
+    "context_window": 300000,
+    "cache_read_per_1m": 0.015
   },
   "nova-lite-1-0": {
     "name": "Nova Lite 1.0",
@@ -13271,7 +13149,8 @@
     "name": "Nova Micro",
     "input_per_1m": 0.035,
     "output_per_1m": 0.14,
-    "context_window": 128000
+    "context_window": 128000,
+    "cache_read_per_1m": 0.00875
   },
   "nova-micro-1-0": {
     "name": "Nova Micro 1.0",
@@ -13304,7 +13183,8 @@
     "name": "Nova Pro",
     "input_per_1m": 0.8,
     "output_per_1m": 3.2,
-    "context_window": 300000
+    "context_window": 300000,
+    "cache_read_per_1m": 0.2
   },
   "nova-pro-1-0": {
     "name": "Nova Pro 1.0",
@@ -13361,11 +13241,11 @@
     "cache_read_per_1m": 0.01
   },
   "nvidia-nemotron-3-5-super-vl": {
-    "name": "Nvidia Nemotron 3.5 Super VL",
+    "name": "NVIDIA Nemotron 3.5 Super VL",
     "input_per_1m": 0.06,
     "output_per_1m": 0.35,
     "context_window": 1048576,
-    "cache_read_per_1m": 0.02
+    "cache_read_per_1m": 0.06
   },
   "nvidia-nemotron-3-5-super-vl-120b": {
     "name": "NVIDIA Nemotron 3.5 Super VL 120B",
@@ -13382,11 +13262,10 @@
     "cache_read_per_1m": 0.012
   },
   "nvidia-nemotron-3-nano-30b-a3b": {
-    "name": "NVIDIA-Nemotron-3-Nano-30B-A3B",
+    "name": "nvidia-nemotron-3-nano-30b-a3b",
     "input_per_1m": 0.06,
     "output_per_1m": 0.24,
-    "context_window": 262144,
-    "cache_read_per_1m": 0.012
+    "context_window": 256000
   },
   "nvidia-nemotron-3-super-120b": {
     "name": "Nvidia Nemotron 3 Super 120B",
@@ -13399,7 +13278,7 @@
     "name": "NVIDIA Nemotron 3 Super 120B A12B",
     "input_per_1m": 0.15,
     "output_per_1m": 0.65,
-    "context_window": 256000
+    "context_window": 262144
   },
   "nvidia-nemotron-3-super-120b-thinking": {
     "name": "Nvidia Nemotron 3 Super 120B Thinking",
@@ -13455,7 +13334,7 @@
     "context_window": 262144
   },
   "nvidia-nemotron-nano-9b": {
-    "name": "Nvidia Nemotron Nano 9B V2",
+    "name": "NVIDIA Nemotron Nano 9B v2",
     "input_per_1m": 0.06,
     "output_per_1m": 0.23,
     "context_window": 131072
@@ -13489,7 +13368,7 @@
     "input_per_1m": 1.818,
     "output_per_1m": 7.273,
     "context_window": 200000,
-    "cache_read_per_1m": 0.475
+    "cache_read_per_1m": 0.5
   },
   "o3-deep-research": {
     "name": "o3-deep-research",
@@ -13561,7 +13440,7 @@
   "oathbreaker-kimi-k3-1-pro-abliterated": {
     "name": "Oathbreaker Kimi K3.1 Pro Abliterated",
     "input_per_1m": 4.5,
-    "output_per_1m": 9,
+    "output_per_1m": 7,
     "context_window": 524288,
     "cache_read_per_1m": 0.45
   },
@@ -13577,7 +13456,7 @@
     "input_per_1m": 1,
     "output_per_1m": 5,
     "context_window": 1000000,
-    "cache_read_per_1m": 0.2
+    "cache_read_per_1m": 0.1
   },
   "olmocr-2-7b": {
     "name": "olmOCR 2 7B",
@@ -13604,7 +13483,7 @@
     "name": "OpenAI GPT 120B",
     "input_per_1m": 0.1,
     "output_per_1m": 0.5,
-    "context_window": 128072,
+    "context_window": 131072,
     "cache_read_per_1m": 0.1
   },
   "openai-gpt-4-1": {
@@ -13657,7 +13536,7 @@
     "cache_read_per_1m": 2.125
   },
   "openai-gpt-4o-mini": {
-    "name": "OpenAI: GPT-4o-mini (2024-07-18)",
+    "name": "OpenAI GPT-4o-mini",
     "input_per_1m": 0.15,
     "output_per_1m": 0.6,
     "context_window": 128000,
@@ -13831,10 +13710,10 @@
   },
   "openai-gpt-5-6-sol-fast": {
     "name": "OpenAI: GPT 5.6 Sol (Fast)",
-    "input_per_1m": 8,
-    "output_per_1m": 40,
+    "input_per_1m": 10,
+    "output_per_1m": 60,
     "context_window": 1050000,
-    "cache_read_per_1m": 0.8
+    "cache_read_per_1m": 1
   },
   "openai-gpt-5-6-terra": {
     "name": "OpenAI GPT-5.6 Terra",
@@ -13858,11 +13737,11 @@
     "cache_read_per_1m": 0.125
   },
   "openai-gpt-5-codex": {
-    "name": "OpenAI: GPT-5-Codex",
+    "name": "OpenAI: GPT-5 Codex",
     "input_per_1m": 1.25,
     "output_per_1m": 10,
     "context_window": 400000,
-    "cache_read_per_1m": 0.13
+    "cache_read_per_1m": 0.125
   },
   "openai-gpt-5-mini": {
     "name": "OpenAI GPT-5 Mini",
@@ -13906,7 +13785,7 @@
     "cache_read_per_1m": 0.1
   },
   "openai-gpt-6-1-terra": {
-    "name": "OpenAI: GPT-6.1 Terra",
+    "name": "OpenAI GPT-6.1 Terra",
     "input_per_1m": 1,
     "output_per_1m": 5,
     "context_window": 1050000,
@@ -13927,7 +13806,7 @@
     "cache_read_per_1m": 0.05
   },
   "openai-gpt-6-2-astra": {
-    "name": "OpenAI: GPT-6.2 Astra",
+    "name": "OpenAI GPT-6.2 Astra",
     "input_per_1m": 8,
     "output_per_1m": 40,
     "context_window": 1050000,
@@ -13948,7 +13827,7 @@
     "cache_read_per_1m": 0.4
   },
   "openai-gpt-6-2-sol": {
-    "name": "OpenAI: GPT-6.2 Sol",
+    "name": "OpenAI GPT-6.2 Sol",
     "input_per_1m": 2,
     "output_per_1m": 10,
     "context_window": 1050000,
@@ -14088,17 +13967,16 @@
     "cache_read_per_1m": 0.075
   },
   "openai-gpt-oss-120b": {
-    "name": "OpenAI GPT OSS 120B",
+    "name": "OpenAI GPT-OSS 120b",
     "input_per_1m": 0.04,
     "output_per_1m": 0.16,
     "context_window": 131072
   },
   "openai-gpt-oss-20b": {
-    "name": "OpenAI GPT-oss-20b",
+    "name": "OpenAI GPT-OSS 20b",
     "input_per_1m": 0.05,
-    "output_per_1m": 0.45,
-    "context_window": 128000,
-    "cache_read_per_1m": 0.01
+    "output_per_1m": 0.2,
+    "context_window": 131072
   },
   "openai-gpt-oss-safeguard-120b": {
     "name": "OpenAI: GPT OSS Safeguard 120B",
@@ -14121,7 +13999,7 @@
     "cache_read_per_1m": 0.05
   },
   "openai-o1": {
-    "name": "OpenAI o1",
+    "name": "OpenAI: o1",
     "input_per_1m": 15,
     "output_per_1m": 60,
     "context_window": 200000,
@@ -14142,7 +14020,7 @@
     "cache_read_per_1m": 0.5
   },
   "openai-o3-mini": {
-    "name": "OpenAI: o3-mini",
+    "name": "OpenAI o3 Mini",
     "input_per_1m": 1.1,
     "output_per_1m": 4.4,
     "context_window": 200000,
@@ -14155,7 +14033,7 @@
     "context_window": 200000
   },
   "openai-o4-mini": {
-    "name": "OpenAI: o4-mini",
+    "name": "OpenAI o4 Mini",
     "input_per_1m": 1.1,
     "output_per_1m": 4.4,
     "context_window": 200000,
@@ -14318,14 +14196,14 @@
   "orion-plus": {
     "name": "Orion Plus",
     "input_per_1m": 0.107,
-    "output_per_1m": 0.634,
+    "output_per_1m": 0.635,
     "context_window": 262144,
     "cache_read_per_1m": 0.027
   },
   "orion-pro": {
     "name": "Orion Pro",
     "input_per_1m": 0.153,
-    "output_per_1m": 1.585,
+    "output_per_1m": 1.589,
     "context_window": 262144,
     "cache_read_per_1m": 0.038
   },
@@ -14379,7 +14257,7 @@
     "name": "Palmyra X4",
     "input_per_1m": 2.5,
     "output_per_1m": 10,
-    "context_window": 128000
+    "context_window": 122880
   },
   "palmyra-x4-us": {
     "name": "Palmyra X4 (US)",
@@ -14424,15 +14302,13 @@
     "name": "Perceptron Mk1",
     "input_per_1m": 0.15,
     "output_per_1m": 1.5,
-    "context_window": 32768,
-    "cache_read_per_1m": 0.075
+    "context_window": 32768
   },
   "perceptron-mk1-5": {
     "name": "Perceptron Mk1.5",
     "input_per_1m": 0.15,
     "output_per_1m": 1.5,
-    "context_window": 36864,
-    "cache_read_per_1m": 0.075
+    "context_window": 36864
   },
   "perceptron-perceptron-mk1": {
     "name": "Perceptron: Perceptron Mk1",
@@ -14447,19 +14323,19 @@
     "context_window": 36864
   },
   "perplexity-sonar": {
-    "name": "Perplexity: Sonar",
+    "name": "Perplexity Sonar",
     "input_per_1m": 1,
-    "output_per_1m": 2.5,
-    "context_window": 127072
+    "output_per_1m": 1,
+    "context_window": 127000
   },
   "perplexity-sonar-deep-research": {
     "name": "Perplexity Sonar Deep Research",
     "input_per_1m": 2,
     "output_per_1m": 8,
-    "context_window": 128000
+    "context_window": 127000
   },
   "perplexity-sonar-pro": {
-    "name": "Perplexity: Sonar Pro",
+    "name": "Perplexity Sonar Pro",
     "input_per_1m": 3,
     "output_per_1m": 15,
     "context_window": 200000
@@ -14477,10 +14353,10 @@
     "context_window": 127000
   },
   "perplexity-sonar-reasoning-pro": {
-    "name": "Perplexity: Sonar Reasoning Pro",
+    "name": "Perplexity Sonar Reasoning Pro",
     "input_per_1m": 2,
     "output_per_1m": 8,
-    "context_window": 128000
+    "context_window": 127000
   },
   "phi-4": {
     "name": "Phi-4",
@@ -14489,11 +14365,10 @@
     "context_window": 16384
   },
   "phi-4-mini": {
-    "name": "Phi 4 Mini",
+    "name": "Phi-4-mini",
     "input_per_1m": 0.075,
     "output_per_1m": 0.3,
-    "context_window": 131072,
-    "cache_read_per_1m": 0.085
+    "context_window": 131072
   },
   "phi-4-mini-reasoning": {
     "name": "Phi-4-mini-reasoning",
@@ -14670,11 +14545,10 @@
     "context_window": 128000
   },
   "qwen-3-32b": {
-    "name": "Qwen 3 32b",
+    "name": "Qwen 3.32B",
     "input_per_1m": 0.08,
     "output_per_1m": 0.28,
-    "context_window": 41000,
-    "cache_read_per_1m": 0.08
+    "context_window": 41000
   },
   "qwen-3-5-35b-a3b": {
     "name": "Qwen 3.5 35B A3B",
@@ -14734,7 +14608,7 @@
     "input_per_1m": 0.325,
     "output_per_1m": 1.95,
     "context_window": 991808,
-    "cache_read_per_1m": 0.0325
+    "cache_read_per_1m": 0.05
   },
   "qwen-3-6-plus-uncensored": {
     "name": "Qwen 3.6 Plus Uncensored",
@@ -14887,7 +14761,7 @@
     "input_per_1m": 2,
     "output_per_1m": 6,
     "context_window": 1000000,
-    "cache_read_per_1m": 0.25
+    "cache_read_per_1m": 0.275
   },
   "qwen-3-8-max-prime": {
     "name": "Qwen 3.8 Max Prime",
@@ -14921,7 +14795,7 @@
     "input_per_1m": 0.3,
     "output_per_1m": 1,
     "context_window": 262000,
-    "cache_read_per_1m": 0.2306
+    "cache_read_per_1m": 0.1
   },
   "qwen-3-coder-480b-turbo": {
     "name": "Qwen 3 Coder 480B Turbo",
@@ -14967,7 +14841,7 @@
     "input_per_1m": 1.413,
     "output_per_1m": 4.24,
     "context_window": 1000000,
-    "cache_read_per_1m": 0.071
+    "cache_read_per_1m": 0.075
   },
   "qwen-4-max-thinking": {
     "name": "Qwen 4 Max Thinking",
@@ -14997,7 +14871,7 @@
   "qwen-flash": {
     "name": "Qwen Flash",
     "input_per_1m": 0.022,
-    "output_per_1m": 0.22,
+    "output_per_1m": 0.216,
     "context_window": 1000000,
     "cache_read_per_1m": 0.01
   },
@@ -15065,11 +14939,11 @@
     "context_window": 16384
   },
   "qwen-plus": {
-    "name": "Qwen Plus",
+    "name": "Qwen Plus Latest",
     "input_per_1m": 0.115,
     "output_per_1m": 0.287,
     "context_window": 1000000,
-    "cache_read_per_1m": 0.1998
+    "cache_read_per_1m": 0.08
   },
   "qwen-plus-alibaba-cloud": {
     "name": "Qwen Plus (Alibaba Cloud)",
@@ -15082,7 +14956,8 @@
     "name": "Qwen Plus Character",
     "input_per_1m": 0.115,
     "output_per_1m": 0.287,
-    "context_window": 32768
+    "context_window": 32768,
+    "cache_read_per_1m": 0.1
   },
   "qwen-plus-character-japanese": {
     "name": "Qwen Plus Character (Japanese)",
@@ -15158,7 +15033,7 @@
     "context_window": 1000000
   },
   "qwen-qwen3-5-plus": {
-    "name": "Qwen: Qwen3.5 Plus 2026-04-20",
+    "name": "Qwen: Qwen3.5 Plus 2026-02-15",
     "input_per_1m": 0.26,
     "output_per_1m": 1.56,
     "context_window": 1000000
@@ -15176,6 +15051,13 @@
     "output_per_1m": 1.25,
     "context_window": 262144,
     "cache_read_per_1m": 0.01632
+  },
+  "qwen-qwen3-8-flash-next": {
+    "name": "Qwen: Qwen3.8 Flash Next",
+    "input_per_1m": 0.15,
+    "output_per_1m": 0.5,
+    "context_window": 262144,
+    "cache_read_per_1m": 0.03
   },
   "qwen-qwen3-coder-480b-a35b": {
     "name": "Qwen: Qwen3 Coder 480B A35B",
@@ -15307,7 +15189,7 @@
     "context_window": 16384
   },
   "qwen3-235b-a22b": {
-    "name": "Qwen3 235B A22B",
+    "name": "Qwen3-235B-A22B",
     "input_per_1m": 0.2,
     "output_per_1m": 0.8,
     "context_window": 40960
@@ -15322,8 +15204,8 @@
   "qwen3-235b-a22b-instruct-2507": {
     "name": "Qwen3 235B A22B Instruct 2507",
     "input_per_1m": 0.09,
-    "output_per_1m": 0.55,
-    "context_window": 262144
+    "output_per_1m": 0.1,
+    "context_window": 262000
   },
   "qwen3-235b-a22b-thinking": {
     "name": "Qwen3 235B A22B Thinking",
@@ -15332,7 +15214,7 @@
     "context_window": 262144
   },
   "qwen3-235b-a22b-thinking-2507": {
-    "name": "Qwen3 235B A22b Thinking 2507",
+    "name": "Qwen3 235B A22B Thinking 2507",
     "input_per_1m": 0.2,
     "output_per_1m": 0.6,
     "context_window": 262144
@@ -15356,7 +15238,7 @@
     "context_window": 8192
   },
   "qwen3-30b-a3b-instruct-2507": {
-    "name": "Qwen3 30b A3b Instruct 2507",
+    "name": "Qwen3 30B A3B Instruct 2507",
     "input_per_1m": 0.045,
     "output_per_1m": 0.62,
     "context_window": 131072
@@ -15371,7 +15253,7 @@
     "name": "Qwen3 32B",
     "input_per_1m": 0.08,
     "output_per_1m": 0.28,
-    "context_window": 40960
+    "context_window": 131072
   },
   "qwen3-32b-scx-ai-turbo": {
     "name": "Qwen3 32B (SCX.ai (Turbo))",
@@ -15386,11 +15268,10 @@
     "context_window": 262144
   },
   "qwen3-5-122b-a10b": {
-    "name": "Qwen3.5 122B A10B",
+    "name": "Qwen3.5 122B-A10B",
     "input_per_1m": 0.1126,
     "output_per_1m": 0.9008,
-    "context_window": 262144,
-    "cache_read_per_1m": 0.2
+    "context_window": 262144
   },
   "qwen3-5-122b-a10b-alibaba-cloud": {
     "name": "Qwen3.5 122B A10B (Alibaba Cloud)",
@@ -15444,11 +15325,10 @@
     "context_window": 262144
   },
   "qwen3-5-35b-a3b": {
-    "name": "Qwen3.5 35B A3B",
+    "name": "Qwen3.5 35B-A3B",
     "input_per_1m": 0.0564,
     "output_per_1m": 0.4512,
-    "context_window": 262144,
-    "cache_read_per_1m": 0.05
+    "context_window": 262144
   },
   "qwen3-5-35b-a3b-alibaba-cloud": {
     "name": "Qwen3.5 35B A3B (Alibaba Cloud)",
@@ -15481,8 +15361,7 @@
     "name": "Qwen3.5 397B-A17B",
     "input_per_1m": 0.1644,
     "output_per_1m": 0.9864,
-    "context_window": 262144,
-    "cache_read_per_1m": 0.225
+    "context_window": 262144
   },
   "qwen3-5-397b-a17b-alibaba-cloud": {
     "name": "Qwen3.5 397B A17B (Alibaba Cloud)",
@@ -15507,15 +15386,14 @@
     "name": "Qwen3.5 4B",
     "input_per_1m": 0.04,
     "output_per_1m": 0.07,
-    "context_window": 262144,
-    "cache_read_per_1m": 0.02
+    "context_window": 262144
   },
   "qwen3-5-9b": {
     "name": "Qwen3.5 9B",
     "input_per_1m": 0.0425,
     "output_per_1m": 0.0625,
     "context_window": 262144,
-    "cache_read_per_1m": 0.06
+    "cache_read_per_1m": 0.01455
   },
   "qwen3-5-9b-deepinfra": {
     "name": "Qwen3.5 9B (DeepInfra)",
@@ -15531,11 +15409,10 @@
     "cache_read_per_1m": 0.01455
   },
   "qwen3-5-flash": {
-    "name": "Qwen3.5 Flash",
+    "name": "Qwen3.5-Flash",
     "input_per_1m": 0.0282,
     "output_per_1m": 0.282,
-    "context_window": 1000000,
-    "cache_read_per_1m": 0.05
+    "context_window": 1000000
   },
   "qwen3-5-flash-thinking": {
     "name": "Qwen3.5 Flash Thinking",
@@ -15560,8 +15437,7 @@
     "name": "Qwen3.5 Plus",
     "input_per_1m": 0.1096,
     "output_per_1m": 0.6576,
-    "context_window": 1000000,
-    "cache_read_per_1m": 0.04
+    "context_window": 1000000
   },
   "qwen3-5-plus-thinking": {
     "name": "Qwen3.5 Plus Thinking",
@@ -15583,7 +15459,7 @@
     "context_window": 16384
   },
   "qwen3-6-27b-tee": {
-    "name": "Qwen3.6 27B TEE",
+    "name": "Qwen3.6 27B (TEE)",
     "input_per_1m": 0.249,
     "output_per_1m": 2.43,
     "context_window": 262144,
@@ -15607,8 +15483,7 @@
     "name": "Qwen3.6 35B-A3B",
     "input_per_1m": 0.04,
     "output_per_1m": 0.35,
-    "context_window": 262144,
-    "cache_read_per_1m": 0.09
+    "context_window": 262144
   },
   "qwen3-6-35b-a3b-alibaba-cloud": {
     "name": "Qwen3.6 35B A3B (Alibaba Cloud)",
@@ -15655,7 +15530,8 @@
     "name": "Qwen3.6 Flash",
     "input_per_1m": 0.1541,
     "output_per_1m": 0.9248,
-    "context_window": 991808
+    "context_window": 991808,
+    "cache_read_per_1m": 0.0163
   },
   "qwen3-6-flash-alibaba-cloud": {
     "name": "Qwen3.6 Flash (Alibaba Cloud)",
@@ -15668,11 +15544,10 @@
     "name": "Qwen3.6 Max Preview",
     "input_per_1m": 1.04,
     "output_per_1m": 6.24,
-    "context_window": 245760,
-    "cache_read_per_1m": 0.52
+    "context_window": 245760
   },
   "qwen3-6-plus": {
-    "name": "Qwen3.6-Plus",
+    "name": "Qwen3.6 Plus",
     "input_per_1m": 0.2593,
     "output_per_1m": 1.543,
     "context_window": 991808,
@@ -15732,7 +15607,7 @@
     "input_per_1m": 0.2208,
     "output_per_1m": 0.8808,
     "context_window": 1000000,
-    "cache_read_per_1m": 0.04
+    "cache_read_per_1m": 0.08
   },
   "qwen3-7-plus-alibaba-cloud": {
     "name": "Qwen3.7 Plus (Alibaba Cloud)",
@@ -15753,7 +15628,7 @@
     "input_per_1m": 1.8,
     "output_per_1m": 5.4,
     "context_window": 262144,
-    "cache_read_per_1m": 0.63
+    "cache_read_per_1m": 0.25
   },
   "qwen3-8-2-4t-a95b-alibaba-cloud": {
     "name": "Qwen3.8 2.4T A95B (Alibaba Cloud)",
@@ -15788,7 +15663,7 @@
     "input_per_1m": 0.03,
     "output_per_1m": 1.15,
     "context_window": 262144,
-    "cache_read_per_1m": 0.0039
+    "cache_read_per_1m": 0.04
   },
   "qwen3-8-27b-abliterated": {
     "name": "Qwen3.8 27B Abliterated",
@@ -15833,11 +15708,11 @@
     "cache_read_per_1m": 0.085
   },
   "qwen3-8-27b-tee": {
-    "name": "Qwen3.8 27B TEE",
+    "name": "Qwen3.8 27B (TEE)",
     "input_per_1m": 0.06,
     "output_per_1m": 1.25,
     "context_window": 262144,
-    "cache_read_per_1m": 0.05
+    "cache_read_per_1m": 0.01632
   },
   "qwen3-8-27b-thinking": {
     "name": "Qwen3.8 27B Thinking",
@@ -15883,17 +15758,16 @@
   },
   "qwen3-8-flash-canopywave": {
     "name": "Qwen3.8 Flash (CanopyWave)",
-    "input_per_1m": 0.15,
-    "output_per_1m": 0.5,
+    "input_per_1m": 0.12,
+    "output_per_1m": 0.39,
     "context_window": 1000000,
-    "cache_read_per_1m": 0.02
+    "cache_read_per_1m": 0.014
   },
   "qwen3-8-flash-next": {
     "name": "Qwen3.8 Flash Next",
     "input_per_1m": 0.075,
     "output_per_1m": 0.3,
-    "context_window": 40000,
-    "cache_read_per_1m": 0.03
+    "context_window": 40000
   },
   "qwen3-8-flash-next-eu": {
     "name": "Qwen3.8 Flash Next (EU)",
@@ -15942,14 +15816,14 @@
     "input_per_1m": 1.54,
     "output_per_1m": 4.631,
     "context_window": 1000000,
-    "cache_read_per_1m": 0.25
+    "cache_read_per_1m": 0.198
   },
   "qwen3-8-max-prime": {
     "name": "Qwen3.8 Max Prime",
     "input_per_1m": 4,
     "output_per_1m": 12,
     "context_window": 1000000,
-    "cache_read_per_1m": 0.5
+    "cache_read_per_1m": 0.529
   },
   "qwen3-8-max-scx-ai": {
     "name": "Qwen3.8 Max (SCX.ai)",
@@ -16005,11 +15879,10 @@
     "context_window": 262144
   },
   "qwen3-coder-30b-a3b-instruct": {
-    "name": "Qwen3 Coder 30B A3B Instruct",
+    "name": "Qwen3-Coder 30B-A3B Instruct",
     "input_per_1m": 0.07,
     "output_per_1m": 0.28,
-    "context_window": 262144,
-    "cache_read_per_1m": 0.05
+    "context_window": 262000
   },
   "qwen3-coder-480b-a35b": {
     "name": "Qwen3 Coder 480B A35B",
@@ -16028,15 +15901,14 @@
     "name": "Qwen3 Coder 480B A35B Instruct Turbo",
     "input_per_1m": 0.22,
     "output_per_1m": 0.95,
-    "context_window": 262144,
-    "cache_read_per_1m": 0.1
+    "context_window": 262144
   },
   "qwen3-coder-flash": {
     "name": "Qwen3 Coder Flash",
     "input_per_1m": 0.144,
     "output_per_1m": 0.574,
     "context_window": 1000000,
-    "cache_read_per_1m": 0.15
+    "cache_read_per_1m": 0.06
   },
   "qwen3-coder-flash-alibaba-cloud": {
     "name": "Qwen3 Coder Flash (Alibaba Cloud)",
@@ -16046,10 +15918,11 @@
     "cache_read_per_1m": 0.06
   },
   "qwen3-coder-next": {
-    "name": "qwen/qwen3-coder-next",
+    "name": "Qwen3 Coder Next",
     "input_per_1m": 0.12,
     "output_per_1m": 0.8,
-    "context_window": 262144
+    "context_window": 262144,
+    "cache_read_per_1m": 0.07
   },
   "qwen3-coder-plus": {
     "name": "Qwen3 Coder Plus",
@@ -16071,13 +15944,13 @@
     "context_window": 32000
   },
   "qwen3-embedding-8b": {
-    "name": "Qwen3-Embedding-8B",
+    "name": "Qwen3 Embedding 8B",
     "input_per_1m": 0.01,
     "output_per_1m": 0,
     "context_window": 40960
   },
   "qwen3-max": {
-    "name": "Qwen3 Max",
+    "name": "qwen3-max-2025-09-23",
     "input_per_1m": 0.359,
     "output_per_1m": 1.434,
     "context_window": 262144
@@ -16089,13 +15962,13 @@
     "context_window": 256000
   },
   "qwen3-next-80b-a3b-instruct": {
-    "name": "Qwen3 Next 80B A3B Instruct",
+    "name": "Qwen3-Next 80B-A3B Instruct",
     "input_per_1m": 0.09,
     "output_per_1m": 1.1,
     "context_window": 262144
   },
   "qwen3-next-80b-a3b-thinking": {
-    "name": "Qwen3 Next 80B A3B Thinking",
+    "name": "Qwen3-Next 80B-A3B (Thinking)",
     "input_per_1m": 0.1449,
     "output_per_1m": 1.449,
     "context_window": 131072
@@ -16141,8 +16014,7 @@
     "name": "Qwen3 VL 235B A22B Instruct",
     "input_per_1m": 0.2,
     "output_per_1m": 0.88,
-    "context_window": 262144,
-    "cache_read_per_1m": 0.11
+    "context_window": 262144
   },
   "qwen3-vl-235b-a22b-instruct-deepinfra": {
     "name": "Qwen3 VL 235B A22B Instruct (DeepInfra)",
@@ -16159,14 +16031,13 @@
     "cache_read_per_1m": 0.15
   },
   "qwen3-vl-235b-a22b-thinking": {
-    "name": "Qwen3-VL 235B A22B Thinking",
+    "name": "Qwen3 VL 235B A22B Thinking",
     "input_per_1m": 0.287,
     "output_per_1m": 2.867,
-    "context_window": 131072,
-    "cache_read_per_1m": 0.0574
+    "context_window": 131072
   },
   "qwen3-vl-30b-a3b": {
-    "name": "qwen3-vl-30b-a3b",
+    "name": "Qwen3-VL 30B-A3B",
     "input_per_1m": 0.15,
     "output_per_1m": 0.58,
     "context_window": 32768
@@ -16190,7 +16061,7 @@
     "context_window": 131072
   },
   "qwen3-vl-30b-a3b-thinking": {
-    "name": "Qwen3-Vl 30b A3b Thinking",
+    "name": "Qwen/Qwen3-VL-30B-A3B-Thinking",
     "input_per_1m": 0.1087,
     "output_per_1m": 1.087,
     "context_window": 128000
@@ -16239,7 +16110,7 @@
     "input_per_1m": 0.137,
     "output_per_1m": 1.37,
     "context_window": 262144,
-    "cache_read_per_1m": 0.029
+    "cache_read_per_1m": 0.04
   },
   "qwen3-vl-plus-alibaba-cloud": {
     "name": "Qwen3 VL Plus (Alibaba Cloud)",
@@ -16249,11 +16120,11 @@
     "cache_read_per_1m": 0.04
   },
   "qwen4-35b-a3b": {
-    "name": "Qwen4 35B-A3B",
+    "name": "Qwen4 35B A3B",
     "input_per_1m": 0.0225,
     "output_per_1m": 0.15,
     "context_window": 1048576,
-    "cache_read_per_1m": 0.012
+    "cache_read_per_1m": 0.003
   },
   "qwen4-35b-a3b-abliterated": {
     "name": "Qwen4 35B A3B Abliterated",
@@ -16315,7 +16186,7 @@
     "input_per_1m": 0.1,
     "output_per_1m": 0.6,
     "context_window": 262144,
-    "cache_read_per_1m": 0.01
+    "cache_read_per_1m": 0.0372
   },
   "qwen4-35b-a3b-uncensored-fast-by-heabsy": {
     "name": "Qwen4 35B A3B Uncensored Fast by Heabsy",
@@ -16382,10 +16253,10 @@
   },
   "reflection-beam-1-0-501b-a23b": {
     "name": "Reflection: Beam 1.0 501B A23B",
-    "input_per_1m": 0.25,
-    "output_per_1m": 1,
+    "input_per_1m": 0.125,
+    "output_per_1m": 0.4,
     "context_window": 1048576,
-    "cache_read_per_1m": 0.05
+    "cache_read_per_1m": 0.015
   },
   "reka-edge": {
     "name": "Reka Edge",
@@ -16453,7 +16324,7 @@
     "input_per_1m": 0.1,
     "output_per_1m": 0.3,
     "context_window": 1048576,
-    "cache_read_per_1m": 0.05
+    "cache_read_per_1m": 0.025
   },
   "roc": {
     "name": "roc",
@@ -16502,11 +16373,11 @@
     "context_window": 8192
   },
   "sarvam-105b": {
-    "name": "Sarvam-105B",
+    "name": "Sarvam 105B",
     "input_per_1m": 0.04,
     "output_per_1m": 0.16,
     "context_window": 131072,
-    "cache_read_per_1m": 0.00266
+    "cache_read_per_1m": 0.025
   },
   "sarvam-105b-conversations": {
     "name": "Sarvam-105B Conversations",
@@ -16550,14 +16421,14 @@
     "input_per_1m": 0.05,
     "output_per_1m": 0.23,
     "context_window": 128000,
-    "cache_read_per_1m": 0.025
+    "cache_read_per_1m": 0.05
   },
   "schematron-v2-turbo": {
     "name": "Schematron V2 Turbo",
     "input_per_1m": 0.03,
     "output_per_1m": 0.15,
     "context_window": 128000,
-    "cache_read_per_1m": 0.015
+    "cache_read_per_1m": 0.03
   },
   "search": {
     "name": "Search",
@@ -16591,7 +16462,7 @@
     "input_per_1m": 0.08906,
     "output_per_1m": 0.5344,
     "context_window": 262144,
-    "cache_read_per_1m": 0.0343
+    "cache_read_per_1m": 0.01781
   },
   "seed-2-0-lite-260428": {
     "name": "Seed 2.0 Lite (260428)",
@@ -16633,7 +16504,7 @@
     "input_per_1m": 0.475,
     "output_per_1m": 2.375,
     "context_window": 262144,
-    "cache_read_per_1m": 0.1
+    "cache_read_per_1m": 0.095
   },
   "seed-2-0-pro-260328": {
     "name": "Seed 2.0 Pro (260328)",
@@ -16661,14 +16532,14 @@
     "input_per_1m": 0.7072,
     "output_per_1m": 3.536,
     "context_window": 1048576,
-    "cache_read_per_1m": 0.1416
+    "cache_read_per_1m": 0.1781
   },
   "seed-2-1-turbo": {
     "name": "Seed 2.1 Turbo",
     "input_per_1m": 0.3536,
     "output_per_1m": 1.77,
     "context_window": 262144,
-    "cache_read_per_1m": 0.068
+    "cache_read_per_1m": 0.08906
   },
   "seed-2-2-turbo": {
     "name": "Seed 2.2 Turbo",
@@ -16682,14 +16553,14 @@
     "input_per_1m": 0.1188,
     "output_per_1m": 0.2969,
     "context_window": 131072,
-    "cache_read_per_1m": 0.024
+    "cache_read_per_1m": 0.02375
   },
   "seed-evolving": {
     "name": "Seed Evolving",
     "input_per_1m": 0.4477,
     "output_per_1m": 2.238,
     "context_window": 1048576,
-    "cache_read_per_1m": 0.177
+    "cache_read_per_1m": 0.02238
   },
   "seed-oss-36b-instruct": {
     "name": "ByteDance-Seed/Seed-OSS-36B-Instruct",
@@ -16772,17 +16643,17 @@
   },
   "solar-mini-4-5-preview": {
     "name": "Solar Mini 4.5 Preview",
-    "input_per_1m": 0.01,
-    "output_per_1m": 0.04,
+    "input_per_1m": 0.03,
+    "output_per_1m": 0.12,
     "context_window": 524288,
-    "cache_read_per_1m": 0.001
+    "cache_read_per_1m": 0.003
   },
   "solar-mini-4-5-preview-thinking": {
     "name": "Solar Mini 4.5 Preview Thinking",
-    "input_per_1m": 0.01,
-    "output_per_1m": 0.04,
+    "input_per_1m": 0.03,
+    "output_per_1m": 0.12,
     "context_window": 524288,
-    "cache_read_per_1m": 0.001
+    "cache_read_per_1m": 0.003
   },
   "solar-pro-4": {
     "name": "Solar Pro 4",
@@ -16816,7 +16687,8 @@
     "name": "Sonar",
     "input_per_1m": 0.25,
     "output_per_1m": 2.5,
-    "context_window": 128000
+    "context_window": 128000,
+    "cache_read_per_1m": 0.0625
   },
   "sonar-deep-research": {
     "name": "Sonar Deep Research",
@@ -16916,20 +16788,21 @@
     "input_per_1m": 0.36,
     "output_per_1m": 1.15,
     "context_window": 32768,
-    "cache_read_per_1m": 0.07486
+    "cache_read_per_1m": 0.07
   },
   "step-3-5-flash": {
     "name": "Step 3.5 Flash",
     "input_per_1m": 0.09,
     "output_per_1m": 0.3,
-    "context_window": 256000
+    "context_window": 256000,
+    "cache_read_per_1m": 0.02
   },
   "step-3-5-flash-2603": {
     "name": "Step 3.5 Flash 2603",
     "input_per_1m": 0.1,
     "output_per_1m": 0.3,
     "context_window": 256000,
-    "cache_read_per_1m": 0.02092
+    "cache_read_per_1m": 0.02
   },
   "step-3-7-flash": {
     "name": "Step 3.7 Flash",
@@ -16964,7 +16837,7 @@
     "input_per_1m": 0.4579,
     "output_per_1m": 1.236,
     "context_window": 1000000,
-    "cache_read_per_1m": 0.1
+    "cache_read_per_1m": 0.05
   },
   "step-5-preview-tencent-cloud": {
     "name": "Step 5 Preview (Tencent Cloud)",
@@ -16985,13 +16858,13 @@
     "input_per_1m": 1.5,
     "output_per_1m": 3.5,
     "context_window": 0,
-    "cache_read_per_1m": 0.4492
+    "cache_read_per_1m": 0.3
   },
   "stepfun-step-5": {
     "name": "StepFun: Step 5",
     "input_per_1m": 1,
     "output_per_1m": 2.7,
-    "context_window": 1000000,
+    "context_window": 1048576,
     "cache_read_per_1m": 0.1
   },
   "subq-savant-1-4": {
@@ -17070,14 +16943,14 @@
     "name": "Tencent Hy4",
     "input_per_1m": 0.417,
     "output_per_1m": 1.251,
-    "context_window": 1048576,
+    "context_window": 1024000,
     "cache_read_per_1m": 0.021
   },
   "tencent-hy4-flash": {
     "name": "Tencent Hy4 Flash",
     "input_per_1m": 0.07,
     "output_per_1m": 0.281,
-    "context_window": 1048576,
+    "context_window": 1024000,
     "cache_read_per_1m": 0.003
   },
   "tencent-hy4-preview": {
@@ -17303,8 +17176,7 @@
     "name": "Venice Uncensored",
     "input_per_1m": 0.2,
     "output_per_1m": 0.9,
-    "context_window": 128000,
-    "cache_read_per_1m": 0.4
+    "context_window": 32000
   },
   "venice-uncensored-1-2": {
     "name": "Venice Uncensored 1.2",
@@ -17376,12 +17248,6 @@
     "output_per_1m": 0.3,
     "context_window": 32000
   },
-  "weaver-alpha": {
-    "name": "Weaver (alpha)",
-    "input_per_1m": 0.7935,
-    "output_per_1m": 1.058,
-    "context_window": 8000
-  },
   "web-answer": {
     "name": "Web Answer",
     "input_per_1m": 7.5,
@@ -17407,11 +17273,10 @@
     "context_window": 448
   },
   "wizardlm-2-8x22b": {
-    "name": "WizardLM-2 8x22B",
+    "name": "WizardLM 2 8x22B",
     "input_per_1m": 0.48,
     "output_per_1m": 0.48,
-    "context_window": 65536,
-    "cache_read_per_1m": 0.2465
+    "context_window": 65536
   },
   "writer-palmyra-x5": {
     "name": "Writer: Palmyra X5",
