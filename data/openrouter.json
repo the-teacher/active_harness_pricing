@@ -229,6 +229,13 @@
     "context_window": 1000000,
     "cache_read_per_1m": 0.1
   },
+  "claude-opus-5-6": {
+    "name": "Claude Opus 5.6",
+    "input_per_1m": 4.0,
+    "output_per_1m": 20.0,
+    "context_window": 1000000,
+    "cache_read_per_1m": 0.2
+  },
   "claude-opus-5-batch": {
     "name": "Claude Opus 5 (batch)",
     "input_per_1m": 2.5,
@@ -277,6 +284,13 @@
     "output_per_1m": 5.0,
     "context_window": 1000000,
     "cache_read_per_1m": 0.05
+  },
+  "claude-sonnet-5-6": {
+    "name": "Claude Sonnet 5.6",
+    "input_per_1m": 2.0,
+    "output_per_1m": 10.0,
+    "context_window": 1000000,
+    "cache_read_per_1m": 0.1
   },
   "claude-sonnet-5-batch": {
     "name": "Claude Sonnet 5 (batch)",
@@ -415,14 +429,14 @@
   "deepseek-v4-1-flash-1214": {
     "name": "DeepSeek V4.1 Flash 1214",
     "input_per_1m": 0.034,
-    "output_per_1m": 0.6,
+    "output_per_1m": 0.46,
     "context_window": 1048576,
-    "cache_read_per_1m": 0.0165
+    "cache_read_per_1m": 0.009
   },
   "deepseek-v4-1-flash-1214-batch": {
     "name": "DeepSeek V4.1 Flash 1214 (batch)",
     "input_per_1m": 0.045,
-    "output_per_1m": 0.191,
+    "output_per_1m": 0.15,
     "context_window": 1048576,
     "cache_read_per_1m": 0.002
   },
@@ -484,8 +498,8 @@
   },
   "dolphin-mistral-24b-venice-edition": {
     "name": "Uncensored",
-    "input_per_1m": 0.2,
-    "output_per_1m": 0.9,
+    "input_per_1m": 0.1,
+    "output_per_1m": 0.45,
     "context_window": 128000
   },
   "ember-1": {
@@ -504,8 +518,8 @@
   },
   "ergo-1-0-batch": {
     "name": "Amazon Ergo (batch)",
-    "input_per_1m": 0.5,
-    "output_per_1m": 1.5,
+    "input_per_1m": 0.4,
+    "output_per_1m": 1.25,
     "context_window": 1048576,
     "cache_read_per_1m": 0.015
   },
@@ -849,9 +863,10 @@
   },
   "gemma-3-4b-it": {
     "name": "Gemma 3 4B",
-    "input_per_1m": 0.05,
-    "output_per_1m": 0.1,
-    "context_window": 131072
+    "input_per_1m": 0.04,
+    "output_per_1m": 0.05,
+    "context_window": 131072,
+    "cache_read_per_1m": 0.02
   },
   "gemma-4-26b-a4b-it": {
     "name": "Gemma 4 26B A4B",
@@ -951,10 +966,10 @@
   },
   "glm-5-3": {
     "name": "GLM 5.3",
-    "input_per_1m": 0.0697,
-    "output_per_1m": 1.4,
+    "input_per_1m": 0.0774,
+    "output_per_1m": 1.554,
     "context_window": 1048576,
-    "cache_read_per_1m": 0.0689
+    "cache_read_per_1m": 0.0765
   },
   "glm-5-3-batch": {
     "name": "GLM 5.3 (batch)",
@@ -965,10 +980,10 @@
   },
   "glm-5-3-flash": {
     "name": "GLM 5.3 Flash",
-    "input_per_1m": 0.042,
-    "output_per_1m": 0.184,
+    "input_per_1m": 0.11,
+    "output_per_1m": 0.6,
     "context_window": 1048576,
-    "cache_read_per_1m": 0.041
+    "cache_read_per_1m": 0.02
   },
   "glm-5-3-flash-batch": {
     "name": "GLM 5.3 Flash (batch)",
@@ -1004,6 +1019,13 @@
     "output_per_1m": 5.28,
     "context_window": 1000000,
     "cache_read_per_1m": 0.336
+  },
+  "glm-5-3-tee": {
+    "name": "GLM 5.3 (TEE)",
+    "input_per_1m": 1.8,
+    "output_per_1m": 5.75,
+    "context_window": 1048576,
+    "cache_read_per_1m": 0.45
   },
   "glm-5-4": {
     "name": "GLM 5.4",
@@ -1443,6 +1465,13 @@
     "context_window": 1050000,
     "cache_read_per_1m": 0.2
   },
+  "gpt-6-2-cyber": {
+    "name": "GPT-6.2 Cyber",
+    "input_per_1m": 40.0,
+    "output_per_1m": 200.0,
+    "context_window": 1050000,
+    "cache_read_per_1m": 2.0
+  },
   "gpt-6-2-sol": {
     "name": "GPT-6.2 Sol",
     "input_per_1m": 2.0,
@@ -1590,10 +1619,9 @@
   },
   "gpt-oss-120b": {
     "name": "gpt-oss-120b",
-    "input_per_1m": 0.037,
-    "output_per_1m": 0.17,
-    "context_window": 131072,
-    "cache_read_per_1m": 0.0185
+    "input_per_1m": 0.09,
+    "output_per_1m": 0.36,
+    "context_window": 131072
   },
   "gpt-oss-120b-batch": {
     "name": "gpt-oss-120b (batch)",
@@ -1822,10 +1850,10 @@
   },
   "kimi-k3-1-pro": {
     "name": "Kimi K3.1 Pro",
-    "input_per_1m": 0.207,
-    "output_per_1m": 8.1,
+    "input_per_1m": 0.2298,
+    "output_per_1m": 8.991,
     "context_window": 1048576,
-    "cache_read_per_1m": 0.155
+    "cache_read_per_1m": 0.17205
   },
   "kimi-k3-1-pro-batch": {
     "name": "Kimi K3.1 Pro (batch)",
@@ -1833,6 +1861,13 @@
     "output_per_1m": 5.583,
     "context_window": 1048576,
     "cache_read_per_1m": 0.1
+  },
+  "kimi-k3-1-pro-tee": {
+    "name": "Kimi K3.1 Pro (TEE)",
+    "input_per_1m": 4.0,
+    "output_per_1m": 20.0,
+    "context_window": 1048576,
+    "cache_read_per_1m": 0.4
   },
   "kimi-k3-batch": {
     "name": "Kimi K3 (batch)",
@@ -2433,10 +2468,10 @@
   },
   "qwen3-5-9b": {
     "name": "Qwen3.5-9B",
-    "input_per_1m": 0.075,
-    "output_per_1m": 0.11,
+    "input_per_1m": 0.085,
+    "output_per_1m": 0.125,
     "context_window": 262144,
-    "cache_read_per_1m": 0.067
+    "cache_read_per_1m": 0.0765
   },
   "qwen3-5-flash": {
     "name": "Qwen3.5-Flash",
@@ -2794,6 +2829,13 @@
     "output_per_1m": 2.7,
     "context_window": 1048576,
     "cache_read_per_1m": 0.1
+  },
+  "subq-savant-1-5": {
+    "name": "SubQ Savant 1.5",
+    "input_per_1m": 0.05,
+    "output_per_1m": 0.25,
+    "context_window": 4194304,
+    "cache_read_per_1m": 0.005
   },
   "ternary-bonsai-2-27b": {
     "name": "Ternary Bonsai 2 27B",
