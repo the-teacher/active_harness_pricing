@@ -424,7 +424,7 @@
     "input_per_1m": 0.098,
     "output_per_1m": 0.294,
     "context_window": 1048576,
-    "cache_read_per_1m": 0.00294
+    "cache_read_per_1m": 0.0029
   },
   "deepseek-v4-1-flash-1017-batch": {
     "name": "DeepSeek V4.1 Flash 1017 (batch)",
@@ -435,31 +435,31 @@
   },
   "deepseek-v4-1-flash-1017-tee": {
     "name": "DeepSeek V4.1 Flash 1017 (TEE)",
-    "input_per_1m": 0.3,
-    "output_per_1m": 1.2,
+    "input_per_1m": 0.21,
+    "output_per_1m": 1.1,
     "context_window": 1048576,
-    "cache_read_per_1m": 0.006
+    "cache_read_per_1m": 0.0021
   },
   "deepseek-v4-1-flash-1214": {
     "name": "DeepSeek V4.1 Flash 1214",
-    "input_per_1m": 0.019,
-    "output_per_1m": 0.13,
+    "input_per_1m": 0.02,
+    "output_per_1m": 0.1,
     "context_window": 1048576,
-    "cache_read_per_1m": 0.0006
+    "cache_read_per_1m": 0.018
   },
   "deepseek-v4-1-flash-1214-batch": {
     "name": "DeepSeek V4.1 Flash 1214 (batch)",
-    "input_per_1m": 0.034,
-    "output_per_1m": 0.131,
+    "input_per_1m": 0.035,
+    "output_per_1m": 0.133,
     "context_window": 1048576,
     "cache_read_per_1m": 0.001
   },
   "deepseek-v4-1-flash-1214-tee": {
     "name": "DeepSeek V4.1 Flash 1214 (TEE)",
-    "input_per_1m": 0.55,
-    "output_per_1m": 1.4,
+    "input_per_1m": 0.21,
+    "output_per_1m": 1.1,
     "context_window": 1048576,
-    "cache_read_per_1m": 0.077
+    "cache_read_per_1m": 0.0021
   },
   "deepseek-v4-1-flash-batch": {
     "name": "DeepSeek V4.1 Flash (batch)",
@@ -494,12 +494,12 @@
     "input_per_1m": 0.2156,
     "output_per_1m": 0.6468,
     "context_window": 1048576,
-    "cache_read_per_1m": 0.00686
+    "cache_read_per_1m": 0.0069
   },
   "deepseek-v4-pro": {
     "name": "DeepSeek V4 Pro 0423",
-    "input_per_1m": 0.888188,
-    "output_per_1m": 1.5082,
+    "input_per_1m": 0.89,
+    "output_per_1m": 1.5016,
     "context_window": 1048576,
     "cache_read_per_1m": 0.2
   },
@@ -532,8 +532,8 @@
   },
   "ergo-1-0-batch": {
     "name": "Amazon Ergo (batch)",
-    "input_per_1m": 0.448,
-    "output_per_1m": 1.357,
+    "input_per_1m": 0.5,
+    "output_per_1m": 1.33,
     "context_window": 1048576,
     "cache_read_per_1m": 0.015
   },
@@ -884,10 +884,9 @@
   },
   "gemma-3-4b-it": {
     "name": "Gemma 3 4B",
-    "input_per_1m": 0.04,
-    "output_per_1m": 0.05,
-    "context_window": 131072,
-    "cache_read_per_1m": 0.02
+    "input_per_1m": 0.05,
+    "output_per_1m": 0.1,
+    "context_window": 131072
   },
   "gemma-4-26b-a4b-it": {
     "name": "Gemma 4 26B A4B",
@@ -1765,12 +1764,19 @@
     "context_window": 1048576,
     "cache_read_per_1m": 0.021
   },
+  "hy4-1-flash": {
+    "name": "Hy4.1 flash",
+    "input_per_1m": 0.035,
+    "output_per_1m": 0.1405,
+    "context_window": 1048576,
+    "cache_read_per_1m": 0.0015
+  },
   "hy4-flash": {
     "name": "Hy4 flash",
-    "input_per_1m": 0.07,
-    "output_per_1m": 0.281,
+    "input_per_1m": 0.035,
+    "output_per_1m": 0.1405,
     "context_window": 1048576,
-    "cache_read_per_1m": 0.003
+    "cache_read_per_1m": 0.0015
   },
   "inkling": {
     "name": "Inkling",
@@ -1781,10 +1787,10 @@
   },
   "inkling-2-mini": {
     "name": "Inkling 2 Mini",
-    "input_per_1m": 0.06,
-    "output_per_1m": 0.24,
+    "input_per_1m": 0.02475,
+    "output_per_1m": 0.099,
     "context_window": 1048576,
-    "cache_read_per_1m": 0.012
+    "cache_read_per_1m": 0.01176
   },
   "inkling-2-mini-tee": {
     "name": "Inkling 2 Mini (TEE)",
@@ -1830,8 +1836,8 @@
   },
   "juice-1": {
     "name": "Juice 1",
-    "input_per_1m": 3.2,
-    "output_per_1m": 17.6,
+    "input_per_1m": 4.0,
+    "output_per_1m": 22.0,
     "context_window": 32000
   },
   "kimi-k2-5": {
@@ -1864,10 +1870,10 @@
   },
   "kimi-k3-1-pro": {
     "name": "Kimi K3.1 Pro",
-    "input_per_1m": 1.41,
-    "output_per_1m": 7.087,
+    "input_per_1m": 0.3,
+    "output_per_1m": 8.0,
     "context_window": 1048576,
-    "cache_read_per_1m": 0.141
+    "cache_read_per_1m": 0.15
   },
   "kimi-k3-1-pro-batch": {
     "name": "Kimi K3.1 Pro (batch)",
@@ -2454,7 +2460,7 @@
   },
   "qwen3-5-35b-a3b": {
     "name": "Qwen3.5-35B-A3B",
-    "input_per_1m": 0.15,
+    "input_per_1m": 0.14,
     "output_per_1m": 1.0,
     "context_window": 262144,
     "cache_read_per_1m": 0.05
