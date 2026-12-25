@@ -442,15 +442,15 @@
   },
   "deepseek-v4-1-flash-1214": {
     "name": "DeepSeek V4.1 Flash 1214",
-    "input_per_1m": 0.02,
-    "output_per_1m": 0.1,
+    "input_per_1m": 0.013,
+    "output_per_1m": 0.21,
     "context_window": 1048576,
-    "cache_read_per_1m": 0.018
+    "cache_read_per_1m": 0.006
   },
   "deepseek-v4-1-flash-1214-batch": {
     "name": "DeepSeek V4.1 Flash 1214 (batch)",
-    "input_per_1m": 0.035,
-    "output_per_1m": 0.133,
+    "input_per_1m": 0.027,
+    "output_per_1m": 0.159,
     "context_window": 1048576,
     "cache_read_per_1m": 0.001
   },
@@ -499,7 +499,7 @@
   "deepseek-v4-pro": {
     "name": "DeepSeek V4 Pro 0423",
     "input_per_1m": 0.89,
-    "output_per_1m": 1.5016,
+    "output_per_1m": 1.5069,
     "context_window": 1048576,
     "cache_read_per_1m": 0.2
   },
@@ -533,7 +533,7 @@
   "ergo-1-0-batch": {
     "name": "Amazon Ergo (batch)",
     "input_per_1m": 0.5,
-    "output_per_1m": 1.33,
+    "output_per_1m": 1.366,
     "context_window": 1048576,
     "cache_read_per_1m": 0.015
   },
@@ -904,9 +904,10 @@
   },
   "gemma-4-31b-it": {
     "name": "Gemma 4 31B",
-    "input_per_1m": 0.2,
-    "output_per_1m": 0.4,
-    "context_window": 262144
+    "input_per_1m": 0.069,
+    "output_per_1m": 0.115,
+    "context_window": 262144,
+    "cache_read_per_1m": 0.034
   },
   "gemma-4-31b-it-tee": {
     "name": "Gemma 4 31B (TEE)",
@@ -986,10 +987,10 @@
   },
   "glm-5-3": {
     "name": "GLM 5.3",
-    "input_per_1m": 0.0774,
-    "output_per_1m": 1.554,
+    "input_per_1m": 0.45,
+    "output_per_1m": 2.0,
     "context_window": 1048576,
-    "cache_read_per_1m": 0.0765
+    "cache_read_per_1m": null
   },
   "glm-5-3-batch": {
     "name": "GLM 5.3 (batch)",
@@ -1813,13 +1814,6 @@
     "context_window": 524288,
     "cache_read_per_1m": 0.03
   },
-  "inkling-small": {
-    "name": "Inkling Small",
-    "input_per_1m": 0.45,
-    "output_per_1m": 1.2,
-    "context_window": 524288,
-    "cache_read_per_1m": 0.1
-  },
   "inkling-small-batch": {
     "name": "Inkling Small (batch)",
     "input_per_1m": 0.36,
@@ -1898,10 +1892,10 @@
   },
   "kimi-k3-tee": {
     "name": "Kimi K3 (TEE)",
-    "input_per_1m": 1.85,
-    "output_per_1m": 9.5,
+    "input_per_1m": 2.3,
+    "output_per_1m": 12.0,
     "context_window": 1048576,
-    "cache_read_per_1m": 0.140045
+    "cache_read_per_1m": 0.17411
   },
   "l3-lunaris-8b": {
     "name": "Llama 3 8B Lunaris",
@@ -1959,10 +1953,9 @@
   },
   "llama-3-1-8b-instruct": {
     "name": "Llama 3.1 8B Instruct",
-    "input_per_1m": 0.05,
-    "output_per_1m": 0.08,
-    "context_window": 131072,
-    "cache_read_per_1m": 0.025
+    "input_per_1m": 0.02,
+    "output_per_1m": 0.04,
+    "context_window": 131072
   },
   "llama-3-2-3b-instruct": {
     "name": "Llama 3.2 3B Instruct",
