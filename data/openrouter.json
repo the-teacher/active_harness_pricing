@@ -412,19 +412,26 @@
     "output_per_1m": 0.41,
     "context_window": 163840
   },
+  "deepseek-v3-2-tee": {
+    "name": "DeepSeek V3.2 (TEE)",
+    "input_per_1m": 1.42,
+    "output_per_1m": 4.7,
+    "context_window": 163840,
+    "cache_read_per_1m": 0.2982
+  },
   "deepseek-v4-1-flash": {
     "name": "DeepSeek V4.1 Flash",
-    "input_per_1m": 0.13,
-    "output_per_1m": 0.59,
+    "input_per_1m": 0.05,
+    "output_per_1m": 0.24,
     "context_window": 1048576,
-    "cache_read_per_1m": 0.002
+    "cache_read_per_1m": 0.018
   },
   "deepseek-v4-1-flash-1017": {
     "name": "DeepSeek V4.1 Flash 1017",
-    "input_per_1m": 0.045,
-    "output_per_1m": 0.25,
+    "input_per_1m": 0.04,
+    "output_per_1m": 0.3,
     "context_window": 1048576,
-    "cache_read_per_1m": 0.0025
+    "cache_read_per_1m": 0.0111
   },
   "deepseek-v4-1-flash-1017-batch": {
     "name": "DeepSeek V4.1 Flash 1017 (batch)",
@@ -435,10 +442,10 @@
   },
   "deepseek-v4-1-flash-1017-tee": {
     "name": "DeepSeek V4.1 Flash 1017 (TEE)",
-    "input_per_1m": 0.21,
-    "output_per_1m": 1.1,
+    "input_per_1m": 0.3,
+    "output_per_1m": 1.2,
     "context_window": 1048576,
-    "cache_read_per_1m": 0.0021
+    "cache_read_per_1m": 0.006
   },
   "deepseek-v4-1-flash-1214": {
     "name": "DeepSeek V4.1 Flash 1214",
@@ -449,8 +456,8 @@
   },
   "deepseek-v4-1-flash-1214-batch": {
     "name": "DeepSeek V4.1 Flash 1214 (batch)",
-    "input_per_1m": 0.026,
-    "output_per_1m": 0.151,
+    "input_per_1m": 0.022,
+    "output_per_1m": 0.128,
     "context_window": 1048576,
     "cache_read_per_1m": 0.001
   },
@@ -539,10 +546,10 @@
   },
   "ergo-1-0-tee": {
     "name": "Amazon Ergo (TEE)",
-    "input_per_1m": 0.85,
-    "output_per_1m": 2.65,
+    "input_per_1m": 1.6,
+    "output_per_1m": 5.05,
     "context_window": 1048576,
-    "cache_read_per_1m": 0.028475
+    "cache_read_per_1m": 0.0544
   },
   "ernie-5-5-flash-preview": {
     "name": "ERNIE-5.5-Flash-Preview",
@@ -879,8 +886,9 @@
   "gemma-3-27b-it": {
     "name": "Gemma 3 27B",
     "input_per_1m": 0.08,
-    "output_per_1m": 0.16,
-    "context_window": 131072
+    "output_per_1m": 0.45,
+    "context_window": 131072,
+    "cache_read_per_1m": 0.04
   },
   "gemma-3-4b-it": {
     "name": "Gemma 3 4B",
@@ -904,17 +912,16 @@
   },
   "gemma-4-31b-it": {
     "name": "Gemma 4 31B",
-    "input_per_1m": 0.069,
-    "output_per_1m": 0.116,
-    "context_window": 262144,
-    "cache_read_per_1m": 0.034
+    "input_per_1m": 0.2,
+    "output_per_1m": 0.4,
+    "context_window": 262144
   },
   "gemma-4-31b-it-tee": {
     "name": "Gemma 4 31B (TEE)",
-    "input_per_1m": 0.096,
-    "output_per_1m": 0.296,
+    "input_per_1m": 0.095,
+    "output_per_1m": 0.29,
     "context_window": 262144,
-    "cache_read_per_1m": 0.05664
+    "cache_read_per_1m": 0.05605
   },
   "glimpse": {
     "name": "Glimpse",
@@ -966,17 +973,17 @@
   },
   "glm-5-1": {
     "name": "GLM 5.1",
-    "input_per_1m": 0.966,
-    "output_per_1m": 3.036,
+    "input_per_1m": 1.95,
+    "output_per_1m": 6.2,
     "context_window": 204800,
-    "cache_read_per_1m": 0.1794
+    "cache_read_per_1m": 0.312
   },
   "glm-5-1-tee": {
     "name": "GLM 5.1 (TEE)",
-    "input_per_1m": 1.25,
-    "output_per_1m": 4.0,
+    "input_per_1m": 1.95,
+    "output_per_1m": 6.2,
     "context_window": 202752,
-    "cache_read_per_1m": 0.2
+    "cache_read_per_1m": 0.312
   },
   "glm-5-2": {
     "name": "GLM 5.2",
@@ -1650,6 +1657,13 @@
     "output_per_1m": 0.136,
     "context_window": 131072
   },
+  "gpt-oss-120b-tee": {
+    "name": "gpt-oss-120b (TEE)",
+    "input_per_1m": 0.12,
+    "output_per_1m": 0.5,
+    "context_window": 131072,
+    "cache_read_per_1m": 0.042
+  },
   "gpt-oss-20b": {
     "name": "gpt-oss-20b",
     "input_per_1m": 0.03,
@@ -1774,10 +1788,10 @@
   },
   "hy4-1-flash-tee": {
     "name": "Hy4.1 flash (TEE)",
-    "input_per_1m": 0.15,
-    "output_per_1m": 0.6,
+    "input_per_1m": 0.6,
+    "output_per_1m": 2.4,
     "context_window": 1048576,
-    "cache_read_per_1m": 0.015
+    "cache_read_per_1m": 0.06
   },
   "hy4-flash": {
     "name": "Hy4 flash",
@@ -1885,10 +1899,10 @@
   },
   "kimi-k3-1-pro-tee": {
     "name": "Kimi K3.1 Pro (TEE)",
-    "input_per_1m": 4.0,
-    "output_per_1m": 20.0,
+    "input_per_1m": 2.7,
+    "output_per_1m": 13.5,
     "context_window": 1048576,
-    "cache_read_per_1m": 0.4
+    "cache_read_per_1m": 0.27
   },
   "kimi-k3-2-flash": {
     "name": "Kimi K3.2 Flash",
@@ -1903,13 +1917,6 @@
     "output_per_1m": 11.4,
     "context_window": 1048576,
     "cache_read_per_1m": 0.228
-  },
-  "kimi-k3-tee": {
-    "name": "Kimi K3 (TEE)",
-    "input_per_1m": 2.3,
-    "output_per_1m": 12.0,
-    "context_window": 1048576,
-    "cache_read_per_1m": 0.17411
   },
   "l3-lunaris-8b": {
     "name": "Llama 3 8B Lunaris",
@@ -2125,8 +2132,7 @@
     "name": "Mistral Large 3 2512",
     "input_per_1m": 0.5,
     "output_per_1m": 1.5,
-    "context_window": 262144,
-    "cache_read_per_1m": 0.05
+    "context_window": 262144
   },
   "mistral-large-2512-batch": {
     "name": "Mistral Large 3 2512 (batch)",
@@ -2159,6 +2165,13 @@
     "input_per_1m": 0.029,
     "output_per_1m": 0.03,
     "context_window": 131072
+  },
+  "mistral-nemo-tee": {
+    "name": "Mistral Nemo (TEE)",
+    "input_per_1m": 0.03,
+    "output_per_1m": 0.03,
+    "context_window": 131072,
+    "cache_read_per_1m": 0.015
   },
   "mistral-small-24b-instruct-2501": {
     "name": "Mistral Small 3",
@@ -2233,10 +2246,17 @@
   },
   "muse-glimmer-1-5": {
     "name": "Muse Glimmer 1.5",
+    "input_per_1m": 0.29,
+    "output_per_1m": 1.2,
+    "context_window": 1048576,
+    "cache_read_per_1m": 0.039
+  },
+  "muse-glimmer-1-5-tee": {
+    "name": "Muse Glimmer 1.5 (TEE)",
     "input_per_1m": 0.3,
     "output_per_1m": 1.2,
     "context_window": 1048576,
-    "cache_read_per_1m": 0.04
+    "cache_read_per_1m": 0.039
   },
   "muse-glimmer-30b": {
     "name": "Muse Glimmer 30B",
@@ -2435,10 +2455,16 @@
   },
   "qwen3-30b-a3b-instruct-2507": {
     "name": "Qwen3 30B A3B Instruct 2507",
-    "input_per_1m": 0.1,
+    "input_per_1m": 0.09,
     "output_per_1m": 0.3,
+    "context_window": 262144
+  },
+  "qwen3-30b-a3b-instruct-2507-tee": {
+    "name": "Qwen3 30B A3B Instruct 2507 (TEE)",
+    "input_per_1m": 0.1,
+    "output_per_1m": 0.32,
     "context_window": 262144,
-    "cache_read_per_1m": 0.1
+    "cache_read_per_1m": 0.05
   },
   "qwen3-32b": {
     "name": "Qwen3 32B",
@@ -2570,10 +2596,10 @@
   },
   "qwen3-8-27b": {
     "name": "Qwen3.8 27B",
-    "input_per_1m": 0.06,
-    "output_per_1m": 1.96,
+    "input_per_1m": 0.04,
+    "output_per_1m": 2.3,
     "context_window": 1024000,
-    "cache_read_per_1m": 0.059
+    "cache_read_per_1m": 0.02
   },
   "qwen3-8-27b-batch": {
     "name": "Qwen3.8 27B (batch)",
@@ -2650,6 +2676,13 @@
     "context_window": 262144,
     "cache_read_per_1m": 0.07
   },
+  "qwen3-coder-next-tee": {
+    "name": "Qwen3 Coder Next (TEE)",
+    "input_per_1m": 0.11,
+    "output_per_1m": 0.8,
+    "context_window": 262144,
+    "cache_read_per_1m": 0.0495
+  },
   "qwen3-next-80b-a3b-instruct": {
     "name": "Qwen3 Next 80B A3B Instruct",
     "input_per_1m": 0.09,
@@ -2668,6 +2701,13 @@
     "input_per_1m": 0.15,
     "output_per_1m": 0.6,
     "context_window": 262144
+  },
+  "qwen3-vl-30b-a3b-instruct-tee": {
+    "name": "Qwen3 VL 30B A3B Instruct (TEE)",
+    "input_per_1m": 0.17,
+    "output_per_1m": 0.65,
+    "context_window": 262144,
+    "cache_read_per_1m": 0.085
   },
   "qwen3-vl-8b-instruct": {
     "name": "Qwen3 VL 8B Instruct",
