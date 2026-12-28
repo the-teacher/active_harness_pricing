@@ -428,10 +428,10 @@
   },
   "deepseek-v4-1-flash-1017": {
     "name": "DeepSeek V4.1 Flash 1017",
-    "input_per_1m": 0.04,
-    "output_per_1m": 0.3,
+    "input_per_1m": 0.098,
+    "output_per_1m": 0.294,
     "context_window": 1048576,
-    "cache_read_per_1m": 0.0111
+    "cache_read_per_1m": 0.0029
   },
   "deepseek-v4-1-flash-1017-batch": {
     "name": "DeepSeek V4.1 Flash 1017 (batch)",
@@ -456,8 +456,8 @@
   },
   "deepseek-v4-1-flash-1214-batch": {
     "name": "DeepSeek V4.1 Flash 1214 (batch)",
-    "input_per_1m": 0.022,
-    "output_per_1m": 0.128,
+    "input_per_1m": 0.023,
+    "output_per_1m": 0.135,
     "context_window": 1048576,
     "cache_read_per_1m": 0.001
   },
@@ -519,8 +519,8 @@
   },
   "dolphin-mistral-24b-venice-edition": {
     "name": "Uncensored",
-    "input_per_1m": 0.1,
-    "output_per_1m": 0.45,
+    "input_per_1m": 0.2,
+    "output_per_1m": 0.9,
     "context_window": 128000
   },
   "ember-1": {
@@ -539,8 +539,8 @@
   },
   "ergo-1-0-batch": {
     "name": "Amazon Ergo (batch)",
-    "input_per_1m": 0.485,
-    "output_per_1m": 1.466,
+    "input_per_1m": 0.5,
+    "output_per_1m": 1.337,
     "context_window": 1048576,
     "cache_read_per_1m": 0.015
   },
@@ -898,10 +898,10 @@
   },
   "gemma-4-26b-a4b-it": {
     "name": "Gemma 4 26B A4B",
-    "input_per_1m": 0.05625,
-    "output_per_1m": 0.16875,
+    "input_per_1m": 0.075,
+    "output_per_1m": 0.225,
     "context_window": 262144,
-    "cache_read_per_1m": 0.028125
+    "cache_read_per_1m": 0.0375
   },
   "gemma-4-26b-a4b-it-tee": {
     "name": "Gemma 4 26B A4B  (TEE)",
@@ -912,9 +912,10 @@
   },
   "gemma-4-31b-it": {
     "name": "Gemma 4 31B",
-    "input_per_1m": 0.2,
-    "output_per_1m": 0.4,
-    "context_window": 262144
+    "input_per_1m": 0.049,
+    "output_per_1m": 0.082,
+    "context_window": 262144,
+    "cache_read_per_1m": 0.025
   },
   "gemma-4-31b-it-tee": {
     "name": "Gemma 4 31B (TEE)",
@@ -1940,10 +1941,10 @@
   },
   "ling-3-1-flash": {
     "name": "Ling 3.1 Flash",
-    "input_per_1m": 0.075,
-    "output_per_1m": 0.225,
+    "input_per_1m": 0.4,
+    "output_per_1m": 1.2,
     "context_window": 1048576,
-    "cache_read_per_1m": 0.015
+    "cache_read_per_1m": 0.08
   },
   "ling-3-2-air": {
     "name": "Ling 3.2 Air",
@@ -2315,10 +2316,10 @@
   },
   "nemotron-3-5-lightning": {
     "name": "Nemotron 3.5 Lightning",
-    "input_per_1m": 0.025,
-    "output_per_1m": 0.1,
+    "input_per_1m": 0.05,
+    "output_per_1m": 0.16,
     "context_window": 262144,
-    "cache_read_per_1m": 0.005
+    "cache_read_per_1m": 0.01
   },
   "nemotron-3-5-super-vl": {
     "name": "Nemotron 3.5 Super VL",
@@ -2596,10 +2597,10 @@
   },
   "qwen3-8-27b": {
     "name": "Qwen3.8 27B",
-    "input_per_1m": 0.04,
-    "output_per_1m": 2.3,
+    "input_per_1m": 0.06,
+    "output_per_1m": 1.96,
     "context_window": 1024000,
-    "cache_read_per_1m": 0.02
+    "cache_read_per_1m": 0.059
   },
   "qwen3-8-27b-batch": {
     "name": "Qwen3.8 27B (batch)",
@@ -2718,9 +2719,10 @@
   },
   "qwen4-35b-a3b": {
     "name": "Qwen4 35B A3B",
-    "input_per_1m": 0.02,
-    "output_per_1m": 0.15,
-    "context_window": 1048576
+    "input_per_1m": 0.06,
+    "output_per_1m": 0.36,
+    "context_window": 1048576,
+    "cache_read_per_1m": 0.003
   },
   "qwen4-35b-a3b-batch": {
     "name": "Qwen4 35B A3B (batch)",
