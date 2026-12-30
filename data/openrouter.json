@@ -442,17 +442,17 @@
   },
   "deepseek-v4-1-flash-1214": {
     "name": "DeepSeek V4.1 Flash 1214",
-    "input_per_1m": 0.02,
-    "output_per_1m": 0.1,
+    "input_per_1m": 0.3,
+    "output_per_1m": 1.2,
     "context_window": 1048576,
-    "cache_read_per_1m": 0.018
+    "cache_read_per_1m": 0.006
   },
   "deepseek-v4-1-flash-1214-batch": {
     "name": "DeepSeek V4.1 Flash 1214 (batch)",
-    "input_per_1m": 0.038,
-    "output_per_1m": 0.135,
+    "input_per_1m": 0.05,
+    "output_per_1m": 0.15,
     "context_window": 1048576,
-    "cache_read_per_1m": 0.002
+    "cache_read_per_1m": null
   },
   "deepseek-v4-1-flash-1214-tee": {
     "name": "DeepSeek V4.1 Flash 1214 (TEE)",
@@ -532,8 +532,8 @@
   },
   "ergo-1-0-batch": {
     "name": "Amazon Ergo (batch)",
-    "input_per_1m": 0.5,
-    "output_per_1m": 1.337,
+    "input_per_1m": 0.467,
+    "output_per_1m": 1.366,
     "context_window": 1048576,
     "cache_read_per_1m": 0.015
   },
@@ -878,10 +878,10 @@
   },
   "gemma-4-31b-it": {
     "name": "Gemma 4 31B",
-    "input_per_1m": 0.09,
-    "output_per_1m": 0.15,
+    "input_per_1m": 0.079,
+    "output_per_1m": 0.132,
     "context_window": 262144,
-    "cache_read_per_1m": 0.045
+    "cache_read_per_1m": 0.039
   },
   "gemma-4-31b-it-tee": {
     "name": "Gemma 4 31B (TEE)",
@@ -954,17 +954,17 @@
   },
   "glm-5-2": {
     "name": "GLM 5.2",
-    "input_per_1m": 0.62,
-    "output_per_1m": 2.42,
+    "input_per_1m": 0.065,
+    "output_per_1m": 5.2,
     "context_window": 1048576,
-    "cache_read_per_1m": 0.14
+    "cache_read_per_1m": 0.055
   },
   "glm-5-3": {
     "name": "GLM 5.3",
-    "input_per_1m": 0.45,
-    "output_per_1m": 2.0,
+    "input_per_1m": 0.0774,
+    "output_per_1m": 1.554,
     "context_window": 1048576,
-    "cache_read_per_1m": null
+    "cache_read_per_1m": 0.0765
   },
   "glm-5-3-batch": {
     "name": "GLM 5.3 (batch)",
@@ -1762,10 +1762,10 @@
   },
   "hy4-flash": {
     "name": "Hy4 flash",
-    "input_per_1m": 0.035,
-    "output_per_1m": 0.1405,
+    "input_per_1m": 0.05,
+    "output_per_1m": 0.2,
     "context_window": 1048576,
-    "cache_read_per_1m": 0.0015
+    "cache_read_per_1m": 0.003
   },
   "inkling": {
     "name": "Inkling",
@@ -1790,10 +1790,9 @@
   },
   "inkling-2-small": {
     "name": "Inkling 2 Small",
-    "input_per_1m": 0.15,
-    "output_per_1m": 0.5,
-    "context_window": 1048576,
-    "cache_read_per_1m": 0.03
+    "input_per_1m": 0.19,
+    "output_per_1m": 1.5,
+    "context_window": 1048576
   },
   "inkling-2-small-tee": {
     "name": "Inkling 2 Small (TEE)",
@@ -2684,9 +2683,10 @@
   },
   "qwen4-35b-a3b": {
     "name": "Qwen4 35B A3B",
-    "input_per_1m": 0.02,
-    "output_per_1m": 0.15,
-    "context_window": 1048576
+    "input_per_1m": 0.06,
+    "output_per_1m": 0.36,
+    "context_window": 1048576,
+    "cache_read_per_1m": 0.003
   },
   "qwen4-35b-a3b-batch": {
     "name": "Qwen4 35B A3B (batch)",
