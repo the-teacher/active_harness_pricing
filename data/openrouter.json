@@ -655,45 +655,45 @@
   },
   "gemini-3-6-flash": {
     "name": "Gemini 3.6 Flash",
-    "input_per_1m": 0.75,
-    "output_per_1m": 3.75,
+    "input_per_1m": 1.5,
+    "output_per_1m": 7.5,
     "context_window": 1048576,
-    "cache_read_per_1m": 0.075
+    "cache_read_per_1m": 0.15
   },
   "gemini-3-6-flash-batch": {
     "name": "Gemini 3.6 Flash (batch)",
-    "input_per_1m": 0.375,
-    "output_per_1m": 1.875,
-    "context_window": 1048576,
-    "cache_read_per_1m": 0.0375
-  },
-  "gemini-3-7-flash": {
-    "name": "Gemini 3.7 Flash",
     "input_per_1m": 0.75,
     "output_per_1m": 3.75,
     "context_window": 1048576,
     "cache_read_per_1m": 0.075
   },
+  "gemini-3-7-flash": {
+    "name": "Gemini 3.7 Flash",
+    "input_per_1m": 1.5,
+    "output_per_1m": 7.5,
+    "context_window": 1048576,
+    "cache_read_per_1m": 0.15
+  },
   "gemini-3-7-flash-batch": {
     "name": "Gemini 3.7 Flash (batch)",
-    "input_per_1m": 0.375,
-    "output_per_1m": 1.875,
+    "input_per_1m": 0.75,
+    "output_per_1m": 3.75,
     "context_window": 1048576,
-    "cache_read_per_1m": 0.0375
+    "cache_read_per_1m": 0.075
   },
   "gemini-3-8-flash": {
     "name": "Gemini 3.8 Flash",
-    "input_per_1m": 0.825,
-    "output_per_1m": 4.125,
+    "input_per_1m": 1.65,
+    "output_per_1m": 8.25,
     "context_window": 1048576,
-    "cache_read_per_1m": 0.0825
+    "cache_read_per_1m": 0.165
   },
   "gemini-3-8-flash-batch": {
     "name": "Gemini 3.8 Flash (batch)",
-    "input_per_1m": 0.375,
-    "output_per_1m": 1.875,
+    "input_per_1m": 0.75,
+    "output_per_1m": 3.75,
     "context_window": 1048576,
-    "cache_read_per_1m": 0.0375
+    "cache_read_per_1m": 0.075
   },
   "gemini-3-flash-preview": {
     "name": "Gemini 3 Flash Preview",
@@ -865,10 +865,10 @@
   },
   "gemma-4-31b-it": {
     "name": "Gemma 4 31B",
-    "input_per_1m": 0.079,
-    "output_per_1m": 0.132,
+    "input_per_1m": 0.059,
+    "output_per_1m": 0.098,
     "context_window": 262144,
-    "cache_read_per_1m": 0.039
+    "cache_read_per_1m": 0.029
   },
   "gemma-4-31b-it-tee": {
     "name": "Gemma 4 31B (TEE)",
@@ -927,10 +927,10 @@
   },
   "glm-5-1": {
     "name": "GLM 5.1",
-    "input_per_1m": 1.95,
-    "output_per_1m": 6.2,
+    "input_per_1m": 1.19,
+    "output_per_1m": 3.74,
     "context_window": 204800,
-    "cache_read_per_1m": 0.312
+    "cache_read_per_1m": 0.6
   },
   "glm-5-1-tee": {
     "name": "GLM 5.1 (TEE)",
@@ -2078,23 +2078,24 @@
   },
   "mistral-5-flash": {
     "name": "Mistral 5 Flash",
+    "input_per_1m": 0.168,
+    "output_per_1m": 0.48,
+    "context_window": 1048576,
+    "cache_read_per_1m": 0.02
+  },
+  "mistral-5-nano": {
+    "name": "Mistral 5 Nano",
     "input_per_1m": 0.084,
     "output_per_1m": 0.24,
     "context_window": 1048576,
     "cache_read_per_1m": 0.01
   },
-  "mistral-5-nano": {
-    "name": "Mistral 5 Nano",
-    "input_per_1m": 0.042,
-    "output_per_1m": 0.12,
-    "context_window": 1048576,
-    "cache_read_per_1m": 0.005
-  },
   "mistral-large-2512": {
     "name": "Mistral Large 3 2512",
     "input_per_1m": 0.5,
     "output_per_1m": 1.5,
-    "context_window": 262144
+    "context_window": 262144,
+    "cache_read_per_1m": 0.05
   },
   "mistral-large-2512-batch": {
     "name": "Mistral Large 3 2512 (batch)",
@@ -2114,13 +2115,15 @@
     "name": "Mistral Medium 3.5",
     "input_per_1m": 1.5,
     "output_per_1m": 7.5,
-    "context_window": 262144
+    "context_window": 262144,
+    "cache_read_per_1m": 0.15
   },
   "mistral-medium-3-5-batch": {
     "name": "Mistral Medium 3.5 (batch)",
     "input_per_1m": 0.75,
     "output_per_1m": 3.75,
-    "context_window": 262144
+    "context_window": 262144,
+    "cache_read_per_1m": 0.075
   },
   "mistral-nemo": {
     "name": "Mistral Nemo",
@@ -2613,8 +2616,8 @@
   },
   "qwen3-coder-30b-a3b-instruct": {
     "name": "Qwen3 Coder 30B A3B Instruct",
-    "input_per_1m": 0.07,
-    "output_per_1m": 0.28,
+    "input_per_1m": 0.15,
+    "output_per_1m": 0.6,
     "context_window": 262144
   },
   "qwen3-coder-flash": {
@@ -2729,6 +2732,13 @@
     "context_window": 131072,
     "cache_read_per_1m": 0.02
   },
+  "river-1-base": {
+    "name": "River-1 Base",
+    "input_per_1m": 0.5,
+    "output_per_1m": 2.5,
+    "context_window": 1048576,
+    "cache_read_per_1m": 0.05
+  },
   "sakana-namazu": {
     "name": "Sakana Namazu",
     "input_per_1m": 1.9,
@@ -2781,6 +2791,13 @@
     "output_per_1m": 0.12,
     "context_window": 524288,
     "cache_read_per_1m": 0.003
+  },
+  "solar-mini4": {
+    "name": "Solar Mini 4",
+    "input_per_1m": 0.05,
+    "output_per_1m": 0.2,
+    "context_window": 524288,
+    "cache_read_per_1m": 0.005
   },
   "solar-pro-4-contributor": {
     "name": "Solar Pro 4 Contributor",
